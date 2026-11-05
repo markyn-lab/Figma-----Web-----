@@ -1,0 +1,54 @@
+/* 既存トップの写真・配色は維持。狭い画面でのみ固定幅を解除する。 */
+@media (max-width: 1100px) {
+  .home-page [data-name='Navigation'] { height: auto; min-height: 88px; flex-wrap: wrap; gap: 12px; padding: 16px 24px; }
+  .home-page [data-name='Main navigation'] { flex-wrap: wrap; gap: 12px 24px; }
+  .home-page [data-name='Main navigation'] a { display: inline-block; padding-block: 10px; }
+  .home-page [data-name='Navigation'] a:focus-visible { outline: 2px solid #285344; outline-offset: 3px; }
+  .home-page > div:not([data-name='Navigation']) { padding-inline: 24px; }
+  .home-page [data-name='Explore hero｜山を探す'] { height: auto; min-height: 690px; gap: 48px; }
+  .home-page [data-name='Alpine panorama'], .home-page [data-name='Photo shade'], .home-page [data-name='Forest trail'], .home-page [data-name='Forest scrim'] { width: 100%; height: 100%; }
+  .home-page [data-name='Hero introduction'], .home-page [data-name='Heading'], .home-page [data-name='Feature copy'] { width: 100%; min-width: 0; }
+  .home-page [data-name='Search bar'] { height: auto; flex-wrap: wrap; padding: 8px; gap: 8px; }
+  .home-page [data-name='Search field'] { flex: 1 1 220px; width: auto; padding-inline: 16px; }
+  .home-page [data-name='Search action'] { justify-content: center; flex: 1 1 180px; }
+  .home-page [data-name='Section heading'], .home-page [data-name='Image location'], .home-page [data-name='Area heading'], .home-page [data-name='Preparation heading'] { flex-wrap: wrap; gap: 16px; }
+  .home-page [data-name='Popular searches'], .home-page [data-name='Route categories'], .home-page [data-name='Areas'] { flex-wrap: wrap; gap: 12px; }
+  .home-page [data-name='Area link'] { flex: 1 1 200px; }
+  .home-page [data-name='Route collection'] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* 唐松岳カードだけ絶対配置だったため、他のカードと同じ通常フローにする。 */
+  .home-page [data-name='Route card'] > [data-name='Route landscape'] { position: relative; inset: auto; }
+  .home-page [data-name='Route card'] > [data-name='Route details'] { position: relative; inset: auto; }
+  .home-page [data-name='Plan hero｜登山計画'] { height: auto; flex-direction: column; padding-inline: 0; }
+  .home-page [data-name='Planning introduction'] { width: 100%; height: auto; padding: 48px 24px; }
+  .home-page [data-name='Planning landscape'] { width: 100%; flex: none; }
+  .home-page [data-name='Steps'] { flex-wrap: wrap; gap: 24px; }
+  .home-page [data-name='Preparation step'] { flex: 1 1 220px; }
+  .home-page [data-name='Autumn stories'] { flex-direction: column; }
+  .home-page [data-name='Autumn stories'] > div { width: 100%; flex: none; }
+  .home-page [data-name='Autumn mountain landscape'], .home-page [data-name='Editorial scrim'] { width: 100%; }
+  .home-page [data-name='Autumn equipment feature'] { height: auto; }
+  .home-page p { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
+  .home-page [data-name='Safety information'], .home-page [data-name='Mountain newsletter'] { flex-direction: column; align-items: stretch; gap: 24px; }
+  .home-page [data-name='Safety message'], .home-page [data-name='Newsletter introduction'], .home-page [data-name='Newsletter signup'], .home-page [data-name='Official information'] { width: 100%; flex: none; }
+  .home-page [data-name='Official information'] { padding-left: 0; border-left: 0; }
+  .home-page [data-name='Footer content'] { flex-wrap: wrap; gap: 28px; }
+  .home-page [data-name='About the site'] { width: 100%; }
+  .home-page [data-name='Legal'] { flex-wrap: wrap; gap: 16px; }
+}
+@media (max-width: 600px) {
+  .home-page [data-name='Member actions'] { display: none; }
+  .home-page [data-name='Main navigation'] { width: 100%; font-size: 12px; gap: 8px 20px; }
+  .home-page [data-name='Hero introduction'] > div:nth-child(2) { font-size: clamp(32px, 8vw, 44px); }
+  .home-page [data-name='Search field'], .home-page [data-name='Search action'] { flex-basis: 100%; border-right: 0; }
+  .home-page [data-name='Route collection'] { grid-template-columns: minmax(0, 1fr); }
+  .home-page [data-name='Mountain name'] { flex-wrap: wrap; gap: 8px; }
+  .home-page [data-name='Planning introduction'] > div:nth-child(2) { font-size: 32px; }
+  .home-page [data-name='Example itinerary'] { width: calc(100% - 32px); left: 16px; padding: 16px; }
+  .home-page [data-name='Autumn hiking feature'] { padding: 24px 16px; }
+  .home-page [data-name='Feature heading'] { gap: 12px; }
+  .home-page [data-name='Feature copy'] { flex: 1; }
+  .home-page [data-name='Forest annotation'] { right: 24px; bottom: 24px; }
+  .home-page [data-name='Policies'] { flex-wrap: wrap; gap: 12px; }
+  .home-page [data-name='Footer links'] { width: 100%; }
+  .home-page [data-name='Official information'] { width: 100%; flex: none; padding-left: 0; border-left: 0; }
+}

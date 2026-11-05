@@ -5,11 +5,14 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 import siteConfiguration from './.figma/make/site.json'
+import { catalog } from './src/lib/catalog.ts'
+import { manualValidationErrors } from './src/data/official/index.ts'
 
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
   // .figma/make/deploy-preview passes `--mode development` for cached-preview builds.
+  if (manualValidationErrors.length) throw new Error(manualValidationErrors.join('\n'))
   const emitSourcemaps = mode === 'development'
 
   return {
@@ -22,6 +25,7 @@ export default defineConfig(({ mode }) => {
 react(),
       tailwindcss(),
       figmaSiteConfiguration(siteConfiguration),
+      informationStaticPage(),
       figmaErrorOverlayReplay(),
       figmaReactRefreshBoundaryFallback(),
       figmaMakeKitPlugin({ storiesGlob: '/src/**/*.stories.{ts,tsx,js,jsx}' }),
@@ -48,6 +52,30 @@ react(),
     },
   }
 })
+
+// GitHub Pagesのサブディレクトリでも各URLを直接開けるようHTMLを出力する。
+function informationStaticPage(): Plugin {
+  return {
+    name: 'mountain-static-pages', apply: 'build', enforce: 'post',
+    generateBundle(_options, bundle) {
+      const index = bundle['index.html']
+      if (!index || index.type !== 'asset') this.error('index.htmlが見つかりません。')
+      const shell = String(index.source).replace(/<html\s+lang="[^"]*"/, '<html lang="ja"')
+      const pages = [
+        { path: 'information/index.html', title: '登山情報一覧' },
+        { path: 'mountains/index.html', title: '山別ページ' },
+        { path: 'changes/index.html', title: '変更履歴' },
+        ...catalog.information.map(item => ({ path: `information/${encodeURIComponent(item.id)}/index.html`, title: item.content.title })),
+        ...catalog.mountains.map(item => ({ path: `mountains/${encodeURIComponent(item.id)}/index.html`, title: item.name })),
+        { path: '404.html', title: 'ページが見つかりません' },
+      ]
+      for (const page of pages) {
+        const title = page.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        this.emitFile({ type: 'asset', fileName: page.path, source: shell.replace(/<title>[\s\S]*?<\/title>/, `<title>${title}｜${siteConfiguration.title}</title>`) })
+      }
+    },
+  }
+}
 
 type FigmaSiteConfiguration = {
   title?: string

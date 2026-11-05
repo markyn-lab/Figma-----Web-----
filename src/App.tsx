@@ -1,3 +1,5 @@
+import { informationUrl, mountainUrl, changesUrl } from "./lib/routes"
+
 const assetPathPrefix = `${import.meta.env.BASE_URL}assets`;
 const imgMountainPhotograph = `${assetPathPrefix}/90a98.png`;
 const imgMountainPhotograph1 = `${assetPathPrefix}/7fb96.png`;
@@ -285,7 +287,7 @@ function RouteCollection({ className }: { className?: string }) {
 
 export default function MarkynLab() {
   return (
-    <div className="bg-[#f8f9f6] content-stretch flex flex-col items-start relative size-full" data-node-id="1:2" data-name="markyn-lab｜登山情報サイト">
+    <div className="home-page bg-[#f8f9f6] content-stretch flex flex-col items-start relative size-full" data-node-id="1:2" data-name="markyn-lab｜登山情報サイト">
       <div className="bg-white content-stretch flex h-[88px] items-center justify-between overflow-clip px-[64px] relative shrink-0 w-full" data-node-id="1:3" data-name="Navigation">
         <div className="content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0" data-node-id="1:4" data-name="Brand">
           <div className="h-[34px] relative shrink-0 w-[42px]" data-node-id="1:5" data-name="Mountain mark">
@@ -295,24 +297,24 @@ export default function MarkynLab() {
           </div>
           <div className="[word-break:break-word] content-stretch flex flex-col gap-[2px] items-start leading-[normal] overflow-clip relative shrink-0 text-[#285344]" data-node-id="1:6" data-name="Wordmark">
             <p className="font-['Noto_Sans_JP:Bold'] font-bold relative shrink-0 text-[24px] whitespace-nowrap" data-node-id="1:7">
-              Markyn-lab
+              山歩のすすめ
             </p>
             <p className="font-['Inter:Medium'] font-medium not-italic relative shrink-0 text-[9px] w-[128px] whitespace-pre-wrap" data-node-id="1:8">{`     FIND YOUR NEXT TRAIL`}</p>
           </div>
         </div>
         <div className="[word-break:break-word] content-stretch flex font-['Noto_Sans_JP:Medium'] font-medium gap-[36px] items-center leading-[normal] overflow-clip relative shrink-0 text-[#202e29] text-[14px] whitespace-nowrap" data-node-id="1:9" data-name="Main navigation">
-          <p className="relative shrink-0" data-node-id="1:10">
+          <a href={informationUrl()} className="relative shrink-0" data-node-id="1:10">
             山・ルートを探す
-          </p>
-          <p className="relative shrink-0" data-node-id="1:11">
-            登山計画
-          </p>
-          <p className="relative shrink-0" data-node-id="1:12">
-            登山の知識
-          </p>
-          <p className="relative shrink-0" data-node-id="1:13">
+          </a>
+          <a href={mountainUrl()} className="relative shrink-0" data-node-id="1:11">
+            山別ページ
+          </a>
+          <a href={changesUrl()} className="relative shrink-0" data-node-id="1:12">
+            変更履歴
+          </a>
+          <a href="#seasonal-features" className="relative shrink-0" data-node-id="1:13">
             特集・読みもの
-          </p>
+          </a>
         </div>
         <div className="content-stretch flex gap-[24px] items-center overflow-clip relative shrink-0" data-node-id="1:14" data-name="Member actions">
           <div className="relative shrink-0 size-[20px]" data-node-id="1:15" data-name="bookmark">
@@ -734,7 +736,7 @@ export default function MarkynLab() {
           </div>
         </div>
       </div>
-      <div className="bg-[#f8f9f6] content-stretch flex flex-col gap-[32px] items-start overflow-clip pb-[70px] pt-[65px] px-[80px] relative shrink-0 w-full" data-node-id="1:299" data-name="Seasonal features">
+      <div className="bg-[#f8f9f6] content-stretch flex flex-col gap-[32px] items-start overflow-clip pb-[70px] pt-[65px] px-[80px] relative shrink-0 w-full" data-node-id="1:299" id="seasonal-features" data-name="Seasonal features">
         <div className="content-stretch flex items-end justify-between overflow-clip relative shrink-0 w-full" data-node-id="1:300" data-name="Section heading">
           <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start leading-[normal] overflow-clip relative shrink-0 w-[920px]" data-node-id="1:301" data-name="Heading">
             <p className="font-['Inter:Semi_Bold'] font-semibold not-italic relative shrink-0 text-[#285344] text-[11px] whitespace-nowrap" data-node-id="1:302">
@@ -1039,14 +1041,14 @@ export default function MarkynLab() {
               </div>
               <div className="[word-break:break-word] content-stretch flex flex-col gap-[2px] items-start leading-[normal] overflow-clip relative shrink-0 text-white" data-node-id="1:430" data-name="Wordmark">
                 <p className="font-['Noto_Sans_JP:Bold'] font-bold relative shrink-0 text-[24px] whitespace-nowrap" data-node-id="1:431">
-                  Markyn-lab
+                  山歩のすすめ
                 </p>
                 <p className="font-['Inter:Medium'] font-medium not-italic relative shrink-0 text-[9px] whitespace-pre" data-node-id="1:432">{`      FIND YOUR NEXT TRAIL`}</p>
               </div>
             </div>
             <div className="[word-break:break-word] font-['Noto_Sans_JP:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[#cedcd3] text-[13px] w-[min-content]" data-node-id="1:433">
               <p className="leading-[1.9] mb-0">山を知る。自分を知る。次の一歩が、楽しみになる。</p>
-              <p className="leading-[1.9]">山とみちは、あなたと山をつなぐ登山メディアです。</p>
+              <p className="leading-[1.9]">山歩のすすめは、あなたと山をつなぐ登山メディアです。</p>
             </div>
           </div>
           <div className="[word-break:break-word] content-stretch flex flex-col gap-[14px] items-start leading-[normal] overflow-clip relative shrink-0 w-[180px] whitespace-nowrap" data-node-id="1:434" data-name="Footer links">
@@ -1079,7 +1081,7 @@ export default function MarkynLab() {
           </div>
           <div className="[word-break:break-word] content-stretch flex flex-col gap-[14px] items-start leading-[normal] overflow-clip relative shrink-0 w-[180px] whitespace-nowrap" data-node-id="1:444" data-name="Footer links">
             <p className="font-['Noto_Sans_JP:Medium'] font-medium relative shrink-0 text-[13px] text-white" data-node-id="1:445">
-              Markyn-labについて
+              山歩のすすめについて
             </p>
             <p className="font-['Noto_Sans_JP:Regular'] font-normal relative shrink-0 text-[#cedcd3] text-[12px]" data-node-id="1:446">
               私たちについて
@@ -1094,7 +1096,7 @@ export default function MarkynLab() {
         </div>
         <div className="bg-[rgba(255,255,255,0.14)] h-px relative shrink-0 w-full" data-node-id="1:449" data-name="Divider" />
         <div className="[word-break:break-word] content-stretch flex font-normal items-center justify-between leading-[normal] overflow-clip relative shrink-0 text-[#cedcd3] text-[11px] w-full" data-node-id="1:450" data-name="Legal">
-          <p className="font-['Inter:Regular'] not-italic relative shrink-0 whitespace-pre" data-node-id="1:451">{`© 2026  Markyn-lab. All rights reserved.`}</p>
+          <p className="font-['Inter:Regular'] not-italic relative shrink-0 whitespace-pre" data-node-id="1:451">{`© 2026  山歩のすすめ. All rights reserved.`}</p>
           <div className="content-stretch flex font-['Noto_Sans_JP:Regular'] gap-[26px] items-start overflow-clip relative shrink-0 whitespace-nowrap" data-node-id="1:452" data-name="Policies">
             <p className="relative shrink-0" data-node-id="1:453">
               利用規約
