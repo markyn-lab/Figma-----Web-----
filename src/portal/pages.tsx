@@ -1,3 +1,4 @@
+import FilterOptions from "../components/FilterOptions"
 import {
   catalog,
   getMountain,
@@ -107,7 +108,9 @@ function BrowseForm({
           placeholder="名前や気になる言葉を入力"
         />
       </label>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{children}</div>
+      <FilterOptions params={params} columns="lg:grid-cols-4">
+        {children}
+      </FilterOptions>
       <div className="mt-5 flex flex-wrap items-center gap-5">
         <button
           className="rounded bg-[#285344] px-6 py-3 text-sm font-bold text-white"

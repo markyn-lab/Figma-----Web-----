@@ -131,6 +131,7 @@ export function PortalPhoto({
         src={siteUrl("assets/" + image)}
         alt="山旅のイメージ写真（対象の山・施設の写真ではありません）"
         loading="lazy"
+        decoding="async"
         className={`w-full object-cover ${
           large ? "h-64 md:h-[420px]" : "h-48"
         }`}

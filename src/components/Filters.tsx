@@ -1,3 +1,4 @@
+import FilterOptions from "./FilterOptions"
 import { withDataset } from "../lib/routes"
 import { datasetFromParams } from "../lib/catalog"
 import type { ReactNode } from "react"
@@ -67,7 +68,7 @@ export function FilterForm({
           className="app-input"
         />
       </label>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{children}</div>
+      <FilterOptions params={params}>{children}</FilterOptions>
       <div className="mt-5 flex flex-wrap items-center gap-4">
         <button
           type="submit"

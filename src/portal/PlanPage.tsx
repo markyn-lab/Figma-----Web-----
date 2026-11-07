@@ -126,7 +126,7 @@ export default function PlanPage({ params }: { params: URLSearchParams }) {
         {dirty && <strong>未保存の変更があります。 </strong>}
         {status}
       </div>
-      <div className="mb-8 flex flex-wrap gap-3 print:hidden">
+      <div className="plan-actions mb-8 print:hidden">
         <button
           onClick={() => save()}
           className="rounded bg-[#285344] px-5 py-3 font-bold text-white"
@@ -251,7 +251,7 @@ export default function PlanPage({ params }: { params: URLSearchParams }) {
                 ].map((mountain) => (
                   <label
                     key={mountain.id}
-                    className="flex min-h-11 items-center gap-3 rounded border border-[#dce2da] px-3 py-2 text-sm"
+                    className="plan-choice flex min-h-11 items-center gap-3 rounded border border-[#dce2da] px-3 py-2 text-sm"
                   >
                     <input
                       type="checkbox"
@@ -428,7 +428,7 @@ export default function PlanPage({ params }: { params: URLSearchParams }) {
                   key={check.id}
                   className="flex items-center gap-3 rounded border border-[#dce2da] p-3"
                 >
-                  <label className="flex flex-1 items-center gap-3 text-sm">
+                  <label className="plan-check flex min-w-0 flex-1 items-center gap-3 text-sm">
                     <input
                       type="checkbox"
                       checked={check.done}

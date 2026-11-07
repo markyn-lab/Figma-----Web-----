@@ -7,10 +7,6 @@
   .home-page [data-name='Search action'] { justify-content: center; flex: 1 1 180px; padding-inline: 16px; }
 }
 @media (max-width: 1100px) {
-  .home-page [data-name='Navigation'] { height: auto; min-height: 88px; flex-wrap: wrap; gap: 12px; padding: 16px 24px; }
-  .home-page [data-name='Main navigation'] { flex-wrap: wrap; gap: 12px 24px; }
-  .home-page [data-name='Main navigation'] a { display: inline-block; padding-block: 10px; }
-  .home-page [data-name='Navigation'] a:focus-visible { outline: 2px solid #285344; outline-offset: 3px; }
   .home-page > main > div, .home-page > footer { padding-inline: 24px; }
   .home-page [data-name='Explore hero｜山を探す'] { height: auto; min-height: 690px; gap: 48px; }
   .home-page [data-name='Alpine panorama'], .home-page [data-name='Photo shade'], .home-page [data-name='Forest trail'], .home-page [data-name='Forest scrim'] { width: 100%; height: 100%; }
@@ -31,7 +27,7 @@
   .home-page [data-name='Steps'] { flex-wrap: wrap; gap: 24px; }
   .home-page [data-name='Preparation step'] { flex: 1 1 220px; }
   .home-page [data-name='Autumn stories'] { flex-direction: column; }
-  .home-page [data-name='Autumn stories'] > div { width: 100%; flex: none; }
+  .home-page [data-name='Autumn stories'] > * { width: 100%; flex: none; }
   .home-page [data-name='Autumn mountain landscape'], .home-page [data-name='Editorial scrim'] { width: 100%; }
   .home-page [data-name='Autumn equipment feature'] { height: auto; }
   .home-page h1 { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
@@ -45,7 +41,6 @@
 }
 @media (max-width: 600px) {
   .home-page [data-name='Member actions'] { display: none; }
-  .home-page [data-name='Main navigation'] { width: 100%; font-size: 12px; gap: 8px 20px; }
   .home-page [data-name='Hero introduction'] > h1 { font-size: clamp(26px, 8vw, 44px); }
   .home-page [data-name='Search field'], .home-page [data-name='Search action'] { flex-basis: 100%; border-right: 0; }
   .home-page [data-name='Route collection'] { grid-template-columns: minmax(0, 1fr); }
@@ -59,4 +54,65 @@
   .home-page [data-name='Policies'] { flex-wrap: wrap; gap: 12px; }
   .home-page [data-name='Footer links'] { width: 100%; }
   .home-page [data-name='Official information'] { width: 100%; flex: none; padding-left: 0; border-left: 0; }
+}
+/* モバイルは固定幅を縮めるだけでなく、写真→見出し→検索→本文の流れを優先する。 */
+@media (max-width: 767px) {
+  .home-page > main > div { padding: 40px 16px; }
+  .home-page [data-name='Explore hero｜山を探す'] { min-height: 0; height: auto; padding: 36px 16px 20px; gap: 36px; }
+  .home-page [data-name='Alpine panorama'] img { object-position: 66% center; }
+  .home-page [data-name='Hero introduction'] { gap: 18px; }
+  .home-page [data-name='Hero introduction'] > h1 { font-size: clamp(26px,7.5vw,36px); line-height: 1.5; }
+  .home-page [data-name='Hero introduction'] > div:last-child { font-size: 14px; }
+  .home-page [data-name='Mountain search'] { gap: 12px; }
+  .home-page [data-name='Image location'] { gap: 8px; }
+  .home-page [data-name='Image location'] > p { font-size: 13px; }
+  .home-page [data-name='Location'] { flex-wrap: wrap; }
+  .home-page [data-name='Search bar'] { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; padding: 10px; border-radius: 8px; }
+  .home-page [data-name='Search field'] { width: 100%; min-width: 0; height: auto; min-height: 48px; padding: 8px; border: 0; gap: 6px; }
+  .home-page .home-search-primary { grid-column: 1 / -1; min-height: 64px; padding-inline: 6px; }
+  .home-page .home-search-primary input { font-size: 16px; line-height: 1.5; min-height: 28px; }
+  .home-page [data-name='Search field']:not(.home-search-primary) { order: 2; background: #f0eee6; border-radius: 4px; justify-content: center; }
+  .home-page [data-name='Search field']:not(.home-search-primary) > div:first-child,
+  .home-page [data-name='Search field']:not(.home-search-primary) > div:last-child:not([data-name='Field content']) { display: none; }
+  .home-page [data-name='Search field']:not(.home-search-primary) [data-name='Field content'] { gap: 2px; flex: none; width: 100%; }
+  .home-page [data-name='Search field']:not(.home-search-primary) [data-name='Field content'] > p:first-child { display: none; }
+  .home-page [data-name='Search field']:not(.home-search-primary) p { width: 100%; font-size: 12px; text-align: center; }
+  .home-page [data-name='Search field'] a { display: flex; align-items: center; justify-content: center; min-height: 44px; width: 100%; color: #285344; }
+  .home-page [data-name='Search action'] { order: 1; grid-column: 1 / -1; min-height: 48px; height: auto; padding: 14px; }
+  .home-page [data-name='Popular searches'] { gap: 2px 12px; }
+  .home-page [data-name='Popular searches'] > p { width: 100%; }
+  .home-page [data-name='Popular searches'] a { display: inline-flex; align-items: center; min-height: 44px; }
+  .home-page [data-name='Section heading'] { align-items: flex-start; gap: 8px; }
+  .home-page [data-name='Heading'] > p:last-child { font-size: 24px; line-height: 1.6; }
+  .home-page [data-name='View all'], .home-page [data-name='Category'], .home-page [data-name='Area link'], .home-page [data-name='Action'], .home-page [data-name='Official source'] { min-height: 44px; }
+  .home-page [data-name='View all'] { padding-block: 10px; }
+  .home-page [data-name='Category'] { align-items: center; padding: 10px 14px; }
+  .home-page [data-name='Route collection'] { grid-template-columns: minmax(0,1fr); }
+  .home-page [data-name='Areas'] { gap: 0; width: 100%; }
+  .home-page [data-name='Area link'] { flex-basis: 100%; padding: 14px 4px; border-left: 0; border-top: 1px solid #cfcfc2; }
+  .home-page [data-name='Area link'] [data-name='Area'] { gap: 6px; }
+  .home-page [data-name='Plan hero｜登山計画'] { padding: 0; }
+  .home-page [data-name='Planning introduction'] { padding: 36px 16px; gap: 24px; }
+  .home-page [data-name='Planning introduction'] > div:nth-child(2) { font-size: 30px; }
+  .home-page [data-name='Planning landscape'] { height: auto; padding-top: 220px; }
+  .home-page [data-name='Walking the ridge'] { width: 100%; height: 100%; }
+  .home-page [data-name='Walking the ridge'] img { object-position: 60% center; }
+  .home-page [data-name='Example itinerary'] { position: relative; inset: auto; width: calc(100% - 32px); margin: 0 16px 20px; }
+  .home-page [data-name='Preparation step'] { flex-basis: 100%; }
+  .home-page [data-name='Autumn hiking feature'] { width: 100%; height: auto; min-height: 350px; gap: 36px; padding: 24px 16px; }
+  .home-page [data-name='Autumn mountain landscape'], .home-page [data-name='Editorial scrim'] { width: 100%; height: 100%; }
+  .home-page [data-name='Feature copy'] { width: 100%; }
+  .home-page [data-name='Feature copy'] > p:nth-child(2) { font-size: 25px; }
+  .home-page [data-name='Autumn equipment feature'] { width: 100%; flex: none; }
+  .home-page [data-name='Learn hero｜登山の知識'] { height: auto; min-height: 420px; padding: 36px 16px 92px; gap: 24px; }
+  .home-page [data-node-id='1:338'], .home-page [data-node-id='1:339'] { width: 100%; }
+  .home-page [data-node-id='1:338'] { font-size: 32px; }
+  .home-page [data-name='Knowledge article'] { flex: none; width: 100%; gap: 16px; }
+  .home-page [data-name='Article photograph'] { height: auto; aspect-ratio: 16 / 10; }
+  .home-page [data-name='Article copy'] { gap: 12px; }
+  .home-page [data-name='Article copy'] > div:nth-child(2) { font-size: 21px; }
+  .home-page [data-name='Article copy'] > p { font-size: 14px; line-height: 1.9; }
+  .home-page [data-name='Safety information'] { padding: 32px 16px; }
+  .home-page [data-name='Mountain newsletter'] { padding: 36px 16px; }
+  .home-page [data-name='Mountain newsletter'] > div:last-child { display: grid; gap: 12px; }
 }

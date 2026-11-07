@@ -18,6 +18,7 @@ import NotFoundPage from "./pages/NotFoundPage"
 import { resolveRoute } from "./lib/routes"
 import "./index.css"
 import "./home-responsive.css"
+import "./mobile.css"
 
 const route = resolveRoute(window.location.pathname, import.meta.env.BASE_URL)
 const params = new URLSearchParams(window.location.search)
