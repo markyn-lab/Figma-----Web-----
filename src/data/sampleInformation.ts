@@ -5,7 +5,7 @@ import type {
   OfficialSource,
   PeriodBoundary,
   SourceReference,
-} from "../types/mountain"
+} from "../types/mountain.ts"
 
 export const sampleAreas: MountainArea[] = [
   {

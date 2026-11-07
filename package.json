@@ -11,7 +11,10 @@
     "check:types": "tsc --noEmit --incremental false",
     "test": "node scripts/check-app.mjs",
     "test:browser": "node scripts/check-browser.mjs",
-    "check:manual": "node scripts/check-manual.mjs"
+    "check:manual": "node scripts/check-manual.mjs",
+    "review:queue": "node scripts/review-queue.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check": "node scripts/check.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",

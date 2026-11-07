@@ -1,6 +1,6 @@
 import type { ReactNode } from "react"
 import { contentMountainNames } from "../lib/catalog"
-import { informationUrl, mountainUrl, changesUrl, siteUrl, withDataset } from "../lib/routes"
+import { informationUrl, mountainUrl, changesUrl, siteUrl, withDataset, aboutInformationUrl } from "../lib/routes"
 export { informationUrl } from "../lib/routes"
 import type {
   Dataset,
@@ -70,9 +70,10 @@ export function PeriodBoundaryText({ value }: { value: PeriodBoundary }) {
     <Timestamp value={value.value.value} />
   )
 }
-export function InformationLayout({ title, children, parent, dataset = 'sample' }: {
-  title: string; children: ReactNode; dataset?: Dataset; parent?: { label: string; href: string }
+export function InformationLayout({ title, children, parent, dataset = 'sample', datasetPage = 'information' }: {
+  title: string; children: ReactNode; dataset?: Dataset; parent?: { label: string; href: string }; datasetPage?: 'information' | 'mountains' | 'changes' | 'aboutInformation'
 }) {
+  const datasetListUrl = datasetPage === 'mountains' ? mountainUrl() : datasetPage === 'changes' ? changesUrl() : datasetPage === 'aboutInformation' ? aboutInformationUrl() : informationUrl()
   return <div lang="ja" className="app-page min-h-screen bg-[#f8f9f6] font-['Noto_Sans_JP:Regular'] text-[#202e29]">
     <a href="#main-content" className="sr-only focus:not-sr-only focus:block focus:p-3">本文へ移動</a>
     <header className="border-b border-[#dce2da] bg-white px-4 py-3">
@@ -81,9 +82,10 @@ export function InformationLayout({ title, children, parent, dataset = 'sample' 
         <a href={withDataset(informationUrl(), dataset)} className="app-link py-3">登山情報一覧</a>
         <a href={withDataset(mountainUrl(), dataset)} className="app-link py-3">山別ページ</a>
         <a href={withDataset(changesUrl(), dataset)} className="app-link py-3">変更履歴</a>
+        <a href={withDataset(aboutInformationUrl(), dataset)} className="app-link py-3">掲載情報について</a>
       </nav>
     </header>
-    <main id="main-content" className="mx-auto max-w-5xl px-4 py-6 sm:px-5 sm:py-10">
+    <main id="main-content" tabIndex={-1} className="mx-auto max-w-5xl px-4 py-6 sm:px-5 sm:py-10">
       <nav aria-label="パンくずリスト" className="mb-5 text-xs leading-6 text-[#536159]">
         <ol className="flex flex-wrap gap-x-2">
           <li><a className="app-link" href={siteUrl()}>トップ</a><span aria-hidden="true"> /</span></li>
@@ -94,8 +96,8 @@ export function InformationLayout({ title, children, parent, dataset = 'sample' 
       <p className="text-xs font-bold tracking-widest text-[#285344]">MOUNTAIN INFORMATION</p>
       <h1 className="mt-3 text-2xl font-bold leading-relaxed sm:text-3xl">{title}</h1>
       <nav aria-label="データの種類" className="my-4 flex flex-wrap gap-4 text-sm">
-        <a className="app-link py-2" aria-current={dataset === 'real' ? 'page' : undefined} href={withDataset(informationUrl(), 'real')}>公式情報（手動登録）</a>
-        <a className="app-link py-2" aria-current={dataset === 'sample' ? 'page' : undefined} href={informationUrl()}>架空サンプル</a>
+        <a className="app-link py-2" aria-current={dataset === 'real' ? 'page' : undefined} href={withDataset(datasetListUrl, 'real')}>公式情報（手動登録）</a>
+        <a className="app-link py-2" aria-current={dataset === 'sample' ? 'page' : undefined} href={datasetListUrl}>架空サンプル</a>
       </nav>
       <aside className="my-5 rounded-lg border border-[#c6b583] bg-[#fff8e6] p-4 text-sm leading-6" aria-label={dataset === 'sample' ? 'サンプルデータについて' : '公式情報の確認範囲について'}>
         {dataset === 'sample' ? <><p className="font-bold">掲載情報はすべて架空のサンプルです。</p><p>山名・規制・日時・発表元・確認状況・変更履歴は説明用の設定です。example.com はサンプルURLで、実際の公式情報ではありません。登山判断には使用しないでください。</p></> : <><p className="font-bold">公式情報の手動登録・確認時点の記録です。</p><p>自動更新はありません。原文を確認した日時と、公式発表日時は異なります。古い発表の閲覧は現在の規制・営業状況の確認ではありません。出発前に必ず元の公式情報をご確認ください。</p></>}

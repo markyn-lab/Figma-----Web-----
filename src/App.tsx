@@ -1,4 +1,5 @@
-import { informationUrl, mountainUrl, changesUrl } from "./lib/routes"
+import HomeSearch from "./components/HomeSearch"
+import { informationUrl, mountainUrl, changesUrl, withDataset, aboutInformationUrl } from "./lib/routes"
 
 const assetPathPrefix = `${import.meta.env.BASE_URL}assets`;
 const imgMountainPhotograph = `${assetPathPrefix}/90a98.png`;
@@ -17,11 +18,6 @@ const imgArticlePhotograph2 = `${assetPathPrefix}/a2457.png`;
 const imgMountainMark = `${assetPathPrefix}/5e614.svg`;
 const imgBookmark1 = `${assetPathPrefix}/833b5.svg`;
 const imgMapPin = `${assetPathPrefix}/9a7a6.svg`;
-const imgSearch = `${assetPathPrefix}/689a3.svg`;
-const imgCalendarDays = `${assetPathPrefix}/3ea1f.svg`;
-const imgChevronDown = `${assetPathPrefix}/4db51.svg`;
-const imgSlidersHorizontal = `${assetPathPrefix}/bd49b.svg`;
-const imgSearch1 = `${assetPathPrefix}/17b70.svg`;
 const imgArrowUpRight = `${assetPathPrefix}/ad337.svg`;
 const imgMap = `${assetPathPrefix}/5f505.svg`;
 const imgArrowUpRight1 = `${assetPathPrefix}/647d2.svg`;
@@ -44,7 +40,7 @@ function RouteCollection({ className }: { className?: string }) {
       <div className="bg-white border border-[#dce2da] border-solid content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip relative rounded-[8px] self-stretch" data-node-id="1:90" data-name="Route card">
         <div className="content-stretch flex flex-col h-[210px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1:91" data-name="Route landscape">
           <div className="h-[210px] relative shrink-0 w-full" data-node-id="1:92" data-name="Mountain photograph">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph} />
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph} loading="lazy" decoding="async" />
           </div>
           <div className="absolute bg-white content-stretch flex items-start left-[16px] overflow-clip px-[10px] py-[5px] rounded-[4px] top-[16px]" data-node-id="1:93" data-name="Trip type">
             <p className="[word-break:break-word] font-['Noto_Sans_JP:Medium'] font-medium leading-[normal] relative shrink-0 text-[#202e29] text-[11px] whitespace-nowrap" data-node-id="1:94">
@@ -104,7 +100,7 @@ function RouteCollection({ className }: { className?: string }) {
       <div className="bg-white border border-[#dce2da] border-solid flex-[1_0_0] min-w-px overflow-clip relative rounded-[8px] self-stretch" data-node-id="1:115" data-name="Route card">
         <div className="absolute content-stretch flex flex-col h-[210px] items-start left-[-1px] overflow-clip right-[-1px] top-[-1px]" data-node-id="1:116" data-name="Route landscape">
           <div className="h-[210px] relative shrink-0 w-full" data-node-id="1:117" data-name="Mountain photograph">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph1} />
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph1} loading="lazy" decoding="async" />
           </div>
           <div className="absolute bg-white content-stretch flex items-start left-[16px] overflow-clip px-[10px] py-[5px] rounded-[4px] top-[16px]" data-node-id="1:118" data-name="Trip type">
             <p className="[word-break:break-word] font-['Noto_Sans_JP:Medium'] font-medium leading-[normal] relative shrink-0 text-[#202e29] text-[11px] whitespace-nowrap" data-node-id="1:119">
@@ -164,7 +160,7 @@ function RouteCollection({ className }: { className?: string }) {
       <div className="bg-white border border-[#dce2da] border-solid content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip relative rounded-[8px] self-stretch" data-node-id="1:140" data-name="Route card">
         <div className="content-stretch flex flex-col h-[210px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1:141" data-name="Route landscape">
           <div className="h-[210px] relative shrink-0 w-full" data-node-id="1:142" data-name="Mountain photograph">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph2} />
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph2} loading="lazy" decoding="async" />
           </div>
           <div className="absolute bg-white content-stretch flex items-start left-[16px] overflow-clip px-[10px] py-[5px] rounded-[4px] top-[16px]" data-node-id="1:143" data-name="Trip type">
             <p className="[word-break:break-word] font-['Noto_Sans_JP:Medium'] font-medium leading-[normal] relative shrink-0 text-[#202e29] text-[11px] whitespace-nowrap" data-node-id="1:144">
@@ -224,7 +220,7 @@ function RouteCollection({ className }: { className?: string }) {
       <div className="bg-white border border-[#dce2da] border-solid content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip relative rounded-[8px] self-stretch" data-node-id="1:165" data-name="Route card">
         <div className="content-stretch flex flex-col h-[210px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1:166" data-name="Route landscape">
           <div className="h-[210px] relative shrink-0 w-full" data-node-id="1:167" data-name="Mountain photograph">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph3} />
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMountainPhotograph3} loading="lazy" decoding="async" />
           </div>
           <div className="absolute bg-white content-stretch flex items-start left-[16px] overflow-clip px-[10px] py-[5px] rounded-[4px] top-[16px]" data-node-id="1:168" data-name="Trip type">
             <p className="[word-break:break-word] font-['Noto_Sans_JP:Medium'] font-medium leading-[normal] relative shrink-0 text-[#202e29] text-[11px] whitespace-nowrap" data-node-id="1:169">
@@ -288,7 +284,8 @@ function RouteCollection({ className }: { className?: string }) {
 export default function MarkynLab() {
   return (
     <div className="home-page bg-[#f8f9f6] content-stretch flex flex-col items-start relative size-full" data-node-id="1:2" data-name="markyn-lab｜登山情報サイト">
-      <div className="bg-white content-stretch flex h-[88px] items-center justify-between overflow-clip px-[64px] relative shrink-0 w-full" data-node-id="1:3" data-name="Navigation">
+      <a href="#home-content" className="sr-only focus:not-sr-only focus:block focus:p-3 focus-visible:outline-2 focus-visible:outline-[#285344]">本文へ移動</a>
+      <header className="bg-white content-stretch flex h-[88px] items-center justify-between overflow-clip px-[64px] relative shrink-0 w-full" data-node-id="1:3" data-name="Navigation">
         <div className="content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0" data-node-id="1:4" data-name="Brand">
           <div className="h-[34px] relative shrink-0 w-[42px]" data-node-id="1:5" data-name="Mountain mark">
             <div className="absolute inset-[-6.85%_-2.18%_-1.3%_-2.15%]">
@@ -302,37 +299,38 @@ export default function MarkynLab() {
             <p className="font-['Inter:Medium'] font-medium not-italic relative shrink-0 text-[9px] w-[128px] whitespace-pre-wrap" data-node-id="1:8">{`     FIND YOUR NEXT TRAIL`}</p>
           </div>
         </div>
-        <div className="[word-break:break-word] content-stretch flex font-['Noto_Sans_JP:Medium'] font-medium gap-[36px] items-center leading-[normal] overflow-clip relative shrink-0 text-[#202e29] text-[14px] whitespace-nowrap" data-node-id="1:9" data-name="Main navigation">
-          <a href={informationUrl()} className="relative shrink-0" data-node-id="1:10">
-            山・ルートを探す
+        <nav aria-label="トップのナビゲーション" className="[word-break:break-word] content-stretch flex font-['Noto_Sans_JP:Medium'] font-medium gap-[36px] items-center leading-[normal] overflow-clip relative shrink-0 text-[#202e29] text-[14px] whitespace-nowrap" data-node-id="1:9" data-name="Main navigation">
+          <a href={withDataset(informationUrl(), 'real')} className="relative shrink-0" data-node-id="1:10">
+            登山情報を探す
           </a>
-          <a href={mountainUrl()} className="relative shrink-0" data-node-id="1:11">
+          <a href={withDataset(mountainUrl(), 'real')} className="relative shrink-0" data-node-id="1:11">
             山別ページ
           </a>
-          <a href={changesUrl()} className="relative shrink-0" data-node-id="1:12">
+          <a href={withDataset(changesUrl(), 'real')} className="relative shrink-0" data-node-id="1:12">
             変更履歴
           </a>
           <a href="#seasonal-features" className="relative shrink-0" data-node-id="1:13">
             特集・読みもの
           </a>
-        </div>
+        </nav>
         <div className="content-stretch flex gap-[24px] items-center overflow-clip relative shrink-0" data-node-id="1:14" data-name="Member actions">
           <div className="relative shrink-0 size-[20px]" data-node-id="1:15" data-name="bookmark">
             <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBookmark1} />
           </div>
           <p className="[word-break:break-word] font-['Noto_Sans_JP:Regular'] font-normal leading-[normal] relative shrink-0 text-[#202e29] text-[13px] whitespace-nowrap" data-node-id="1:17">
-            ログイン
+            ログイン（準備中）
           </p>
           <div className="bg-[#285344] content-stretch flex h-[40px] items-center overflow-clip px-[18px] relative rounded-[4px] shrink-0" data-node-id="1:18" data-name="Join">
             <p className="[word-break:break-word] font-['Noto_Sans_JP:Medium'] font-medium leading-[normal] relative shrink-0 text-[13px] text-white whitespace-nowrap" data-node-id="1:19">
-              無料ではじめる
+              会員登録は準備中
             </p>
           </div>
         </div>
-      </div>
+      </header>
+      <main id="home-content" tabIndex={-1} className="content-stretch flex flex-col items-start w-full">
       <div className="bg-[#163b30] content-stretch flex flex-col h-[690px] items-start justify-between overflow-clip pb-[27px] pt-[65px] px-[80px] relative shrink-0 w-full" data-node-id="1:20" data-name="Explore hero｜山を探す">
         <div className="absolute h-[690px] left-0 top-0 w-[1440px]" data-node-id="1:21" data-name="Alpine panorama">
-          <img alt="" className="absolute inset-0 max-w-none object-cover object-[65%_center] pointer-events-none size-full" src={imgAlpinePanorama} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover object-[65%_center] pointer-events-none size-full" src={imgAlpinePanorama} fetchPriority="high" decoding="async" />
         </div>
         <div className="absolute bg-gradient-to-r from-[rgba(16,40,32,0.72)] h-[690px] left-0 to-[rgba(17,42,37,0.06)] top-0 via-[65%] via-[rgba(19,43,37,0.19)] w-[1440px]" data-node-id="1:22" data-name="Photo shade" />
         <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-[760px]" data-node-id="1:23" data-name="Hero introduction">
@@ -345,10 +343,10 @@ export default function MarkynLab() {
               EXPLORE THE MOUNTAINS
             </p>
           </div>
-          <div className="[word-break:break-word] font-['Noto_Serif_JP:SemiBold'] font-semibold leading-[0] min-w-full relative shrink-0 text-[56px] text-white w-[min-content]" data-node-id="1:28">
-            <p className="leading-[1.5] mb-0">まだ知らない景色に、</p>
-            <p className="leading-[1.5]">会いにいこう。</p>
-          </div>
+          <h1 className="[word-break:break-word] font-['Noto_Serif_JP:SemiBold'] font-semibold leading-[0] min-w-full relative shrink-0 text-[56px] text-white w-[min-content]" data-node-id="1:28">
+            <span className="block leading-[1.5] mb-0">まだ知らない景色に、</span>
+            <span className="block leading-[1.5]">会いにいこう。</span>
+          </h1>
           <div className="[word-break:break-word] font-['Noto_Sans_JP:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[16px] text-white w-[min-content]" data-node-id="1:29">
             <p className="leading-[1.9] mb-0">心に残る山も、自分に合うルートも。</p>
             <p className="leading-[1.9]">次の一歩は、ここからはじまる。</p>
@@ -371,61 +369,7 @@ export default function MarkynLab() {
               </p>
             </div>
           </div>
-          <div className="bg-white content-stretch flex h-[100px] items-center justify-between overflow-clip px-[8px] relative rounded-[8px] shadow-[0px_6px_25px_0px_rgba(16,40,32,0.14)] shrink-0 w-full" data-node-id="1:38" data-name="Search bar">
-            <div className="border-[#dce2da] border-r border-solid content-stretch flex gap-[14px] h-[58px] items-center overflow-clip px-[24px] relative shrink-0 w-[440px]" data-node-id="1:39" data-name="Search field">
-              <div className="relative shrink-0 size-[22px]" data-node-id="1:40" data-name="search">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSearch} />
-              </div>
-              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[7px] items-start leading-[normal] min-w-px overflow-clip relative text-[#6b756f]" data-node-id="1:42" data-name="Field content">
-                <p className="font-['Noto_Sans_JP:Regular'] font-normal relative shrink-0 text-[11px] whitespace-nowrap" data-node-id="1:43">
-                  山名・エリア
-                </p>
-                <p className="font-['Noto_Sans_JP:Medium'] font-medium min-w-full relative shrink-0 text-[14px] w-[min-content]" data-node-id="1:44">
-                  山の名前、地域を入力
-                </p>
-              </div>
-            </div>
-            <div className="border-[#dce2da] border-r border-solid content-stretch flex gap-[14px] h-[58px] items-center overflow-clip px-[24px] relative shrink-0 w-[230px]" data-node-id="1:45" data-name="Search field">
-              <div className="relative shrink-0 size-[22px]" data-node-id="1:46" data-name="calendar-days">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCalendarDays} />
-              </div>
-              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[7px] items-start leading-[normal] min-w-px overflow-clip relative" data-node-id="1:48" data-name="Field content">
-                <p className="font-['Noto_Sans_JP:Regular'] font-normal relative shrink-0 text-[#6b756f] text-[11px] whitespace-nowrap" data-node-id="1:49">
-                  日程
-                </p>
-                <p className="font-['Noto_Sans_JP:Medium'] font-medium min-w-full relative shrink-0 text-[#202e29] text-[14px] w-[min-content]" data-node-id="1:50">
-                  すべての日程
-                </p>
-              </div>
-              <div className="relative shrink-0 size-[14px]" data-node-id="1:51" data-name="chevron-down">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChevronDown} />
-              </div>
-            </div>
-            <div className="border-[#dce2da] border-r border-solid content-stretch flex gap-[14px] h-[58px] items-center overflow-clip px-[24px] relative shrink-0 w-[230px]" data-node-id="1:53" data-name="Search field">
-              <div className="relative shrink-0 size-[22px]" data-node-id="1:54" data-name="sliders-horizontal">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSlidersHorizontal} />
-              </div>
-              <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[7px] items-start leading-[normal] min-w-px overflow-clip relative" data-node-id="1:56" data-name="Field content">
-                <p className="font-['Noto_Sans_JP:Regular'] font-normal relative shrink-0 text-[#6b756f] text-[11px] whitespace-nowrap" data-node-id="1:57">
-                  難易度
-                </p>
-                <p className="font-['Noto_Sans_JP:Medium'] font-medium min-w-full relative shrink-0 text-[#202e29] text-[14px] w-[min-content]" data-node-id="1:58">
-                  すべてのレベル
-                </p>
-              </div>
-              <div className="relative shrink-0 size-[14px]" data-node-id="1:59" data-name="chevron-down">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChevronDown} />
-              </div>
-            </div>
-            <div className="bg-[#285344] content-stretch flex gap-[12px] h-[58px] items-center overflow-clip px-[37px] relative rounded-[4px] shrink-0" data-node-id="1:61" data-name="Search action">
-              <div className="relative shrink-0 size-[20px]" data-node-id="1:62" data-name="search">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSearch1} />
-              </div>
-              <p className="[word-break:break-word] font-['Noto_Sans_JP:Medium'] font-medium leading-[normal] relative shrink-0 text-[14px] text-white whitespace-nowrap" data-node-id="1:64">
-                山・ルートを探す
-              </p>
-            </div>
-          </div>
+          <HomeSearch />
           <div className="[word-break:break-word] content-stretch flex font-['Noto_Sans_JP:Regular'] font-normal gap-[16px] items-center leading-[normal] overflow-clip relative shrink-0 text-[11px] whitespace-nowrap" data-node-id="1:65" data-name="Popular searches">
             <p className="relative shrink-0 text-[rgba(255,255,255,0.75)]" data-node-id="1:66">
               人気のキーワード
@@ -620,7 +564,7 @@ export default function MarkynLab() {
         </div>
         <div className="content-stretch flex flex-[1_0_0] flex-col h-[550px] items-start min-w-px overflow-clip relative" data-node-id="1:248" data-name="Planning landscape">
           <div className="h-[550px] relative shrink-0 w-full" data-node-id="1:249" data-name="Walking the ridge">
-            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgWalkingTheRidge} />
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgWalkingTheRidge} loading="lazy" decoding="async" />
           </div>
           <div className="absolute content-stretch flex gap-[8px] items-center overflow-clip right-[28px] top-[28px]" data-node-id="1:250" data-name="Field note">
             <div className="bg-[#163b30] relative rounded-[100px] shrink-0 size-[6px]" data-node-id="1:251" data-name="Marker" />
@@ -758,7 +702,7 @@ export default function MarkynLab() {
         <div className="content-stretch flex gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1:308" data-name="Autumn stories">
           <div className="bg-[#163b30] content-stretch flex flex-col h-[350px] items-start justify-between overflow-clip p-[32px] relative rounded-[8px] shrink-0 w-[800px]" data-node-id="1:309" data-name="Autumn hiking feature">
             <div className="absolute h-[350px] left-0 top-0 w-[800px]" data-node-id="1:310" data-name="Autumn mountain landscape">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAutumnMountainLandscape} />
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAutumnMountainLandscape} loading="lazy" decoding="async" />
             </div>
             <div className="absolute bg-gradient-to-b from-[rgba(23,37,29,0.03)] h-[350px] left-0 to-[rgba(24,39,29,0.88)] top-0 w-[800px]" data-node-id="1:311" data-name="Editorial scrim" />
             <div className="bg-white content-stretch flex items-start overflow-clip px-[12px] py-[6px] relative rounded-[4px] shrink-0" data-node-id="1:312" data-name="Season tag">
@@ -787,7 +731,7 @@ export default function MarkynLab() {
           </div>
           <div className="bg-[#f0eee6] content-stretch flex flex-[1_0_0] flex-col h-[350px] items-start min-w-px overflow-clip relative rounded-[8px]" data-node-id="1:322" data-name="Autumn equipment feature">
             <div className="h-[178px] relative shrink-0 w-full" data-node-id="1:323" data-name="Autumn hiking equipment">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAutumnHikingEquipment} />
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAutumnHikingEquipment} loading="lazy" decoding="async" />
             </div>
             <div className="content-stretch flex flex-col gap-[14px] items-start overflow-clip p-[26px] relative shrink-0 w-full" data-node-id="1:324" data-name="Equipment story">
               <p className="[word-break:break-word] font-['Noto_Sans_JP:Regular'] font-normal leading-[normal] relative shrink-0 text-[#a46d37] text-[10px] whitespace-nowrap" data-node-id="1:325">
@@ -811,7 +755,7 @@ export default function MarkynLab() {
       </div>
       <div className="bg-[#163b30] content-stretch flex flex-col gap-[22px] h-[460px] items-start overflow-clip px-[80px] py-[48px] relative shrink-0 w-full" data-node-id="1:331" data-name="Learn hero｜登山の知識">
         <div className="absolute h-[460px] left-0 top-0 w-[1440px]" data-node-id="1:332" data-name="Forest trail">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgForestTrail} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgForestTrail} loading="lazy" decoding="async" />
         </div>
         <div className="absolute bg-gradient-to-r from-[rgba(10,36,26,0.87)] h-[460px] left-0 to-[rgba(12,39,26,0.13)] top-0 via-[70%] via-[rgba(13,40,27,0.19)] w-[1440px]" data-node-id="1:333" data-name="Forest scrim" />
         <div className="content-stretch flex gap-[14px] items-center overflow-clip relative shrink-0" data-node-id="1:334" data-name="Chapter">
@@ -870,7 +814,7 @@ export default function MarkynLab() {
         <div className="content-stretch flex flex-col md:flex-row gap-[32px] items-start overflow-clip relative shrink-0 w-full">
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[20px] items-start min-w-px overflow-clip relative" data-node-id="1:357" data-name="Knowledge article">
             <div className="h-[192px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:358" data-name="Article photograph">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgArticlePhotograph} />
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgArticlePhotograph} loading="lazy" decoding="async" />
             </div>
             <div className="content-stretch flex flex-col gap-[13px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1:359" data-name="Article copy">
               <div className="[word-break:break-word] content-stretch flex items-center justify-between leading-[normal] overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="1:360" data-name="Article metadata">
@@ -900,7 +844,7 @@ export default function MarkynLab() {
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[20px] items-start min-w-px overflow-clip relative" data-node-id="1:369" data-name="Knowledge article">
             <div className="h-[192px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:370" data-name="Article photograph">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgArticlePhotograph1} />
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgArticlePhotograph1} loading="lazy" decoding="async" />
             </div>
             <div className="content-stretch flex flex-col gap-[13px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1:371" data-name="Article copy">
               <div className="[word-break:break-word] content-stretch flex items-center justify-between leading-[normal] overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="1:372" data-name="Article metadata">
@@ -930,7 +874,7 @@ export default function MarkynLab() {
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[20px] items-start min-w-px overflow-clip relative" data-node-id="1:381" data-name="Knowledge article">
             <div className="h-[192px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:382" data-name="Article photograph">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgArticlePhotograph2} />
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgArticlePhotograph2} loading="lazy" decoding="async" />
             </div>
             <div className="content-stretch flex flex-col gap-[13px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1:383" data-name="Article copy">
               <div className="[word-break:break-word] content-stretch flex items-center justify-between leading-[normal] overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="1:384" data-name="Article metadata">
@@ -1018,7 +962,7 @@ export default function MarkynLab() {
             </div>
             <div className="bg-[#285344] content-stretch flex gap-[12px] h-[54px] items-center justify-center overflow-clip relative shrink-0 w-[130px]" data-node-id="1:420" data-name="Subscribe">
               <p className="[word-break:break-word] font-['Noto_Sans_JP:Medium'] font-medium leading-[normal] relative shrink-0 text-[13px] text-white whitespace-nowrap" data-node-id="1:421">
-                登録する
+                準備中
               </p>
               <div className="relative shrink-0 size-[16px]" data-node-id="1:422" data-name="arrow-right">
                 <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrowRight4} />
@@ -1026,11 +970,12 @@ export default function MarkynLab() {
             </div>
           </div>
           <p className="[word-break:break-word] font-['Noto_Sans_JP:Regular'] font-normal leading-[normal] relative shrink-0 text-[#6b756f] text-[10px] w-full" data-node-id="1:424">
-            プライバシーポリシーに同意のうえご登録ください。いつでも配信停止できます。
+            メール配信は現在準備中です。入力・登録・配信はできません。
           </p>
         </div>
       </div>
-      <div className="bg-[#163b30] content-stretch flex flex-col gap-[36px] items-start overflow-clip pb-[26px] pt-[50px] px-[80px] relative shrink-0 w-full" data-node-id="1:425" data-name="Footer">
+      </main>
+      <footer className="bg-[#163b30] content-stretch flex flex-col gap-[36px] items-start overflow-clip pb-[26px] pt-[50px] px-[80px] relative shrink-0 w-full" data-node-id="1:425" data-name="Footer">
         <div className="content-stretch flex items-start justify-between overflow-clip relative shrink-0 w-full" data-node-id="1:426" data-name="Footer content">
           <div className="content-stretch flex flex-col gap-[20px] items-start overflow-clip relative shrink-0 w-[430px]" data-node-id="1:427" data-name="About the site">
             <div className="content-stretch flex gap-[12px] items-center overflow-clip relative shrink-0" data-node-id="1:428" data-name="Brand">
@@ -1104,12 +1049,12 @@ export default function MarkynLab() {
             <p className="relative shrink-0" data-node-id="1:454">
               プライバシーポリシー
             </p>
-            <p className="relative shrink-0" data-node-id="1:455">
+            <a href={withDataset(aboutInformationUrl(), 'real')} className="relative shrink-0 underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4" data-node-id="1:455">
               掲載情報について
-            </p>
+            </a>
           </div>
         </div>
-      </div>
+      </footer>
     </div>
   );
 }

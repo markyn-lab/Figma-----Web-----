@@ -1,10 +1,41 @@
-import type { ChangeHistory, ManualCheck, ManualInformation, ManualRevision } from '../types/mountain'
+import type { ChangeHistory, ManualCheck, ManualInformation, ManualRevision, ReviewEvent } from '../types/mountain.ts'
+
+// 内容変更の履歴は増やさず、掲載時の確認状態と各確認試行を版ごとに並べる。
+export function buildReviewEvents(revisions: ManualRevision[], checks: ManualCheck[]): ReviewEvent[] {
+  const registered: ReviewEvent[] = revisions.map(({ record }) => ({
+    id: `${record.id}-review-at-revision-${record.revision}`,
+    informationId: record.id,
+    revision: record.revision,
+    kind: 'registered',
+    recordedAt: record.siteUpdatedAt,
+    attemptedAt: record.verification.lastAttemptedAt,
+    lastVerifiedAt: record.verification.lastVerifiedAt,
+    outcome: record.review.monitoring === 'paused' ? 'paused' : record.verification.state,
+    nextReviewAt: record.verification.state === 'verified' ? record.review.reviewDueAt : null,
+    note: record.verification.note ?? record.review.evidenceNote,
+  }))
+  const rechecked: ReviewEvent[] = checks.map((check, index) => ({
+    id: `${check.informationId}-review-attempt-${index}`,
+    informationId: check.informationId,
+    revision: check.revision,
+    kind: 'rechecked',
+    recordedAt: check.attemptedAt,
+    attemptedAt: check.attemptedAt,
+    lastVerifiedAt: check.outcome === 'verified' ? check.attemptedAt : null,
+    outcome: check.outcome,
+    nextReviewAt: check.outcome === 'verified' ? check.nextReviewAt ?? null : null,
+    note: check.note,
+  }))
+  return [...registered, ...rechecked].sort((a, b) => Date.parse(b.recordedAt) - Date.parse(a.recordedAt) || b.revision - a.revision || a.id.localeCompare(b.id))
+}
 
 export function applyManualCheck(record: ManualInformation, check: ManualCheck): ManualInformation {
+  if (!['verified', 'check_failed', 'paused'].includes(check.outcome)) throw new Error('確認結果の種別が不正です。')
   if (check.revision !== record.revision) throw new Error('確認対象の版が一致しません。')
   if (!Number.isFinite(Date.parse(check.attemptedAt)) || !check.note.trim()) throw new Error('確認日時と確認メモが必要です。')
   if (check.nextReviewAt && !Number.isFinite(Date.parse(check.nextReviewAt))) throw new Error('再確認期限が不正です。')
   if (check.informationId !== record.id) throw new Error('確認記録の情報IDが一致しません。')
+  if (Date.parse(check.attemptedAt) < Date.parse(record.siteUpdatedAt)) throw new Error('掲載内容の更新より前の確認を、その版に適用できません。')
   if (Date.parse(check.attemptedAt) < Date.parse(record.verification.lastAttemptedAt ?? record.siteCreatedAt)) throw new Error('確認日時を過去へ戻せません。')
   if (check.outcome === 'verified' && (!check.contentMatchesSaved || !check.nextReviewAt || Date.parse(check.nextReviewAt) <= Date.parse(check.attemptedAt))) throw new Error('確認成功には保存内容との一致と次の確認期限が必要です。')
   return { ...record,

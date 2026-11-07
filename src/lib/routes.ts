@@ -3,13 +3,15 @@ export const siteUrl = (path = '') => `${import.meta.env.BASE_URL}${path}`
 export const informationUrl = (id?: string) => siteUrl(`information/${id ? `${encodeURIComponent(id)}/` : ''}`)
 export const mountainUrl = (id?: string) => siteUrl(`mountains/${id ? `${encodeURIComponent(id)}/` : ''}`)
 export const changesUrl = () => siteUrl('changes/')
-export type Route = { page: 'home' | 'information' | 'mountains' | 'changes' | 'notFound' } | { page: 'informationDetail' | 'mountainDetail'; id: string }
+export const aboutInformationUrl = () => siteUrl('about-information/')
+export type Route = { page: 'home' | 'information' | 'mountains' | 'changes' | 'aboutInformation' | 'notFound' } | { page: 'informationDetail' | 'mountainDetail'; id: string }
 export function resolveRoute(pathname: string, base: string): Route {
   const basePath = new URL(base, 'https://example.com').pathname.replace(/\/$/, '')
   const path = pathname.replace(/\/index\.html$/, '').replace(/\/$/, '')
   if (path === basePath) return { page: 'home' }
   if (!path.startsWith(`${basePath}/`)) return { page: 'notFound' }
   const relative = path.slice(basePath.length + 1)
+  if (relative === 'about-information') return { page: 'aboutInformation' }
   if (relative === 'information' || relative === 'mountains' || relative === 'changes') return { page: relative }
   const match = /^(information|mountains)\/([^/]+)$/.exec(relative)
   if (!match) return { page: 'notFound' }
@@ -19,7 +21,7 @@ export function resolveRoute(pathname: string, base: string): Route {
 // 一覧から詳細に渡す条件だけを復元する。外部URLへの遷移は許可しない。
 export const listReturnUrl = (params: URLSearchParams) => {
   const result = new URLSearchParams()
-  for (const key of ['dataset', 'q', 'region', 'category', 'restriction', 'verification', 'sort']) {
+  for (const key of ['dataset', 'mountain', 'q', 'region', 'category', 'restriction', 'verification', 'sort']) {
     const value = params.get(key)
     if (value) result.set(key, value)
   }

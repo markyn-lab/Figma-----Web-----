@@ -6,7 +6,7 @@ export function FilterSelect({ name, label, options, params }: { name: string; l
   return <label className="block min-w-0 text-sm"><span className="mb-2 block font-bold">{label}</span>
     <select name={name} defaultValue={value} className="app-input">
       <option value="">すべて</option>
-      {value && !(value in options) && <option value={value}>不明な条件（{value}）</option>}
+      {value && !Object.prototype.hasOwnProperty.call(options, value) && <option value={value}>不明な条件（{value}）</option>}
       {Object.entries(options).map(([id,text]) => <option key={id} value={id}>{text}</option>)}
     </select>
   </label>

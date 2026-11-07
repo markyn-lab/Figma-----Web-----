@@ -1,10 +1,17 @@
 /* 既存トップの写真・配色は維持。狭い画面でのみ固定幅を解除する。 */
+@media (min-width: 1101px) and (max-width: 1280px) {
+  /* 固定幅の合計が検索欄を超える幅でも、送信ボタンを切り取らない。 */
+  .home-page [data-name='Search bar'] { height: auto; min-height: 100px; flex-wrap: wrap; padding: 8px; gap: 8px; }
+  .home-page [data-name='Search field'] { flex: 1 1 200px; width: auto; padding-inline: 16px; }
+  .home-page .home-search-primary { flex-basis: 300px; }
+  .home-page [data-name='Search action'] { justify-content: center; flex: 1 1 180px; padding-inline: 16px; }
+}
 @media (max-width: 1100px) {
   .home-page [data-name='Navigation'] { height: auto; min-height: 88px; flex-wrap: wrap; gap: 12px; padding: 16px 24px; }
   .home-page [data-name='Main navigation'] { flex-wrap: wrap; gap: 12px 24px; }
   .home-page [data-name='Main navigation'] a { display: inline-block; padding-block: 10px; }
   .home-page [data-name='Navigation'] a:focus-visible { outline: 2px solid #285344; outline-offset: 3px; }
-  .home-page > div:not([data-name='Navigation']) { padding-inline: 24px; }
+  .home-page > main > div, .home-page > footer { padding-inline: 24px; }
   .home-page [data-name='Explore hero｜山を探す'] { height: auto; min-height: 690px; gap: 48px; }
   .home-page [data-name='Alpine panorama'], .home-page [data-name='Photo shade'], .home-page [data-name='Forest trail'], .home-page [data-name='Forest scrim'] { width: 100%; height: 100%; }
   .home-page [data-name='Hero introduction'], .home-page [data-name='Heading'], .home-page [data-name='Feature copy'] { width: 100%; min-width: 0; }
@@ -27,6 +34,7 @@
   .home-page [data-name='Autumn stories'] > div { width: 100%; flex: none; }
   .home-page [data-name='Autumn mountain landscape'], .home-page [data-name='Editorial scrim'] { width: 100%; }
   .home-page [data-name='Autumn equipment feature'] { height: auto; }
+  .home-page h1 { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
   .home-page p { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
   .home-page [data-name='Safety information'], .home-page [data-name='Mountain newsletter'] { flex-direction: column; align-items: stretch; gap: 24px; }
   .home-page [data-name='Safety message'], .home-page [data-name='Newsletter introduction'], .home-page [data-name='Newsletter signup'], .home-page [data-name='Official information'] { width: 100%; flex: none; }
@@ -38,7 +46,7 @@
 @media (max-width: 600px) {
   .home-page [data-name='Member actions'] { display: none; }
   .home-page [data-name='Main navigation'] { width: 100%; font-size: 12px; gap: 8px 20px; }
-  .home-page [data-name='Hero introduction'] > div:nth-child(2) { font-size: clamp(32px, 8vw, 44px); }
+  .home-page [data-name='Hero introduction'] > h1 { font-size: clamp(26px, 8vw, 44px); }
   .home-page [data-name='Search field'], .home-page [data-name='Search action'] { flex-basis: 100%; border-right: 0; }
   .home-page [data-name='Route collection'] { grid-template-columns: minmax(0, 1fr); }
   .home-page [data-name='Mountain name'] { flex-wrap: wrap; gap: 8px; }

@@ -1,5 +1,5 @@
-import { sampleInformation } from './sampleInformation'
-import type { ChangeHistory, InformationContent } from '../types/mountain'
+import { sampleInformation } from './sampleInformation.ts'
+import type { ChangeHistory, InformationContent } from '../types/mountain.ts'
 
 // 内容の変更だけを記録する。確認の試行・成功はverificationに保持する。
 export const sampleHistories: ChangeHistory[] = sampleInformation.flatMap(item => {

@@ -6,6 +6,7 @@ import InformationDetailPage from './pages/InformationDetailPage'
 import MountainsPage from './pages/MountainsPage'
 import MountainDetailPage from './pages/MountainDetailPage'
 import ChangesPage from './pages/ChangesPage'
+import AboutInformationPage from './pages/AboutInformationPage'
 import NotFoundPage from './pages/NotFoundPage'
 import { resolveRoute } from './lib/routes'
 import './index.css'
@@ -20,9 +21,10 @@ function CurrentPage() {
     case 'information': return <InformationPage params={params} />
     case 'informationDetail': return <InformationDetailPage id={route.id} params={params} />
     case 'mountains': return <MountainsPage params={params} />
-    case 'mountainDetail': return <MountainDetailPage id={route.id} />
+    case 'mountainDetail': return <MountainDetailPage id={route.id} params={params} />
     case 'changes': return <ChangesPage params={params} />
-    default: return <NotFoundPage />
+    case 'aboutInformation': return <AboutInformationPage params={params} />
+    default: return <NotFoundPage params={params} />
   }
 }
 ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><CurrentPage /></React.StrictMode>)

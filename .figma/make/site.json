@@ -1,11 +1,12 @@
 {
   "title": "山歩のすすめ",
-  "description": "Figmaデザインを忠実に再現したWebサイトで、デザインのレイアウトや画像、文字、色をそのまま確認できます。",
+  "description": "白山・御嶽山・槍ヶ岳の公式発表を手動で確認した登山情報サイト。対象区間、発表日、確認日時、出典を確認できます。最新状況は元の公式情報をご確認ください。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
-  }
+  },
+  "language": "ja"
 }

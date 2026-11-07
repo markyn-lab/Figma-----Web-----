@@ -3,11 +3,14 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import fs from 'node:fs'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
-import siteConfiguration from './.figma/make/site.json'
+import siteConfiguration from './.figma/make/site.json' with { type: 'json' }
 import { catalog } from './src/lib/catalog.ts'
 import { manualValidationErrors } from './src/data/official/index.ts'
 
+
+const configDirectory = path.dirname(fileURLToPath(import.meta.url))
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
@@ -33,7 +36,7 @@ react(),
     ],
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, './src'),
+        '@': path.resolve(configDirectory, './src'),
       },
     },
     server: {
@@ -65,6 +68,7 @@ function informationStaticPage(): Plugin {
         { path: 'information/index.html', title: '登山情報一覧' },
         { path: 'mountains/index.html', title: '山別ページ' },
         { path: 'changes/index.html', title: '変更履歴' },
+        { path: 'about-information/index.html', title: '掲載情報について' },
         ...catalog.information.map(item => ({ path: `information/${encodeURIComponent(item.id)}/index.html`, title: item.content.title })),
         ...catalog.mountains.map(item => ({ path: `mountains/${encodeURIComponent(item.id)}/index.html`, title: item.name })),
         { path: '404.html', title: 'ページが見つかりません' },
@@ -425,9 +429,9 @@ function figmaMakeKitPlugin(options: { storiesGlob: string | string[] }): Plugin
  * path, such as `libraries/<name>/`.
  */
 function figmaLinkedPackageSourcemaps(): Plugin {
-  const packageJson = JSON.parse(fs.readFileSync(path.resolve(__dirname, 'package.json'), 'utf8'))
+  const packageJson = JSON.parse(fs.readFileSync(path.resolve(configDirectory, 'package.json'), 'utf8'))
   const linkedPackages = Object.keys({ ...packageJson.dependencies, ...packageJson.devDependencies }).flatMap((name) => {
-    const installedDir = path.resolve(__dirname, 'node_modules', name)
+    const installedDir = path.resolve(configDirectory, 'node_modules', name)
     try {
       const realDir = fs.realpathSync(installedDir)
       return realDir.split(path.sep).includes('node_modules') ? [] : [{ installedDir, realDir }]

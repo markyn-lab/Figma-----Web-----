@@ -1,6 +1,8 @@
 import { effectiveVerification, verificationText } from '../lib/freshness'
 import { useReviewClock } from '../hooks/useReviewClock'
 import ReviewStatus from '../components/ReviewStatus'
+import ReviewHistory from '../components/ReviewHistory'
+import { reviewsForInformation, datasetFromParams } from '../lib/catalog'
 import { catalog, getInformation, contentAreaNames, contentRegionIds, regions, getMountain, historiesFor, datasetForInformation } from "../lib/catalog"
 import { mountainUrl, listReturnUrl } from "../lib/routes"
 import HistoryList from "../components/HistoryList"
@@ -143,7 +145,7 @@ function InformationDetails({
               <p className="text-xs text-[#536159]">
                 公式発表日{sample ? '（架空）' : ''}：
                 {reference.publishedAt.kind === "unknown" ? (
-                  "不明"
+                  `不明：${reference.publishedAt.reason}`
                 ) : reference.publishedAt.value.precision === "date" ? (
                   <time dateTime={reference.publishedAt.value.value}>
                     {reference.publishedAt.value.value}
@@ -162,7 +164,7 @@ function InformationDetails({
 
 export default function InformationDetailPage({ id, params }: { id: string; params: URLSearchParams }) {
   const information = getInformation(id)
-  const dataset = datasetForInformation(id)
+  const dataset = information ? datasetForInformation(id) : datasetFromParams(params)
   const returnParams = new URLSearchParams(params)
   if (dataset === 'real') returnParams.set('dataset', 'real')
   else returnParams.delete('dataset')
@@ -177,6 +179,7 @@ export default function InformationDetailPage({ id, params }: { id: string; para
       ) : (
         <p>指定された情報はありません。</p>
       )}
+      {information && dataset === 'real' && <ReviewHistory events={reviewsForInformation(id)} currentRevision={information.revision} />}
       {information && <section className="mt-8"><h2 className="text-xl font-bold">この情報の変更履歴</h2><HistoryList histories={historiesFor({ informationId: id })} /></section>}
       <a
         href={listReturnUrl(returnParams)}

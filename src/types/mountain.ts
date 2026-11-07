@@ -38,6 +38,12 @@ export interface Mountain {
   prefectureCodes: string[]
   elevationMeters: KnownOrUnknown<number>
   location: KnownOrUnknown<{ latitude: number; longitude: number }>
+  basicInformationSource?: {
+    summitName: string
+    sourceReferences: SourceReference[]
+    verifiedAt: ISODateTime
+    note: string
+  }
 }
 export type OfficialSourceKind = "national_government" | "local_government" | "trail_manager" | "road_manager" | "mountain_hut" | "transport_operator" | "other_official"
 export interface OfficialSource {
@@ -127,5 +133,19 @@ export interface ManualCheck {
   // verifiedのときだけ原文と保存内容が一致したことを明示する。
   contentMatchesSaved?: true
   nextReviewAt?: ISODateTime
+  note: string
+}
+
+// 掲載時の確認状態と、その後の確認試行を同じ一覧に表示するための形式。
+export interface ReviewEvent {
+  id: string
+  informationId: InformationId
+  revision: number
+  kind: 'registered' | 'rechecked'
+  recordedAt: ISODateTime
+  attemptedAt: ISODateTime | null
+  lastVerifiedAt: ISODateTime | null
+  outcome: VerificationState | 'paused'
+  nextReviewAt: ISODateTime | null
   note: string
 }
