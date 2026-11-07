@@ -35,6 +35,16 @@
 
 `npm run test:browser` は開発版と静的ビルド版で既存操作に加え、320/375/390/430/768pxのタッチ・キーボード操作を確認する。`TEST_MOBILE_ONLY=1 npm run test:browser` は追加の重点確認のみ。ビルドと静的版のブラウザ検証は同時実行せず、`npm run check` 完了後にブラウザ検証を実行する。iPhone Safari・VoiceOver・実機キーボードは別途確認が必要。
 
+## 山岳図鑑の100座収録（2026-11-07）
+
+`/explore/` と `/explore/{id}/` を日本百名山100座へ拡張した。別の主要ページ・独立セクション・ナビ項目は追加していない。検索は従来の地域・標高・山名・読み・並び順を利用し、一覧は20座ずつ5ページ。山群名・代表山頂・数値の対象を区別する。都道府県は対象山頂の所在。規制確認用の `/mountains/` は従来の3山の掲載範囲を保持し、追加山も既存の `/mountains/{id}/` で基本情報へ直接アクセスできる。
+
+データは `src/data/encyclopedia/`、原資料との照合記録は `docs/encyclopedia-source-checks.json`。共通カタログに追加山を登録し、既存の山ID・規制7件・確認履歴は維持。新しい山の規制・登山口・施設は未確認のものを作らない。`npm run check:encyclopedia` を `npm run check` に追加した。
+
+登頂記録は `sanpo:hyakumeizan:climbs:v1` にブラウザ内保存。計画の保存とは別のキー・形式で、一覧と詳細のチェック状態を共有。JSONの書き出し・読み込み、追加／置き換えの確認、削除確認、不正な山ID・重複・破損ファイルの拒否に対応する。別端末には自動共有せず、記録ファイルで移行する。
+
+画像は `src/data/encyclopedia/media.ts` で出典・利用条件・撮影地点・照合範囲を管理。登録・照合済み画像以外は写真準備中。既存ファイルは維持。富士山のAI試作1点と参照実写を区別して表示し、残り99座は参照写真の確認待ち。制作台帳・プロンプトは `docs/mountain-image-plan.json`、手順は `docs/IMAGE_WORKFLOW.md`。`TEST_ENCYCLOPEDIA_ONLY=1 npm run test:browser` で追加部分のブラウザ検証を実行できる。
+
 ## ページと機能
 
 | URL（公開パスを除く） | 役割 |

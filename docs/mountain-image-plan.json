@@ -1,0 +1,1005 @@
+{
+  "description": "100座の画像制作台帳。reference_pendingは参照写真・視点・利用条件が未確認で、生成・掲載を開始しない。地形URLは調査の入口で、山容の視覚照合が済んだ意味ではない。",
+  "items": [
+    {
+      "mountainId": "rishirizan",
+      "selectionNumber": 1,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/45.178536/141.242036/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は利尻山（選定名：利尻岳、標高対象：利尻山（利尻富士）、礼文・利尻）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "rausudake",
+      "selectionNumber": 2,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/44.075917/145.122246/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は羅臼岳（選定名：羅臼岳、標高対象：羅臼岳、知床・阿寒）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "sharidake",
+      "selectionNumber": 3,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/43.765743/144.717659/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は斜里岳（選定名：斜里岳、標高対象：斜里岳、知床・阿寒）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "akandake",
+      "selectionNumber": 4,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/43.386318/144.008813/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は雌阿寒岳（選定名：阿寒岳、標高対象：雌阿寒岳、知床・阿寒）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "daisetsuzan",
+      "selectionNumber": 5,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/43.663582/142.854138/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は大雪山（選定名：大雪山、標高対象：大雪山（ヌタプカウシペ）＜旭岳＞、石狩山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tomuraushi",
+      "selectionNumber": 6,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/43.527111/142.84879/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象はトムラウシ山（選定名：トムラウシ、標高対象：トムラウシ山、石狩山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tokachidake",
+      "selectionNumber": 7,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/43.417859/142.686283/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は十勝岳（選定名：十勝岳、標高対象：十勝岳、石狩山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "poroshiridake",
+      "selectionNumber": 8,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/42.719435/142.682894/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は幌尻岳（選定名：幌尻岳、標高対象：幌尻岳、日高山脈）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "yoteizan",
+      "selectionNumber": 9,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/42.826659/140.811488/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は羊蹄山（選定名：後方羊蹄山、標高対象：羊蹄山（蝦夷富士）、支笏・洞爺・積丹）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "iwakisan",
+      "selectionNumber": 10,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/40.655916/140.303075/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は岩木山（選定名：岩木山、標高対象：岩木山、白神山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hakkodasan",
+      "selectionNumber": 11,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/40.658907/140.877249/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は八甲田山（選定名：八甲田山、標高対象：八甲田山＜大岳＞、奥羽山脈北部（八甲田山とその周辺））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hachimantai",
+      "selectionNumber": 12,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/39.957808/140.854094/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は八幡平（選定名：八幡平、標高対象：八幡平、奥羽山脈北部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "iwatesan",
+      "selectionNumber": 13,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/39.852607/141.001018/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は岩手山（選定名：岩手山、標高対象：岩手山、奥羽山脈北部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hayachinesan",
+      "selectionNumber": 14,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/39.558445/141.488876/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は早池峰山（選定名：早池峰、標高対象：早池峰山、北上高地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "chokaisan",
+      "selectionNumber": 15,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/39.099369/140.048885/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は鳥海山（選定名：鳥海山、標高対象：鳥海山＜新山＞、出羽山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "gassan",
+      "selectionNumber": 16,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/38.549136/140.026971/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は月山（選定名：月山、標高対象：月山、朝日山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "asahidake",
+      "selectionNumber": 17,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/38.260533/139.922321/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は朝日岳（選定名：朝日岳、標高対象：朝日岳＜大朝日岳＞、朝日山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "zao",
+      "selectionNumber": 18,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/38.143878/140.439741/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は蔵王山（選定名：蔵王山、標高対象：蔵王山＜熊野岳＞、奥羽山脈南部（蔵王山とその周辺））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "iidesan",
+      "selectionNumber": 19,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.854831/139.70711/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は飯豊山（選定名：飯豊山、標高対象：飯豊山、飯豊山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "azumayama",
+      "selectionNumber": 20,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.73814/140.1408/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は西吾妻山（選定名：吾妻山、標高対象：西吾妻山、奥羽山脈南部（吾妻山とその周辺））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "adatarayama",
+      "selectionNumber": 21,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.621123/140.287891/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は安達太良山（選定名：安達太良山、標高対象：安達太良山、奥羽山脈南部（吾妻山とその周辺））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "bandaisan",
+      "selectionNumber": 22,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.600975/140.072248/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は磐梯山（選定名：磐梯山、標高対象：磐梯山、奥羽山脈南部（吾妻山とその周辺））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "aizukomagatake",
+      "selectionNumber": 23,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.047574/139.353543/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は会津駒ヶ岳（選定名：会津駒ヶ岳、標高対象：駒ヶ岳、南会津・尾瀬）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "nasudake",
+      "selectionNumber": 24,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.124861/139.963135/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は那須岳（選定名：那須岳、標高対象：那須岳＜茶臼岳＞、那須・日光）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "echigokomagatake",
+      "selectionNumber": 25,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.12362/139.075249/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は越後駒ヶ岳（選定名：魚沼駒ヶ岳、標高対象：駒ヶ岳、越後山脈）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hiragatake",
+      "selectionNumber": 26,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/37.002089/139.170919/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は平ヶ岳（選定名：平ヶ岳、標高対象：平ヶ岳、南会津・尾瀬）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "makihatayama",
+      "selectionNumber": 27,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.978551/138.964448/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は巻機山（選定名：巻機山、標高対象：巻機山、越後山脈）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hiuchigatake",
+      "selectionNumber": 28,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.955102/139.285334/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は燧ヶ岳（選定名：燧岳、標高対象：燧ヶ岳＜柴安嵓＞、南会津・尾瀬）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "shibutsusan",
+      "selectionNumber": 29,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.903474/139.173248/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は至仏山（選定名：至仏山、標高対象：至仏山、南会津・尾瀬）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tanigawadake",
+      "selectionNumber": 30,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.837115/138.930157/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は谷川岳（選定名：谷川岳、標高対象：谷川岳＜オキノ耳＞、越後山脈）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "amakazariyama",
+      "selectionNumber": 31,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.902021/137.96261/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は雨飾山（選定名：雨飾山、標高対象：雨飾山、妙高山とその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "naebasan",
+      "selectionNumber": 32,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.845937/138.69032/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は苗場山（選定名：苗場山、標高対象：苗場山、苗場山・白根山・浅間山）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "myokosan",
+      "selectionNumber": 33,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.89126/138.113457/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は妙高山（選定名：妙高山、標高対象：妙高山、妙高山とその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hiuchiyama",
+      "selectionNumber": 34,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.922702/138.068122/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は火打山（選定名：火打山、標高対象：火打山、妙高山とその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "takatsumayama",
+      "selectionNumber": 35,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.800046/138.051934/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は高妻山（選定名：高妻山、標高対象：高妻山、妙高山とその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "nantaisan",
+      "selectionNumber": 36,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.764951/139.490684/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は男体山（選定名：男体山、標高対象：男体山、那須・日光）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "nikkoshiranesan",
+      "selectionNumber": 37,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.798602/139.375921/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は日光白根山（選定名：奥白根山、標高対象：白根山、那須・日光）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "sukai",
+      "selectionNumber": 38,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.689863/139.336965/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は皇海山（選定名：皇海山、標高対象：皇海山、那須・日光）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hotaka",
+      "selectionNumber": 39,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.805189/139.132601/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は武尊山（選定名：武尊山、標高対象：武尊山、南会津・尾瀬）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "akagi",
+      "selectionNumber": 40,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.560367/139.19327/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は赤城山（選定名：赤城山、標高対象：赤城山＜黒檜山＞、那須・日光）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kusatsushirane",
+      "selectionNumber": 41,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.622923/138.531722/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は本白根山（選定名：草津白根山、標高対象：本白根山、苗場山・白根山・浅間山）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "azumayasan",
+      "selectionNumber": 42,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.541764/138.412969/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は四阿山（選定名：四阿山、標高対象：四阿山、苗場山・白根山・浅間山）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "asamayama",
+      "selectionNumber": 43,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.406526/138.522963/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は浅間山（選定名：浅間山、標高対象：浅間山、苗場山・白根山・浅間山）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tsukubasan",
+      "selectionNumber": 44,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.225359/140.106942/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は筑波山（選定名：筑波山、標高対象：筑波山、八溝山・筑波山）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "shiroumadake",
+      "selectionNumber": 45,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.75851/137.758555/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は白馬岳（選定名：白馬岳、標高対象：白馬岳、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "goryudake",
+      "selectionNumber": 46,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.658407/137.752691/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は五龍岳（選定名：五竜岳、標高対象：五龍岳、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kashimayarigatake",
+      "selectionNumber": 47,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.624553/137.747058/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は鹿島槍ヶ岳（選定名：鹿島槍岳、標高対象：鹿島槍ヶ岳、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tsurugidake",
+      "selectionNumber": 48,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.623248/137.616878/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は剱岳（選定名：剣岳、標高対象：剱岳、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tateyama",
+      "selectionNumber": 49,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.575959/137.619808/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は立山（選定名：立山、標高対象：立山＜大汝山＞、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "yakushidake",
+      "selectionNumber": 50,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.468841/137.5448/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は薬師岳（選定名：薬師岳、標高対象：薬師岳、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kurobegorodake",
+      "selectionNumber": 51,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.39255/137.539948/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は黒部五郎岳（選定名：黒部五郎岳、標高対象：黒部五郎岳（中ノ俣岳）、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "suishodake",
+      "selectionNumber": 52,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.426363/137.602779/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は水晶岳（選定名：黒岳(水晶岳)、標高対象：水晶岳（黒岳）、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "washubadake",
+      "selectionNumber": 53,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.402996/137.60525/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は鷲羽岳（選定名：鷲羽岳、標高対象：鷲羽岳、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "yarigatake",
+      "selectionNumber": 54,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.342024/137.647643/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は槍ヶ岳（選定名：槍ヶ岳、標高対象：槍ヶ岳、北アルプス（山脈南部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hotakadake",
+      "selectionNumber": 55,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.289226/137.647988/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は奥穂高岳（選定名：穂高岳、標高対象：奥穂高岳、北アルプス（山脈南部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "jonendake",
+      "selectionNumber": 56,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.325524/137.727592/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は常念岳（選定名：常念岳、標高対象：常念岳、北アルプス（山脈南部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kasagatake",
+      "selectionNumber": 57,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.315477/137.550401/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は笠ヶ岳（選定名：笠ヶ岳、標高対象：笠ヶ岳、北アルプス（山脈北部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "yakedake",
+      "selectionNumber": 58,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.226864/137.587067/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は焼岳（選定名：焼岳、標高対象：焼岳、北アルプス（山脈南部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "norikuradake",
+      "selectionNumber": 59,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.106487/137.553634/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は乗鞍岳（選定名：乗鞍岳、標高対象：乗鞍岳＜剣ヶ峰＞、北アルプス（山脈南部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "ontakesan",
+      "selectionNumber": 60,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.893014/137.480439/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は御嶽山（選定名：御嶽、標高対象：御嶽山＜剣ヶ峰＞、御嶽山とその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "utsukushigahara",
+      "selectionNumber": 61,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.225796/138.107445/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は美ヶ原（選定名：美ヶ原、標高対象：美ヶ原＜王ヶ頭＞、筑摩山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kirigamine",
+      "selectionNumber": 62,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.102894/138.196669/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は霧ヶ峰（選定名：霧ヶ峰、標高対象：霧ヶ峰＜車山＞、霧ケ峰・八ケ岳）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tateshinayama",
+      "selectionNumber": 63,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.103729/138.295071/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は蓼科山（選定名：蓼科山、標高対象：蓼科山、霧ケ峰・八ケ岳）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "yatsugatake",
+      "selectionNumber": 64,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.970797/138.370067/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は八ヶ岳（選定名：八ヶ岳、標高対象：赤岳、霧ケ峰・八ケ岳）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "ryokamisan",
+      "selectionNumber": 65,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.0234/138.841317/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は両神山（選定名：両神山、標高対象：両神山、関東山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kumotoriyama",
+      "selectionNumber": 66,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.855508/138.943913/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は雲取山（選定名：雲取山、標高対象：雲取山、関東山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kobushigatake",
+      "selectionNumber": 67,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.909115/138.728908/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は甲武信ヶ岳（選定名：甲武信岳、標高対象：甲武信ヶ岳、関東山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kinpusan",
+      "selectionNumber": 68,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.871661/138.62553/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は金峰山（選定名：金峰山、標高対象：金峰山、関東山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "mizugakiyama",
+      "selectionNumber": 69,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.893455/138.592088/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は瑞牆山（選定名：瑞がき山、標高対象：瑞牆山、関東山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "daibosatsurei",
+      "selectionNumber": 70,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.748762/138.845506/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は大菩薩嶺（選定名：大菩薩岳、標高対象：大菩薩嶺、関東山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tanzawasan",
+      "selectionNumber": 71,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.474293/139.16268/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は丹沢山（選定名：丹沢山、標高対象：丹沢山、丹沢山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "fujisan",
+      "selectionNumber": 72,
+      "status": "reviewed",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.360738/138.727373/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": "https://opendata.pref.shizuoka.jp/dataset/fuji-159.html",
+      "viewpoint": "富士宮市・田貫湖岸（参照写真：2006年1月23日）",
+      "direction": "資料に方向の記載なし。推測しない。",
+      "prompt": "山岳百科用のAI生成イメージ。対象は富士山（選定名：富士山、標高対象：富士山＜剣ヶ峯＞、富士山とその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "amagisan",
+      "selectionNumber": 73,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/34.862844/139.001803/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は天城山（選定名：天城山、標高対象：天城山＜万三郎岳＞、箱根山・伊豆半島）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kisokomagatake",
+      "selectionNumber": 74,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.78955/137.804574/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は木曽駒ヶ岳（選定名：木曽駒ヶ岳、標高対象：駒ヶ岳、木曽山脈）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "utsugidake",
+      "selectionNumber": 75,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.718979/137.817092/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は空木岳（選定名：空木岳、標高対象：空木岳、木曽山脈）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "enasan",
+      "selectionNumber": 76,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.443044/137.597891/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は恵那山（選定名：恵那山、標高対象：恵那山、木曽山脈）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kaikomagatake",
+      "selectionNumber": 77,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.758009/138.236688/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は甲斐駒ヶ岳（選定名：甲斐駒ヶ岳、標高対象：駒ヶ岳、赤石山脈北部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "senjogatake",
+      "selectionNumber": 78,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.720069/138.183581/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は仙丈ヶ岳（選定名：仙丈岳、標高対象：仙丈ヶ岳、赤石山脈北部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hoozan",
+      "selectionNumber": 79,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.70173/138.304594/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は鳳凰山（選定名：鳳凰山、標高対象：観音ヶ岳、赤石山脈北部（鳳凰山））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kitadake",
+      "selectionNumber": 80,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.674314/138.238828/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は北岳（選定名：北岳、標高対象：北岳、赤石山脈北部（白根山））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "ainodake",
+      "selectionNumber": 81,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.646012/138.228324/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は間ノ岳（選定名：間ノ岳、標高対象：間ノ岳、赤石山脈北部（白根山））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "shiomidake",
+      "selectionNumber": 82,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.573139/138.183636/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は塩見岳（選定名：塩見岳、標高対象：塩見岳、赤石山脈北部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "warusawadake",
+      "selectionNumber": 83,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.500735/138.182477/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は悪沢岳（選定名：悪沢岳、標高対象：東岳（悪沢岳）、赤石山脈南部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "akaishidake",
+      "selectionNumber": 84,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.461206/138.15736/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は赤石岳（選定名：赤石岳、標高対象：赤石岳、赤石山脈南部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hijiridake",
+      "selectionNumber": 85,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.42254/138.139629/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は聖岳（選定名：聖岳、標高対象：聖岳＜前聖岳＞、赤石山脈南部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tekari",
+      "selectionNumber": 86,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.338176/138.083779/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は光岳（選定名：光岳、標高対象：光岳、赤石山脈南部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "hakusan",
+      "selectionNumber": 87,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/36.155063/136.771449/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は白山（選定名：白山、標高対象：白山＜御前峰＞、白山山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "arashimadake",
+      "selectionNumber": 88,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.934289/136.601273/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は荒島岳（選定名：荒島岳、標高対象：荒島岳、越美・伊吹山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "ibukiyama",
+      "selectionNumber": 89,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.417836/136.406346/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は伊吹山（選定名：伊吹山、標高対象：伊吹山、越美・伊吹山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "odaigahara",
+      "selectionNumber": 90,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/34.185227/136.109199/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は大台ヶ原山（選定名：大台ヶ原山、標高対象：大台ヶ原山＜日出ヶ岳＞、紀伊山地東部（大台原山とその周辺））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "ominesan",
+      "selectionNumber": 91,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/34.173586/135.90755/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は八経ヶ岳（大峰山）（選定名：大峰山、標高対象：八経ヶ岳、紀伊山地東部（大峰山脈））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "daisen",
+      "selectionNumber": 92,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/35.371204/133.546356/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は大山（選定名：大山、標高対象：大山＜剣ヶ峰＞、中国山地中部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "tsurugisan",
+      "selectionNumber": 93,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/33.853576/134.094281/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は剣山（選定名：剣山、標高対象：剣山、四国山地東部（剣山地））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "ishizuchi",
+      "selectionNumber": 94,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/33.76777/133.115086/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は石鎚山（選定名：石鎚山、標高対象：石鎚山＜天狗岳＞、四国山地西部（石鎚山地））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kujusan",
+      "selectionNumber": 95,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/33.085955/131.249001/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は九重山（選定名：九重山、標高対象：くじゅう連山＜中岳＞、阿蘇・くじゅうとその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "sobosan",
+      "selectionNumber": 96,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/32.828131/131.347045/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は祖母山（選定名：祖母山、標高対象：祖母山、九州山地）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "asosan",
+      "selectionNumber": 97,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/32.884318/131.103918/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は阿蘇山（選定名：阿蘇山、標高対象：阿蘇山＜高岳＞、阿蘇・くじゅうとその周辺）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kirishimayama",
+      "selectionNumber": 98,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/31.93417/130.861577/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は霧島山（選定名：霧島山、標高対象：霧島山＜韓国岳＞、九州南部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "kaimondake",
+      "selectionNumber": 99,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/31.179926/130.528406/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は開聞岳（選定名：開聞岳、標高対象：開聞岳、九州南部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    },
+    {
+      "mountainId": "miyanouradake",
+      "selectionNumber": 100,
+      "status": "reference_pending",
+      "terrainReference": "https://maps.gsi.go.jp/#14/30.335951/130.504287/&base=std&ls=std%7Crelief&disp=11",
+      "photoReference": null,
+      "viewpoint": "未確認",
+      "direction": "未確認",
+      "prompt": "山岳百科用のAI生成イメージ。対象は宮之浦岳（選定名：宮之浦岳、標高対象：宮之浦岳、大隅諸島（屋久島））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+    }
+  ]
+}
