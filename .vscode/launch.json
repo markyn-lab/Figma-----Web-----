@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "山歩のすすめ：ローカルプレビュー",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "node scripts/local-preview.mjs",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
