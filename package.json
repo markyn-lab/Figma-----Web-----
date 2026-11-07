@@ -17,6 +17,7 @@
     "check": "node scripts/check.mjs",
     "check:portal": "node scripts/check-portal.mjs",
     "check:encyclopedia": "node scripts/check-encyclopedia.mjs"
+    ,"check:travel": "node scripts/check-travel.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",

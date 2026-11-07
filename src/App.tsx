@@ -1,6 +1,6 @@
 import SiteHeader from "./components/SiteHeader"
 import SiteFooter from "./components/SiteFooter"
-import { FeaturedMountains } from "./portal/pages"
+import { FeaturedMountains } from "./portal/MountainCard"
 import {
   exploreUrl,
   routeUrl,

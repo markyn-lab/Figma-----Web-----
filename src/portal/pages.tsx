@@ -1,3 +1,4 @@
+import { MountainCard } from "./MountainCard"
 import {
   getPeak,
   encyclopediaSources,
@@ -6,6 +7,8 @@ import {
 } from "../data/encyclopedia/index"
 import { publishedMedia } from "../data/encyclopedia/media"
 import MountainVisual from "./MountainVisual"
+import MountainTripGuide from "./MountainTripGuide"
+import { getMountainTravelGuide } from "../data/travel/guides"
 import {
   ClimbProvider,
   ClimbDashboard,
@@ -16,7 +19,6 @@ import FilterOptions from "../components/FilterOptions"
 import {
   catalog,
   getMountain,
-  getDataset,
   prefectures,
   regions,
   informationForMountain,
@@ -56,7 +58,6 @@ import {
   facilityCategories,
 } from "./shared"
 import type { PortalContent, Facility, HikingRoute } from "./types"
-import type { Mountain } from "../types/mountain"
 export type PortalSection = "routes" | "facilities" | "stories" | "guides"
 const sections = {
   routes: {
@@ -137,59 +138,6 @@ function BrowseForm({
         </a>
       </div>
     </form>
-  )
-}
-export function MountainCard({ mountain }: { mountain: Mountain }) {
-  const profile = mountainProfiles.find((p) => p.mountainId === mountain.id)
-  const real = !!getPeak(mountain.id)
-  return (
-    <article className="overflow-hidden rounded-xl border border-[#dce2da] bg-white">
-      <a href={exploreUrl(mountain.id)} className="group block">
-        <MountainVisual id={mountain.id} />
-        <div className="p-5">
-          <ContentBadge kind={real ? "real" : "sample"} />
-          {getPeak(mountain.id) && (
-            <p className="mt-3 text-xs text-[#536159]">
-              日本百名山 {getPeak(mountain.id)!.number} ／ 選定名：
-              {getPeak(mountain.id)!.bookName}
-            </p>
-          )}
-          <p className="mt-4 text-xs text-[#536159]">
-            {getPeak(mountain.id)?.area ??
-              mountain.areaIds
-                .map((id) => catalog.areas.find((area) => area.id === id)?.name)
-                .join("・")}
-          </p>
-          {getPeak(mountain.id) && (
-            <p className="mt-2 text-xs leading-6 text-[#536159]">
-              山頂所在：
-              {mountain.prefectureCodes
-                .map((code) => prefectures[code])
-                .join("・")}
-            </p>
-          )}
-          <h2 className="mt-2 font-['Noto_Serif_JP:SemiBold'] text-2xl font-semibold text-[#285344] group-hover:underline">
-            {mountain.name}
-            <span className="ml-3 font-sans text-sm font-normal">
-              {mountain.elevationMeters.kind === "known"
-                ? `${mountain.elevationMeters.value.toLocaleString("ja-JP")}m`
-                : "標高未確認"}
-            </span>
-          </h2>
-          <p className="mt-3 min-h-14 text-sm leading-7 text-[#536159]">
-            {profile?.subtitle ??
-              getPeak(mountain.id)?.summary ??
-              "画面・機能の確認用に作成した架空の山です。"}
-          </p>
-          <span className="mt-4 inline-block text-sm font-bold text-[#285344]">
-            山を知る →
-          </span>
-        </div>
-      </a>
-      <div className="px-4 pb-4">
-        <ClimbCheck id={mountain.id} />
-      </div>
-    </article>
   )
 }
 export function ExplorePage({ params }: { params: URLSearchParams }) {
@@ -336,6 +284,7 @@ function ExploreDetailContent({ id }: { id: string }) {
   const profile = mountainProfiles.find((p) => p.mountainId === id)
   const real = !!getPeak(id)
   const peak = getPeak(id)
+  const tripGuide = getMountainTravelGuide(id)
   const routes = hikingRoutes.filter((route) => route.mountainIds.includes(id))
   const linkedFacilities = facilities.filter((item) =>
     item.mountainIds.includes(id),
@@ -411,25 +360,28 @@ function ExploreDetailContent({ id }: { id: string }) {
         </div>
       </div>
       <ContentNotice kind={real ? "real" : "sample"} />
-      <section className="my-10 max-w-3xl">
-        <h2 className="mb-4 text-2xl font-bold">この山の魅力・特徴</h2>
-        <p className="text-base leading-9">
-          {profile?.description ??
-            peak?.summary ??
-            "架空の山です。実在する地域・登山道の情報ではありません。関連ページへの移動や計画の操作を確認できます。"}
-        </p>
-        <ul className="mt-5 flex flex-wrap gap-3">
-          {profile?.highlights.map((label) => (
-            <li
-              className="rounded-full bg-[#eaf0e9] px-4 py-2 text-sm"
-              key={label}
-            >
-              {label}
-            </li>
-          ))}
-        </ul>
-      </section>
-      {peak && (
+      {tripGuide && <MountainTripGuide guide={tripGuide} />}
+      {!tripGuide && (
+        <section className="my-10 max-w-3xl">
+          <h2 className="mb-4 text-2xl font-bold">この山の魅力・特徴</h2>
+          <p className="text-base leading-9">
+            {profile?.description ??
+              peak?.summary ??
+              "架空の山です。実在する地域・登山道の情報ではありません。関連ページへの移動や計画の操作を確認できます。"}
+          </p>
+          <ul className="mt-5 flex flex-wrap gap-3">
+            {profile?.highlights.map((label) => (
+              <li
+                className="rounded-full bg-[#eaf0e9] px-4 py-2 text-sm"
+                key={label}
+              >
+                {label}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {peak && !tripGuide && (
         <section className="my-10 max-w-3xl">
           <h2 className="mb-4 text-2xl font-bold">地形・自然・見どころ</h2>
           {peak.nature.length ? (
@@ -452,22 +404,30 @@ function ExploreDetailContent({ id }: { id: string }) {
           </p>
         </section>
       )}
-      <section className="my-10">
-        <h2 className="mb-5 text-2xl font-bold">
-          代表的な登山口・ルートの紹介
-        </h2>
-        {routes.length ? (
-          <div className="grid gap-6 md:grid-cols-2">
-            {routes.map((item) => (
-              <ContentCard key={item.id} item={item} href={routeUrl(item.id)} />
-            ))}
-          </div>
-        ) : (
-          <p>
-            この山の登山口・ルート紹介は未掲載です。所要時間・難易度・危険箇所は未確認です。未掲載は通行可能を意味しません。
-          </p>
-        )}
-      </section>
+      {(!tripGuide || routes.length > 0) && (
+        <section className="my-10">
+          <h2 className="mb-5 text-2xl font-bold">
+            {tripGuide
+              ? "関連する既存のルート紹介"
+              : "代表的な登山口・ルートの紹介"}
+          </h2>
+          {routes.length ? (
+            <div className="grid gap-6 md:grid-cols-2">
+              {routes.map((item) => (
+                <ContentCard
+                  key={item.id}
+                  item={item}
+                  href={routeUrl(item.id)}
+                />
+              ))}
+            </div>
+          ) : (
+            <p>
+              この山の登山口・ルート紹介は未掲載です。所要時間・難易度・危険箇所は未確認です。未掲載は通行可能を意味しません。
+            </p>
+          )}
+        </section>
+      )}
       <RelatedSection
         title="関連する山小屋・温泉"
         items={linkedFacilities}
@@ -488,7 +448,7 @@ function ExploreDetailContent({ id }: { id: string }) {
           この山の規制・施設・確認履歴を調べる →
         </a>
       </section>
-      {!linkedFacilities.length && (
+      {!linkedFacilities.length && !tripGuide && (
         <p className="my-6 text-sm leading-7">
           関連する山小屋・温泉は未掲載です。施設が存在しない、営業していないという意味ではありません。
         </p>
@@ -760,35 +720,6 @@ export function PortalMissing({
         トップページへ
       </a>
     </PortalLayout>
-  )
-}
-export function FeaturedMountains() {
-  return (
-    <div
-      className="grid w-full gap-6 sm:grid-cols-2 xl:grid-cols-4"
-      data-name="Route collection"
-    >
-      {getDataset("real").mountains.map((m) => (
-        <MountainCard key={m.id} mountain={m} />
-      ))}
-      <article className="overflow-hidden rounded-xl border border-[#dce2da] bg-white">
-        <a className="block" href={facilityUrl()}>
-          <PortalPhoto image="c47f1.png" />
-          <div className="p-5">
-            <p className="text-xs text-[#536159]">STAY & RELAX</p>
-            <h2 className="my-4 text-2xl font-semibold text-[#285344]">
-              山小屋・温泉
-            </h2>
-            <p className="text-sm leading-7">
-              山の時間と、下山後の楽しみ。施設の紹介と公式サイトへの入口を集めました。
-            </p>
-            <span className="mt-5 inline-block text-sm font-bold text-[#285344]">
-              施設を探す →
-            </span>
-          </div>
-        </a>
-      </article>
-    </div>
   )
 }
 function MediaSource({ id }: { id: string }) {

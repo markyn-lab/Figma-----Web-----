@@ -1,4 +1,5 @@
 import { validateEncyclopedia } from "./src/data/encyclopedia/validate.ts"
+import { validateTravelGuides } from "./src/data/travel/validate.ts"
 import { defineConfig, type HtmlTagDescriptor, type Plugin } from "vite"
 import react from "@vitejs/plugin-react"
 import tailwindcss from "@tailwindcss/vite"
@@ -20,6 +21,8 @@ export default defineConfig(({ mode }) => {
     throw new Error(manualValidationErrors.join("\n"))
   const encyclopediaErrors=validateEncyclopedia()
   if(encyclopediaErrors.length)throw new Error(encyclopediaErrors.join("\n"))
+  const travelErrors = validateTravelGuides()
+  if (travelErrors.length) throw new Error(travelErrors.join("\n"))
   const emitSourcemaps = mode === "development"
 
   return {

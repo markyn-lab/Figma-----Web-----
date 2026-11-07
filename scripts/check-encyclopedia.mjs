@@ -102,7 +102,7 @@ try {
         html.includes(peak.gsiName) &&
         html.includes("地形・自然・見どころ") &&
         html.includes("所要時間") ===
-          !["hakusan", "ontakesan", "yarigatake"].includes(peak.id),
+          !["hakusan", "ontakesan"].includes(peak.id),
       peak.id + ": 詳細と未確認の区別",
     )
     check(
