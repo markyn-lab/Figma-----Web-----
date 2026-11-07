@@ -89,7 +89,9 @@ export default function HomeSearch() {
             className="font-['Noto_Sans_JP:Medium'] font-medium min-w-full relative shrink-0 text-[#202e29] text-[14px] w-[min-content]"
             data-node-id="1:50"
           >
-            <a className="app-link" href={exploreUrl()}>地域・標高から探す</a>
+            <a className="app-link" href={exploreUrl()}>
+              山岳図鑑を開く
+            </a>
           </p>
         </div>
         <div
@@ -135,7 +137,9 @@ export default function HomeSearch() {
             className="font-['Noto_Sans_JP:Medium'] font-medium min-w-full relative shrink-0 text-[#202e29] text-[14px] w-[min-content]"
             data-node-id="1:58"
           >
-            <a className="app-link" href={planUrl()}>下書きを作る</a>
+            <a className="app-link" href={planUrl()}>
+              下書きを作る
+            </a>
           </p>
         </div>
         <div

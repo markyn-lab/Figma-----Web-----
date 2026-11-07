@@ -14,7 +14,8 @@
     "check:manual": "node scripts/check-manual.mjs",
     "review:queue": "node scripts/review-queue.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "check:portal": "node scripts/check-portal.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",

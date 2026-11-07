@@ -1,3 +1,4 @@
+import { checkPortalBrowser } from "./browser-portal.mjs"
 // 追加パッケージ不要。ローカルのChromeとCDP（ブラウザ操作用通信）で検証する。
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -232,6 +233,7 @@ try {
       check(await evaluate(`Array.from(document.querySelectorAll('[data-name="Main navigation"] a')).every(a=>{const r=a.getBoundingClientRect();return r.left>=0 && r.right<=innerWidth})`), `${width}pxのナビゲーションを切り取らない`)
       check(await evaluate(`(()=>{const form=document.querySelector('[data-name="Search bar"]').getBoundingClientRect();const action=document.querySelector('[data-name="Search action"]').getBoundingClientRect();return action.left>=form.left && action.right<=form.right+1 && action.top>=form.top && action.bottom<=form.bottom+1})()`), `${width}pxの検索ボタン全体が検索欄内に収まる`)
       check(await evaluate(`(()=>{const input=document.getElementById('home-search-query');const r=input.getBoundingClientRect();return r.width>=150 && r.right<=innerWidth})()`), `${width}pxの検索入力幅を確保`)
+      check(await evaluate(`Math.abs(document.querySelector('header').getBoundingClientRect().width-innerWidth)<=1 && Math.abs(document.querySelector('footer').getBoundingClientRect().width-innerWidth)<=1`), `${width}pxの共通ヘッダー・フッターが全幅を使う`)
       if (label === 'build') await screenshot(`home-${width}`)
     }
     for (const width of [390,768,1440]) {
@@ -276,6 +278,7 @@ try {
         }
       }
     }
+    await checkPortalBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
     console.log(`PASS ${label}: 操作・検索・URL・履歴・直接アクセス・390/768/1440px`)
   }
   await send('Emulation.setScriptExecutionDisabled', {value:true})

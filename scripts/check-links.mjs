@@ -44,6 +44,34 @@ try {
       `mountains/${mountain.id}/`,
       { id: mountain.id },
     )
+  const portal = await server.ssrLoadModule("/src/portal/pages.tsx")
+  const { contentCollections } = await server.ssrLoadModule(
+    "/src/portal/search.ts",
+  )
+  const addPortal = (Component, path, props = {}) =>
+    pages.push({
+      path: siteUrl(path),
+      html: renderToStaticMarkup(createElement(Component, props)),
+    })
+  addPortal(portal.ExplorePage, "explore/", { params: new URLSearchParams() })
+  for (const mountain of catalog.mountains)
+    addPortal(portal.ExploreDetailPage, `explore/${mountain.id}/`, {
+      id: mountain.id,
+    })
+  for (const [section, items] of Object.entries(contentCollections)) {
+    addPortal(portal.ContentIndexPage, section + "/", {
+      section,
+      params: new URLSearchParams(),
+    })
+    for (const item of items)
+      addPortal(portal.ContentDetailPage, `${section}/${item.id}/`, {
+        section,
+        id: item.id,
+      })
+  }
+  await add("/src/portal/PlanPage.tsx", "plan/", {
+    params: new URLSearchParams(),
+  })
   const origin = "https://local.example"
   const base = siteUrl()
   let links = 0
