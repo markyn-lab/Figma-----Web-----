@@ -21,7 +21,7 @@ export default function HomeSearch() {
     >
       <input type="hidden" name="dataset" value="real" />
       <div
-        className="home-search-primary border-[#dce2da] border-r border-solid content-stretch flex gap-[14px] h-[58px] items-center overflow-clip px-[24px] relative shrink-0 w-[440px]"
+        className="home-search-primary border-[#dce2da] border-r border-solid content-stretch flex gap-[14px] min-h-[70px] items-center px-[24px] relative shrink-0 w-[440px]"
         data-node-id="1:39"
         data-name="Search field"
       >
@@ -53,7 +53,7 @@ export default function HomeSearch() {
             name="q"
             type="search"
             placeholder="白山・御嶽山・槍ヶ岳など"
-            className="font-['Noto_Sans_JP:Medium'] font-medium relative shrink-0 text-[14px] max-[600px]:text-[16px] w-full min-w-0 text-[#202e29] placeholder:text-[#6b756f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#285344]"
+            className="font-['Noto_Sans_JP:Medium'] font-medium relative shrink-0 text-[16px] min-h-[44px] w-full min-w-0 text-[#202e29] placeholder:text-[#6b756f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#285344]"
             data-node-id="1:44"
           />
         </div>

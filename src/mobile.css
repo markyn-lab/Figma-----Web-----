@@ -65,8 +65,7 @@
     .app-page main { padding-inline: 16px; }
     .app-page main > h1 { font-size: clamp(24px,6.4vw,30px); line-height: 1.6; }
     .app-page main p, .app-page main dd { line-height: 1.85; }
-    .app-page figure img { height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
-    .app-page figure figcaption { font-size: 11px; line-height: 1.7; }
+    .app-page figure figcaption { line-height: 1.7; }
     .app-page main form > div:last-child > button[type='submit'] { flex: 1 1 150px; }
     .app-page nav[aria-label='記事の目次'] a { line-height: 1.8; }
     .app-page main > nav[aria-label='パンくずリスト'] { margin-bottom: 16px; font-size: 12px; }

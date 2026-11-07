@@ -39,15 +39,19 @@ export default function SiteHeader({
   useEffect(() => {
     const desktop = window.matchMedia("(min-width: 1024px)")
     const resize = () => {
-      if (desktop.matches) setOpen(false)
-      else if (
+      if (desktop.matches) {
+        setOpen(false)
+        if (document.activeElement === toggle.current)
+          header.current?.querySelector<HTMLAnchorElement>("nav a")?.focus()
+      } else if (
         header.current
           ?.querySelector("#site-navigation")
           ?.contains(document.activeElement)
       )
         toggle.current?.focus()
     }
-    const outside = (event: PointerEvent) => {
+    // 押下中に高さを変えず、タップが完了してから閉じる。
+    const outside = (event: MouseEvent) => {
       if (
         event.target instanceof Node &&
         !header.current?.contains(event.target)
@@ -55,10 +59,10 @@ export default function SiteHeader({
         setOpen(false)
     }
     desktop.addEventListener("change", resize)
-    document.addEventListener("pointerdown", outside)
+    document.addEventListener("click", outside)
     return () => {
       desktop.removeEventListener("change", resize)
-      document.removeEventListener("pointerdown", outside)
+      document.removeEventListener("click", outside)
     }
   }, [])
   return (

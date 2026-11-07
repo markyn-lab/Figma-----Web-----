@@ -70,7 +70,7 @@
   .home-page [data-name='Search bar'] { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; padding: 10px; border-radius: 8px; }
   .home-page [data-name='Search field'] { width: 100%; min-width: 0; height: auto; min-height: 48px; padding: 8px; border: 0; gap: 6px; }
   .home-page .home-search-primary { grid-column: 1 / -1; min-height: 64px; padding-inline: 6px; }
-  .home-page .home-search-primary input { font-size: 16px; line-height: 1.5; min-height: 28px; }
+  .home-page .home-search-primary input { font-size: 16px; line-height: 1.5; min-height: 44px; }
   .home-page [data-name='Search field']:not(.home-search-primary) { order: 2; background: #f0eee6; border-radius: 4px; justify-content: center; }
   .home-page [data-name='Search field']:not(.home-search-primary) > div:first-child,
   .home-page [data-name='Search field']:not(.home-search-primary) > div:last-child:not([data-name='Field content']) { display: none; }

@@ -133,10 +133,12 @@ export function PortalPhoto({
         loading="lazy"
         decoding="async"
         className={`w-full object-cover ${
-          large ? "h-64 md:h-[420px]" : "h-48"
+          large
+            ? "aspect-[16/10] h-auto md:aspect-auto md:h-[420px]"
+            : "aspect-[16/10] h-auto md:aspect-auto md:h-48"
         }`}
       />
-      <figcaption className="bg-[#f0eee6] px-3 py-2 text-[10px] text-[#536159]">
+      <figcaption className="bg-[#f0eee6] px-3 py-2 text-[11px] text-[#536159]">
         既存素材によるイメージ写真／紹介対象・現在の様子を撮影した写真ではありません
       </figcaption>
     </figure>
