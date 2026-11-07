@@ -1,0 +1,728 @@
+{
+  "checkedAt": "2026-11-07",
+  "scope": [
+    "fujisan",
+    "yarigatake",
+    "hiragatake",
+    "hiuchigatake",
+    "kirishimayama"
+  ],
+  "method": "公開検索と個別の公開HTMLの通常閲覧。YAMAPは公開HTMLのJSON-LD datePublishedとactivity.startAtを照合。ヤマレコはEUC-JPの公開HTMLを読んだ。ログイン・限定本文・写真・GPS軌跡は収集しない。自動巡回・外部API・継続スクレイピングは実装しない。",
+  "sourceDateMeaning": "確認日は原文を読んだ日。発表日・活動日・投稿日・現地確認日とは別。",
+  "officialSources": {
+    "fuji-culture": {
+      "title": "信仰の対象・芸術の源泉",
+      "publisher": "山梨県立富士山世界遺産センター",
+      "url": "https://www.fujisan-whc.jp/about/feature.html",
+      "checkedAt": "2026-11-07"
+    },
+    "fuji-volcano": {
+      "title": "富士山の解説",
+      "publisher": "気象庁",
+      "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_index.html",
+      "checkedAt": "2026-11-07"
+    },
+    "fuji-shizuoka": {
+      "title": "富士山登山道の通行規制",
+      "publisher": "静岡県・富士土木事務所",
+      "url": "https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/fujidoboku/1004260/1034564.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "ページ更新：2026年9月10日"
+    },
+    "fuji-yamanashi": {
+      "title": "富士山登山道（吉田ルート）の冬期閉鎖",
+      "publisher": "山梨県",
+      "url": "https://www.pref.yamanashi.jp/ysd-kensetsu/doroiji/fujisan_heisa2010-10-1.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "ページ更新：2026年10月27日"
+    },
+    "fuji-rules": {
+      "title": "2026年の富士登山（吉田ルート）",
+      "publisher": "山梨県",
+      "url": "https://www.pref.yamanashi.jp/fujisan/annzenn/documents/r8fujitozan.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "2026年夏山期の案内"
+    },
+    "fuji-transfer": {
+      "title": "登山口へのアクセス・マイカー規制",
+      "publisher": "富士急バス",
+      "url": "https://www.fujikyubus.co.jp/mycar/access/",
+      "checkedAt": "2026-11-07"
+    },
+    "fuji-official": {
+      "title": "富士登山オフィシャルサイト",
+      "publisher": "富士登山オフィシャルサイト",
+      "url": "https://fujisan-climb.regionport.com/",
+      "checkedAt": "2026-11-07"
+    },
+    "fuji-tic": {
+      "title": "TiC!ふじさん朝霧高原",
+      "publisher": "施設運営者",
+      "url": "https://this-is-camp.jp/",
+      "checkedAt": "2026-11-07"
+    },
+    "fuji-tic-rules": {
+      "title": "TiC! よくある質問",
+      "publisher": "施設運営者",
+      "url": "https://this-is-camp.jp/faq/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "2026年1月からの事前予約必須の記載と、予約なし枠の古い記載が混在"
+    },
+    "fuji-otainai": {
+      "title": "御胎内温泉・ご利用案内",
+      "publisher": "御胎内温泉健康センター",
+      "url": "https://otainai-onsen.gr.jp/guide/",
+      "checkedAt": "2026-11-07"
+    },
+    "fuji-food": {
+      "title": "お宮横丁",
+      "publisher": "富士宮市観光協会",
+      "url": "https://fujinomiya.gr.jp/guide/8890/",
+      "checkedAt": "2026-11-07"
+    },
+    "fuji-food-hours": {
+      "title": "お宮横丁・公式グルメガイド",
+      "publisher": "富士宮やきそば＆フードバレー公式ガイド",
+      "url": "https://fujinomiya-foodvalley.jp/spot/4760.html",
+      "checkedAt": "2026-11-07"
+    },
+    "tanuki-rules": {
+      "title": "田貫湖キャンプ場・よくある質問",
+      "publisher": "田貫湖キャンプ場",
+      "url": "https://tanukiko.com/faq/",
+      "checkedAt": "2026-11-07"
+    },
+    "yari-history": {
+      "title": "槍ヶ岳について",
+      "publisher": "槍ヶ岳山荘グループ",
+      "url": "https://www.yarigatake.co.jp/climbing-info/about/",
+      "checkedAt": "2026-11-07"
+    },
+    "yari-routes": {
+      "title": "ルート案内",
+      "publisher": "槍ヶ岳山荘グループ",
+      "url": "https://www.yarigatake.co.jp/climbing-info/route/",
+      "checkedAt": "2026-11-07"
+    },
+    "yari-access": {
+      "title": "登山口へのアクセス",
+      "publisher": "槍ヶ岳山荘グループ",
+      "url": "https://www.yarigatake.co.jp/climbing-info/access/",
+      "checkedAt": "2026-11-07"
+    },
+    "yari-hut": {
+      "title": "2026年の営業・予約について",
+      "publisher": "槍ヶ岳山荘グループ",
+      "url": "https://www.yarigatake.co.jp/information/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "ページ更新：2026年8月31日"
+    },
+    "yari-season": {
+      "title": "山小屋の営業期間",
+      "publisher": "槍ヶ岳山荘グループ",
+      "url": "https://www.yarigatake.co.jp/lodge/?item=season",
+      "checkedAt": "2026-11-07",
+      "dateNote": "2026年の営業予定"
+    },
+    "hirayu-onsen": {
+      "title": "温泉・日帰り入浴",
+      "publisher": "ひらゆの森",
+      "url": "https://www.hirayunomori.co.jp/onsen/",
+      "checkedAt": "2026-11-07"
+    },
+    "hirayu-food": {
+      "title": "お食事・もみの木",
+      "publisher": "ひらゆの森",
+      "url": "https://www.hirayunomori.co.jp/meal/",
+      "checkedAt": "2026-11-07"
+    },
+    "hirayu-closure": {
+      "title": "11月30日〜12月11日の休館告知",
+      "publisher": "ひらゆの森",
+      "url": "https://www.hirayunomori.co.jp/1493/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "掲載：2026年10月31日"
+    },
+    "takayama-rv": {
+      "title": "RVパーク おやど楽",
+      "publisher": "くるま旅クラブ・施設掲載情報",
+      "url": "https://www.kurumatabi.com/park/rvpark/1266.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "掲載内容の基準日：2026年3月16日"
+    },
+    "hiraga-nature": {
+      "title": "平ヶ岳・鷹ノ巣登山口",
+      "publisher": "魚沼市観光協会",
+      "url": "https://www.iine-uonuma.jp/activity/climbing/climbing03/hiragatake/",
+      "checkedAt": "2026-11-07"
+    },
+    "hiraga-trailhead": {
+      "title": "平ヶ岳・鷹ノ巣登山口",
+      "publisher": "新潟県観光協会",
+      "url": "https://niigata-kankou.or.jp/spot/detail_7592.html",
+      "checkedAt": "2026-11-07"
+    },
+    "ginzan-history": {
+      "title": "銀山間歩（坑道跡）",
+      "publisher": "魚沼市",
+      "url": "https://www.city.uonuma.lg.jp/site/bunkazai/1037837.html",
+      "checkedAt": "2026-11-07"
+    },
+    "road352": {
+      "title": "国道352号の冬期通行止め",
+      "publisher": "新潟県・魚沼地域整備部",
+      "url": "https://www.pref.niigata.lg.jp/site/uonuma-seibi/352toukiheisa.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "告知更新：2026年10月22日"
+    },
+    "uonuma-roads": {
+      "title": "国道252号・352号・シルバーラインの道路情報",
+      "publisher": "新潟県",
+      "url": "https://www.pref.niigata.lg.jp/site/uonuma-seibi/dourojouhou.html",
+      "checkedAt": "2026-11-07"
+    },
+    "shirogane": {
+      "title": "銀山平温泉 白銀の湯",
+      "publisher": "魚沼市観光協会",
+      "url": "https://www.iine-uonuma.jp/stay_onsen/spa/spa_shirogane/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "2026年は11月15日までの案内"
+    },
+    "shirogane-city": {
+      "title": "銀山平温泉 白銀の湯",
+      "publisher": "魚沼市",
+      "url": "https://www.city.uonuma.lg.jp/page/2385.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "ページ更新：2026年8月18日。営業期間の概略より観光協会の2026年案内を優先"
+    },
+    "uonuma-food": {
+      "title": "深雪の里・お食事",
+      "publisher": "深雪の里",
+      "url": "https://www.miyukinosato.com/",
+      "checkedAt": "2026-11-07"
+    },
+    "kodamaya": {
+      "title": "ファミリーダイニング小玉屋",
+      "publisher": "新潟県",
+      "url": "https://www.pref.niigata.lg.jp/kyouryokuten/mi3.html",
+      "checkedAt": "2026-11-07"
+    },
+    "hiuchi-nature": {
+      "title": "燧ヶ岳・御池からの登山",
+      "publisher": "尾瀬檜枝岐温泉観光協会",
+      "url": "https://www.oze-info.jp/ozh_trekking_oze/trekking_hiuchigatake/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "石祠の西暦表記に誤記があるため、その年号は採用しない"
+    },
+    "oze-nature": {
+      "title": "尾瀬の自然概要",
+      "publisher": "尾瀬保護財団",
+      "url": "https://oze-fnd.or.jp/oza/a-sg/",
+      "checkedAt": "2026-11-07"
+    },
+    "oze-history": {
+      "title": "尾瀬の歴史",
+      "publisher": "尾瀬保護財団",
+      "url": "https://oze-fnd.or.jp/oza/a-st/",
+      "checkedAt": "2026-11-07"
+    },
+    "miike-parking": {
+      "title": "御池駐車場",
+      "publisher": "尾瀬檜枝岐温泉観光協会",
+      "url": "https://www.oze-info.jp/ozh_shop/miikeparking/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "2026年の営業予定：4月25日〜11月1日"
+    },
+    "miike-lodge": {
+      "title": "尾瀬御池ロッジ・冬季休業の案内",
+      "publisher": "尾瀬檜枝岐温泉観光協会",
+      "url": "https://www.oze-info.jp/ozh_stay/miikelodge/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "2026年の営業期間：5月23日〜10月24日"
+    },
+    "komanoyu": {
+      "title": "駒の湯",
+      "publisher": "尾瀬檜枝岐温泉観光協会",
+      "url": "https://www.oze-info.jp/ozh_spa/komanoyu/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "時間表の対象：2026年4月25日〜11月8日"
+    },
+    "maruya": {
+      "title": "裁ちそば まる家",
+      "publisher": "尾瀬檜枝岐温泉観光協会",
+      "url": "https://www.oze-info.jp/ozh_shop/tachisobamaruya/",
+      "checkedAt": "2026-11-07"
+    },
+    "redbean": {
+      "title": "北日光Red Bean・施設案内",
+      "publisher": "DMC Aizu／施設運営者",
+      "url": "https://www.redbean-camp.com/facility/",
+      "checkedAt": "2026-11-07"
+    },
+    "redbean-home": {
+      "title": "北日光Red Bean・営業のお知らせと所在地",
+      "publisher": "DMC Aizu／施設運営者",
+      "url": "https://www.redbean-camp.com/",
+      "checkedAt": "2026-11-07",
+      "dateNote": "名称変更告知：2026年10月8日"
+    },
+    "kirishima-nature": {
+      "title": "えびの高原・韓国岳",
+      "publisher": "えびの市",
+      "url": "https://www.city.ebino.lg.jp/kanko/shizen_midokoro/ebinokogenarea/3125.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "ページ更新：2026年10月7日"
+    },
+    "kirishima-trails": {
+      "title": "霧島の山々・規制情報への入口",
+      "publisher": "霧島市",
+      "url": "https://www.city-kirishima.jp/kirikan/kanko/shizen/yama.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "本文更新：2025年10月22日。本文の警戒レベルは現在値として採用しない"
+    },
+    "kirishima-route": {
+      "title": "韓国岳コース",
+      "publisher": "霧島ジオパーク",
+      "url": "https://kirishima-geopark.jp/modelcourse/course02-02/",
+      "checkedAt": "2026-11-07"
+    },
+    "kirishima-history": {
+      "title": "霧島神宮の国宝社殿",
+      "publisher": "霧島神宮",
+      "url": "https://kirishimajingu.or.jp/national-treasure/",
+      "checkedAt": "2026-11-07"
+    },
+    "kirishima-bus": {
+      "title": "霧島連山周遊バスの運行",
+      "publisher": "霧島市",
+      "url": "https://www.city-kirishima.jp/kirikan/kanko/bus/renzan.html",
+      "checkedAt": "2026-11-07"
+    },
+    "sekihira": {
+      "title": "関平温泉の営業案内",
+      "publisher": "霧島市",
+      "url": "https://www.city-kirishima.jp/kirikan/kanko/sekihirakosen/onsen/annai.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "ページ更新：2026年8月17日"
+    },
+    "kirishima-market": {
+      "title": "霧島温泉市場・蒸しものと営業時間",
+      "publisher": "霧島温泉市場",
+      "url": "https://kirishima-marche.com/",
+      "checkedAt": "2026-11-07"
+    },
+    "kyomin": {
+      "title": "慶珉 えびの本店・店舗案内",
+      "publisher": "慶珉 えびの本店",
+      "url": "https://kyoumin0336.com/print/",
+      "checkedAt": "2026-11-07"
+    },
+    "shiratori-ueyu": {
+      "title": "白鳥温泉上湯",
+      "publisher": "えびの市",
+      "url": "https://www.city.ebino.lg.jp/kanko/onsen_shukuhaku/3162.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "ページ更新：2025年10月31日。現在の料金は未確認"
+    },
+    "ebino-dining": {
+      "title": "道の駅えびの・食堂の利用案内",
+      "publisher": "道の駅えびの",
+      "url": "https://michinoeki-ebino.com/about/",
+      "checkedAt": "2026-11-07"
+    },
+    "kirishima-rv": {
+      "title": "やまのゆRVパーク",
+      "publisher": "くるま旅クラブ・施設掲載情報",
+      "url": "https://www.kurumatabi.com/park/rvpark/1708.html",
+      "checkedAt": "2026-11-07",
+      "dateNote": "掲載内容の基準日：2026年5月21日。予約期限に前日／当日の相反する記載あり"
+    }
+  },
+  "activities": [
+    {
+      "id": "yamap-50859403",
+      "mountainId": "fujisan",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/50859403",
+      "title": "富士山・お鉢巡りとご来光の記録",
+      "activityDate": "2026-08-31",
+      "publishedAt": "2026-09-01T00:23:44.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "前泊・バス待ち",
+          "summary": "富士山パーキングに前夜入りし、朝のバスを待った体験。始発前から並び、最初の車両には乗れなかったと記されています。待ち時間を含む計画の参考ですが、当日の混雑予測や車中泊許可には使いません。",
+          "placeIds": [],
+          "officialSourceIds": [
+            "fuji-transfer",
+            "fuji-rules"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamap-50833917",
+      "mountainId": "fujisan",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/50833917",
+      "title": "260830 富士山（富士宮）引率係",
+      "activityDate": "2026-08-30",
+      "publishedAt": "2026-08-30T07:41:36.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "駐車・下山後の湯",
+          "summary": "水ヶ塚へ前日夕方に到着した際は空きがあったとの記録。下山後は御胎内温泉を利用しています。吉田口の記録とは乗換拠点が違い、天候や曜日で空きも変わります。",
+          "placeIds": [
+            "otainai"
+          ],
+          "officialSourceIds": [
+            "fuji-transfer",
+            "fuji-otainai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamap-50876877",
+      "mountainId": "yarigatake",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/50876877",
+      "title": "槍ヶ岳・新穂高からの山旅",
+      "activityDate": "2026-08-31",
+      "publishedAt": "2026-09-02T02:50:23.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "前泊・入浴と食事",
+          "summary": "前日にひらゆの森で入浴・夕食を済ませてから新穂高へ移動した記録。下山時には予定していた別の温泉が休館で、行き先を変更しています。温泉の代替先を用意する参考になります。",
+          "placeIds": [
+            "hirayu-mori",
+            "hirayu-mominoki"
+          ],
+          "officialSourceIds": [
+            "hirayu-onsen",
+            "hirayu-food",
+            "hirayu-closure"
+          ]
+        },
+        {
+          "topic": "車中泊の記述",
+          "summary": "新穂高第2駐車場で車内泊したと記されていますが、管理者の許可は今回確認できていません。この体験を利用許可や予約不要の根拠としては扱いません。",
+          "placeIds": [],
+          "officialSourceIds": [
+            "yari-access"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamap-51653002",
+      "mountainId": "yarigatake",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/51653002",
+      "title": "槍ヶ岳西陵・小槍〜孫槍〜大槍の記録",
+      "activityDate": "2026-10-03",
+      "publishedAt": "2026-10-05T04:46:20.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "駐車場所と下山グルメ",
+          "summary": "鍋平側の駐車場から登山口へ歩いた体験と、下山後のひらゆの森・飛騨牛カルビ丼の記述があります。駐車位置によって徒歩区間が増える点と、入浴・食事を組み合わせる参考にしています。",
+          "placeIds": [
+            "hirayu-mori",
+            "hirayu-mominoki"
+          ],
+          "officialSourceIds": [
+            "yari-access",
+            "hirayu-onsen",
+            "hirayu-food"
+          ]
+        }
+      ],
+      "limitation": "この記録はクライミングを含みます。周辺の駐車・食事情報だけを参照し、登攀経路・技術・難易度を一般登山向けには転用していません。"
+    },
+    {
+      "id": "yamap-51194122",
+      "mountainId": "hiragatake",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/51194122",
+      "title": "2026.09.19『平ヶ岳』",
+      "activityDate": "2026-09-19",
+      "publishedAt": "2026-09-19T07:53:41.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "前泊・下山後の立ち寄り",
+          "summary": "鷹ノ巣へ前夜入りし、下山後に白銀の湯と小玉屋へ立ち寄った記録。駐車場が早朝満車になるという部分は伝聞なので、混雑時刻の事実としては採用していません。",
+          "placeIds": [
+            "takanosu-parking",
+            "shirogane-yu",
+            "kodamaya"
+          ],
+          "officialSourceIds": [
+            "hiraga-nature",
+            "shirogane",
+            "kodamaya",
+            "road352"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamap-51928466",
+      "mountainId": "hiragatake",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/51928466",
+      "title": "下台倉山・台倉山・池ノ岳・平ヶ岳",
+      "activityDate": "2026-10-12",
+      "publishedAt": "2026-10-12T11:27:02.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "道路・駐車・温泉",
+          "summary": "魚沼側から鷹ノ巣へ向かう道路の曲がりや狭い区間に気を使ったという体験。連休の前泊車の記述と白銀の湯への立ち寄りがあり、長い運転と登山を一続きに詰め込まない計画の参考になります。",
+          "placeIds": [
+            "takanosu-parking",
+            "shirogane-yu"
+          ],
+          "officialSourceIds": [
+            "hiraga-trailhead",
+            "shirogane",
+            "road352"
+          ]
+        }
+      ],
+      "limitation": "この活動後に国道352号の冬期閉鎖告知が出ています。当時の通行状況を現在のアクセスに使わないでください。"
+    },
+    {
+      "id": "yamap-51201293",
+      "mountainId": "hiuchigatake",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/51201293",
+      "title": "燧ヶ岳（柴安嵓）＆ミノブチ岳",
+      "activityDate": "2026-09-19",
+      "publishedAt": "2026-09-19T18:43:48.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "前泊・設備・温泉",
+          "summary": "御池で車内泊し、駐車場のトイレ・自販機を利用したとの記録。下山後は駒の湯を利用しています。設備があることと車中泊の正式な許可は別で、冬季も使えるとは限りません。",
+          "placeIds": [
+            "miike-parking",
+            "komanoyu"
+          ],
+          "officialSourceIds": [
+            "miike-parking",
+            "komanoyu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamap-51835242",
+      "mountainId": "hiuchigatake",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/51835242",
+      "title": "燧ヶ岳・秋の御池からの記録",
+      "activityDate": "2026-10-11",
+      "publishedAt": "2026-10-11T05:17:47.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "夜間の冷え込み・下山湯",
+          "summary": "御池での車内泊が予想より寒かったとの感想と、下山後の駒の湯の記録。気温の数値や防寒装備の基準は推定せず、同じ秋でも夜間の準備が必要という体験として紹介します。",
+          "placeIds": [
+            "miike-parking",
+            "komanoyu"
+          ],
+          "officialSourceIds": [
+            "miike-parking",
+            "komanoyu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamap-51301649",
+      "mountainId": "kirishimayama",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/51301649",
+      "title": "ウォーミングアップ辛辛国岳",
+      "activityDate": "2026-09-22",
+      "publishedAt": "2026-09-22T05:32:25.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "連休の駐車・食事",
+          "summary": "えびの高原の駐車場が混み合った体験と、京町方面の山麓温泉・慶珉えびの本店に立ち寄った記録。慶珉は公式店舗案内と照合済み。山麓温泉の営業条件は未照合のため施設ガイドには採用していません。",
+          "placeIds": [
+            "kyomin"
+          ],
+          "officialSourceIds": [
+            "kirishima-nature",
+            "kyomin"
+          ]
+        }
+      ],
+      "limitation": "記録内の別の道の駅での車中泊や、他施設の駐車場利用を、本サイトの利用案内としては採用していません。"
+    },
+    {
+      "id": "yamap-51250038",
+      "mountainId": "kirishimayama",
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/51250038",
+      "title": "韓国岳（霧島山）・大浪池",
+      "activityDate": "2026-09-21",
+      "publishedAt": "2026-09-21T03:10:55.000Z",
+      "publishedDateNote": "公開ページに記録された公開日です。活動日とは区別しています。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "前泊・夕食の準備",
+          "summary": "えびの高原温泉キャンプ村のロッジに泊まり、周辺の夕食先が見つからず持参・購入した食品で済ませた体験。下山湯は白鳥温泉との記載ですが上湯・下湯は特定できず、上湯の利用例には数えていません。ロッジの現行予約条件も未照合です。",
+          "placeIds": [],
+          "officialSourceIds": [
+            "shiratori-ueyu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamareco-5058328",
+      "mountainId": "yarigatake",
+      "platform": "ヤマレコ",
+      "url": "https://www.yamareco.com/modules/yamareco/detail-5058328.html",
+      "title": "槍ヶ岳（山岳会山行）",
+      "activityDate": "2022-12-30",
+      "publishedAt": null,
+      "publishedDateNote": "投稿日は公開ページで確認できず。活動日から推測しない。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "季節で異なる駐車・宿泊",
+          "summary": "2022年冬の山岳会による記録には、新穂高の冬期駐車場と槍平の冬期小屋が登場します。過去の冬期の利用例であり、現在の開放・設備・車中泊許可を確認した資料ではありません。",
+          "placeIds": [],
+          "officialSourceIds": [
+            "yari-access",
+            "yari-season"
+          ]
+        }
+      ],
+      "limitation": "冬山の過去記録です。経路・装備・当時の雪の状態は一般向けルート案内や現在の運用へ転用していません。"
+    },
+    {
+      "id": "yamareco-10474290",
+      "mountainId": "hiuchigatake",
+      "platform": "ヤマレコ",
+      "url": "https://www.yamareco.com/modules/yamareco/detail-10474290.html",
+      "title": "燧ヶ岳（御池からピストン）",
+      "activityDate": "2026-10-26",
+      "publishedAt": null,
+      "publishedDateNote": "投稿日は公開ページで確認できず。活動日から推測しない。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "下山後の温泉と生活設備",
+          "summary": "御池に駐車し、下山後は駒の湯へ寄った記録。近くのコインランドリーが便利だったとの感想もありますが、ランドリーの営業・所在地・利用条件は未照合です。温泉は観光協会の施設案内で照合しました。",
+          "placeIds": [
+            "miike-parking",
+            "komanoyu"
+          ],
+          "officialSourceIds": [
+            "miike-parking",
+            "komanoyu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamareco-10300650",
+      "mountainId": "kirishimayama",
+      "platform": "ヤマレコ",
+      "url": "https://www.yamareco.com/modules/yamareco/detail-10300650.html",
+      "title": "韓国岳・白鳥山",
+      "activityDate": "2026-09-24",
+      "publishedAt": null,
+      "publishedDateNote": "投稿日は公開ページで確認できず。活動日から推測しない。",
+      "checkedAt": "2026-11-07",
+      "status": "read",
+      "observations": [
+        {
+          "topic": "えびの側の下山湯・食事",
+          "summary": "白鳥温泉上湯で入浴し、道の駅えびので昼食を取った記録。温泉と地域食材の料理を楽しんだ感想があります。当日の料理が常設メニューであるとは扱わず、両施設の公式案内に接続しています。",
+          "placeIds": [
+            "shiratori-ueyu",
+            "ebino-dining"
+          ],
+          "officialSourceIds": [
+            "shiratori-ueyu",
+            "ebino-dining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamareco-10512524",
+      "mountainId": "fujisan",
+      "platform": "ヤマレコ",
+      "url": "https://www.yamareco.com/modules/yamareco/detail-10512524.html",
+      "title": "富士山",
+      "activityDate": "2026-11-03",
+      "publishedAt": null,
+      "publishedDateNote": "投稿日は公開ページで確認できず。活動日から推測しない。",
+      "checkedAt": "2026-11-07",
+      "status": "metadata-only",
+      "observations": [],
+      "limitation": "山名・活動日は公開されていますが、本文は投稿者の設定によりログイン限定のため未確認。ログインせず、施設・車中泊・経路情報の根拠には採用していません。"
+    },
+    {
+      "id": "yamareco-10506848",
+      "mountainId": "hiragatake",
+      "platform": "ヤマレコ",
+      "url": "https://www.yamareco.com/modules/yamareco/detail-10506848.html",
+      "title": "平ヶ岳：鷹ノ巣登山口IN/OUT",
+      "activityDate": "2026-11-01",
+      "publishedAt": null,
+      "publishedDateNote": "投稿日は公開ページで確認できず。活動日から推測しない。",
+      "checkedAt": "2026-11-07",
+      "status": "metadata-only",
+      "observations": [],
+      "limitation": "山名・活動日は公開されていますが、本文は投稿者の設定によりログイン限定のため未確認。ログインせず、記録の存在から現在の国道352号の通行可否を推定していません。"
+    }
+  ],
+  "excluded": [
+    {
+      "platform": "ヤマレコ",
+      "url": "https://www.yamareco.com/modules/yamareco/detail-10531491.html",
+      "reason": "活動日欄が2026年11月7日、本文中の写真日付が10月7〜8日で一致しないため、当日の体験として採用しない。"
+    },
+    {
+      "platform": "YAMAP",
+      "url": "https://yamap.com/activities/12276138",
+      "reason": "検索結果には食事の記述があったが、取得した公開ページ本文を確認できず、施設利用の根拠に採用しない。"
+    }
+  ],
+  "remaining": "モデル5座には各2件のYAMAP記録を反映。ヤマレコは公開本文を読めた3件を反映し、富士山・平ヶ岳のログイン限定2件は未採用理由だけを表示。ヤマレコの投稿日は未確認のまま保持。"
+}
