@@ -1,3 +1,4 @@
+import { exploreUrl, planUrl } from "../portal/urls"
 import { informationUrl } from "../lib/routes"
 
 const assetPathPrefix = `${import.meta.env.BASE_URL}assets`
@@ -82,13 +83,13 @@ export default function HomeSearch() {
             className="font-['Noto_Sans_JP:Regular'] font-normal relative shrink-0 text-[#6b756f] text-[11px] whitespace-nowrap"
             data-node-id="1:49"
           >
-            日程
+            山の紹介
           </p>
           <p
             className="font-['Noto_Sans_JP:Medium'] font-medium min-w-full relative shrink-0 text-[#202e29] text-[14px] w-[min-content]"
             data-node-id="1:50"
           >
-            準備中
+            <a className="app-link" href={exploreUrl()}>地域・標高から探す</a>
           </p>
         </div>
         <div
@@ -128,13 +129,13 @@ export default function HomeSearch() {
             className="font-['Noto_Sans_JP:Regular'] font-normal relative shrink-0 text-[#6b756f] text-[11px] whitespace-nowrap"
             data-node-id="1:57"
           >
-            難易度
+            登山計画
           </p>
           <p
             className="font-['Noto_Sans_JP:Medium'] font-medium min-w-full relative shrink-0 text-[#202e29] text-[14px] w-[min-content]"
             data-node-id="1:58"
           >
-            準備中
+            <a className="app-link" href={planUrl()}>下書きを作る</a>
           </p>
         </div>
         <div
