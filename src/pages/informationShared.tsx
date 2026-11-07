@@ -1,3 +1,5 @@
+import SiteHeader from '../components/SiteHeader'
+import SiteFooter from '../components/SiteFooter'
 import type { ReactNode } from "react"
 import { contentMountainNames } from "../lib/catalog"
 import { informationUrl, mountainUrl, changesUrl, siteUrl, withDataset, aboutInformationUrl } from "../lib/routes"
@@ -76,15 +78,7 @@ export function InformationLayout({ title, children, parent, dataset = 'sample',
   const datasetListUrl = datasetPage === 'mountains' ? mountainUrl() : datasetPage === 'changes' ? changesUrl() : datasetPage === 'aboutInformation' ? aboutInformationUrl() : informationUrl()
   return <div lang="ja" className="app-page min-h-screen bg-[#f8f9f6] font-['Noto_Sans_JP:Regular'] text-[#202e29]">
     <a href="#main-content" className="sr-only focus:not-sr-only focus:block focus:p-3">本文へ移動</a>
-    <header className="border-b border-[#dce2da] bg-white px-4 py-3">
-      <nav aria-label="共通ナビゲーション" className="mx-auto flex max-w-5xl flex-wrap gap-x-5 gap-y-1 text-sm">
-        <a href={siteUrl()} className="app-link py-3 font-bold">トップページ</a>
-        <a href={withDataset(informationUrl(), dataset)} className="app-link py-3">登山情報一覧</a>
-        <a href={withDataset(mountainUrl(), dataset)} className="app-link py-3">山別ページ</a>
-        <a href={withDataset(changesUrl(), dataset)} className="app-link py-3">変更履歴</a>
-        <a href={withDataset(aboutInformationUrl(), dataset)} className="app-link py-3">掲載情報について</a>
-      </nav>
-    </header>
+    <SiteHeader active="information" dataset={dataset}/>
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-5xl px-4 py-6 sm:px-5 sm:py-10">
       <nav aria-label="パンくずリスト" className="mb-5 text-xs leading-6 text-[#536159]">
         <ol className="flex flex-wrap gap-x-2">
@@ -104,6 +98,6 @@ export function InformationLayout({ title, children, parent, dataset = 'sample',
       </aside>
       {children}
     </main>
-    <footer className="mx-auto max-w-5xl px-4 py-8 text-xs leading-6 text-[#536159]">情報がないことや規制の解除は、安全を意味しません。実際の登山前には管理者の公式情報をご確認ください。</footer>
+    <SiteFooter/>
   </div>
 }

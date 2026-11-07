@@ -4,7 +4,7 @@ export const informationUrl = (id?: string) => siteUrl(`information/${id ? `${en
 export const mountainUrl = (id?: string) => siteUrl(`mountains/${id ? `${encodeURIComponent(id)}/` : ''}`)
 export const changesUrl = () => siteUrl('changes/')
 export const aboutInformationUrl = () => siteUrl('about-information/')
-export type Route = { page: 'home' | 'information' | 'mountains' | 'changes' | 'aboutInformation' | 'notFound' } | { page: 'informationDetail' | 'mountainDetail'; id: string }
+export type Route = { page: 'home' | 'information' | 'mountains' | 'changes' | 'aboutInformation' | 'explore' | 'routes' | 'facilities' | 'stories' | 'guides' | 'plan' | 'notFound' } | { page: 'informationDetail' | 'mountainDetail' | 'exploreDetail' | 'routeDetail' | 'facilityDetail' | 'storyDetail' | 'guideDetail'; id: string }
 export function resolveRoute(pathname: string, base: string): Route {
   const basePath = new URL(base, 'https://example.com').pathname.replace(/\/$/, '')
   const path = pathname.replace(/\/index\.html$/, '').replace(/\/$/, '')
@@ -13,6 +13,12 @@ export function resolveRoute(pathname: string, base: string): Route {
   const relative = path.slice(basePath.length + 1)
   if (relative === 'about-information') return { page: 'aboutInformation' }
   if (relative === 'information' || relative === 'mountains' || relative === 'changes') return { page: relative }
+  if (relative === 'explore' || relative === 'routes' || relative === 'facilities' || relative === 'stories' || relative === 'guides' || relative === 'plan') return { page: relative }
+  const portalMatch = /^(explore|routes|facilities|stories|guides)\/([^/]+)$/.exec(relative)
+  if (portalMatch) {
+    const pages = {explore:'exploreDetail',routes:'routeDetail',facilities:'facilityDetail',stories:'storyDetail',guides:'guideDetail'} as const
+    try { return {page:pages[portalMatch[1] as keyof typeof pages],id:decodeURIComponent(portalMatch[2])} } catch { return {page:'notFound'} }
+  }
   const match = /^(information|mountains)\/([^/]+)$/.exec(relative)
   if (!match) return { page: 'notFound' }
   try { return { page: match[1] === 'information' ? 'informationDetail' : 'mountainDetail', id: decodeURIComponent(match[2]) } }

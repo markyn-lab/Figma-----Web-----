@@ -7,6 +7,8 @@ import MountainsPage from './pages/MountainsPage'
 import MountainDetailPage from './pages/MountainDetailPage'
 import ChangesPage from './pages/ChangesPage'
 import AboutInformationPage from './pages/AboutInformationPage'
+import { ExplorePage, ExploreDetailPage, ContentIndexPage, ContentDetailPage } from './portal/pages'
+import PlanPage from './portal/PlanPage'
 import NotFoundPage from './pages/NotFoundPage'
 import { resolveRoute } from './lib/routes'
 import './index.css'
@@ -18,6 +20,14 @@ const params = new URLSearchParams(window.location.search)
 function CurrentPage() {
   switch (route.page) {
     case 'home': return <App />
+    case 'explore': return <ExplorePage params={params}/>
+    case 'exploreDetail': return <ExploreDetailPage id={route.id}/>
+    case 'routes': case 'facilities': case 'stories': case 'guides': return <ContentIndexPage section={route.page} params={params}/>
+    case 'routeDetail': return <ContentDetailPage section="routes" id={route.id}/>
+    case 'facilityDetail': return <ContentDetailPage section="facilities" id={route.id}/>
+    case 'storyDetail': return <ContentDetailPage section="stories" id={route.id}/>
+    case 'guideDetail': return <ContentDetailPage section="guides" id={route.id}/>
+    case 'plan': return <PlanPage params={params}/>
     case 'information': return <InformationPage params={params} />
     case 'informationDetail': return <InformationDetailPage id={route.id} params={params} />
     case 'mountains': return <MountainsPage params={params} />

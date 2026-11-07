@@ -6,6 +6,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import siteConfiguration from './.figma/make/site.json' with { type: 'json' }
+import { hikingRoutes, facilities, stories, guides } from './src/portal/data.ts'
 import { catalog } from './src/lib/catalog.ts'
 import { manualValidationErrors } from './src/data/official/index.ts'
 
@@ -71,6 +72,9 @@ function informationStaticPage(): Plugin {
         { path: 'about-information/index.html', title: '掲載情報について' },
         ...catalog.information.map(item => ({ path: `information/${encodeURIComponent(item.id)}/index.html`, title: item.content.title })),
         ...catalog.mountains.map(item => ({ path: `mountains/${encodeURIComponent(item.id)}/index.html`, title: item.name })),
+        ...['explore','routes','facilities','stories','guides','plan'].map(path => ({path:`${path}/index.html`,title:({'explore':'山岳図鑑','routes':'ルート紹介','facilities':'山小屋・温泉','stories':'特集・読みもの','guides':'登山ガイド','plan':'登山計画'} as Record<string,string>)[path]})),
+        ...catalog.mountains.map(mountain=>({path:`explore/${mountain.id}/index.html`,title:mountain.name+'の紹介'})),
+        ...Object.entries({routes:hikingRoutes,facilities,stories,guides}).flatMap(([section,items])=>items.map(item=>({path:`${section}/${item.id}/index.html`,title:item.title}))),
         { path: '404.html', title: 'ページが見つかりません' },
       ]
       for (const page of pages) {
