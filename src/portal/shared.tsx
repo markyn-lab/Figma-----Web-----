@@ -1,3 +1,5 @@
+import MountainVisual from "./MountainVisual"
+import { getPeak } from "../data/encyclopedia/index"
 import type { ReactNode } from "react"
 import SiteHeader from "../components/SiteHeader"
 import SiteFooter from "../components/SiteFooter"
@@ -121,10 +123,14 @@ export function ContentNotice({ kind }: { kind: ContentKind }) {
 export function PortalPhoto({
   image,
   large = false,
+  mountainId,
 }: {
   image: string
   large?: boolean
+  mountainId?: string
 }) {
+  if (mountainId && getPeak(mountainId))
+    return <MountainVisual id={mountainId} large={large} />
   return (
     <figure className="overflow-hidden rounded-xl">
       <img
@@ -211,7 +217,7 @@ export function ContentCard({
         href={href}
         className="group flex h-full flex-col focus-visible:outline-2 focus-visible:outline-[#285344]"
       >
-        <PortalPhoto image={item.image} />
+        <PortalPhoto mountainId={item.mountainIds[0]} image={item.image} />
         <div className="flex flex-1 flex-col p-5">
           <div className="mb-3 flex flex-wrap items-center gap-2">
             <ContentBadge kind={item.kind} />
@@ -238,7 +244,7 @@ export function ArticleBody({ item }: { item: PortalContent }) {
     <div className="mx-auto max-w-3xl">
       <ContentBadge kind={item.kind} />
       <p className="my-5 text-lg leading-9">{item.summary}</p>
-      <PortalPhoto image={item.image} large />
+      <PortalPhoto mountainId={item.mountainIds[0]} image={item.image} large />
       <ContentNotice kind={item.kind} />
       <nav
         aria-label="記事の目次"

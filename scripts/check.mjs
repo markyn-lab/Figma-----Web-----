@@ -8,6 +8,7 @@ for (const script of [
   "test",
   "check:manual",
   "check:portal",
+  "check:encyclopedia",
   "check:links",
 ]) {
   const result = spawnSync(npm, ["run", script], { stdio: "inherit" })

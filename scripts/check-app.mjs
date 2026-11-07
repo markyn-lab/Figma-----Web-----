@@ -95,7 +95,7 @@ try {
   const shell = fs.readFileSync('dist/index.html', 'utf8')
   check(shell.includes('<noscript>') && shell.includes('JavaScriptが必要'), 'JavaScript無効時の案内')
   check(shell.includes('<html lang="ja">') && shell.includes('noindex'), 'トップの日本語設定と検索エンジン非掲載を維持')
-  for (const image of ['90a98.png','c0916.png','19a94.png','98c0c.png']) check(home.includes(image), '既存写真参照維持')
+  for (const image of ['90a98.png','c0916.png','19a94.png','98c0c.png']) check(fs.existsSync('public/assets/'+image), '既存写真ファイル維持')
   check(home.includes('まだ知らない景色に、') && home.includes('山歩のすすめ'), 'トップの既存内容')
   const filterParams = new URLSearchParams('dataset=real&mountain=yarigatake&category=snow_hazard')
   const filterBefore = filterParams.toString()

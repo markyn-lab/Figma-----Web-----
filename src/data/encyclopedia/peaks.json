@@ -1,0 +1,2850 @@
+[
+  {
+    "number": 1,
+    "id": "rishirizan",
+    "bookName": "利尻岳",
+    "gsiSerial": 18,
+    "gsiIndex": "17",
+    "gsiName": "利尻山（利尻富士）",
+    "gsiReading": "りしりざん（りしりふじ）",
+    "elevation": 1721,
+    "latitude": 45.178536,
+    "longitude": 141.242036,
+    "area": "礼文・利尻",
+    "name": "利尻山",
+    "reading": "りしりざん",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "利尻岳",
+      "利尻山（利尻富士）",
+      "りしりざん（りしりふじ）"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 2,
+    "id": "rausudake",
+    "bookName": "羅臼岳",
+    "gsiSerial": 5,
+    "gsiIndex": "5",
+    "gsiName": "羅臼岳",
+    "gsiReading": "らうすだけ",
+    "elevation": 1660,
+    "latitude": 44.075917,
+    "longitude": 145.122246,
+    "area": "知床・阿寒",
+    "name": "羅臼岳",
+    "reading": "らうすだけ",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "羅臼岳",
+      "らうすだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 3,
+    "id": "sharidake",
+    "bookName": "斜里岳",
+    "gsiSerial": 8,
+    "gsiIndex": "8",
+    "gsiName": "斜里岳",
+    "gsiReading": "しゃりだけ",
+    "elevation": 1547,
+    "latitude": 43.765743,
+    "longitude": 144.717659,
+    "area": "知床・阿寒",
+    "name": "斜里岳",
+    "reading": "しゃりだけ",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "斜里岳",
+      "しゃりだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 4,
+    "id": "akandake",
+    "bookName": "阿寒岳",
+    "gsiSerial": 14,
+    "gsiIndex": "14-1",
+    "gsiName": "雌阿寒岳",
+    "gsiReading": "めあかんだけ",
+    "elevation": 1499,
+    "latitude": 43.386318,
+    "longitude": 144.008813,
+    "area": "知床・阿寒",
+    "name": "雌阿寒岳",
+    "reading": "めあかんだけ",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "阿寒岳",
+      "雌阿寒岳",
+      "めあかんだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 5,
+    "id": "daisetsuzan",
+    "bookName": "大雪山",
+    "gsiSerial": 35,
+    "gsiIndex": "34-1",
+    "gsiName": "大雪山（ヌタプカウシペ）＜旭岳＞",
+    "gsiReading": "たいせつざん（ぬたぷかうしぺ）＜あさひだけ＞",
+    "elevation": 2291,
+    "latitude": 43.663582,
+    "longitude": 142.854138,
+    "area": "石狩山地",
+    "name": "大雪山",
+    "reading": "たいせつざん",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "大雪山",
+      "大雪山（ヌタプカウシペ）＜旭岳＞",
+      "たいせつざん（ぬたぷかうしぺ）＜あさひだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 6,
+    "id": "tomuraushi",
+    "bookName": "トムラウシ",
+    "gsiSerial": 41,
+    "gsiIndex": "36",
+    "gsiName": "トムラウシ山",
+    "gsiReading": "とむらうしやま",
+    "elevation": 2141,
+    "latitude": 43.527111,
+    "longitude": 142.84879,
+    "area": "石狩山地",
+    "name": "トムラウシ山",
+    "reading": "とむらうしやま",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "トムラウシ",
+      "トムラウシ山",
+      "とむらうしやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 7,
+    "id": "tokachidake",
+    "bookName": "十勝岳",
+    "gsiSerial": 44,
+    "gsiIndex": "39",
+    "gsiName": "十勝岳",
+    "gsiReading": "とかちだけ",
+    "elevation": 2077,
+    "latitude": 43.417859,
+    "longitude": 142.686283,
+    "area": "石狩山地",
+    "name": "十勝岳",
+    "reading": "とかちだけ",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "十勝岳",
+      "とかちだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 8,
+    "id": "poroshiridake",
+    "bookName": "幌尻岳",
+    "gsiSerial": 75,
+    "gsiIndex": "70",
+    "gsiName": "幌尻岳",
+    "gsiReading": "ぽろしりだけ",
+    "elevation": 2052,
+    "latitude": 42.719435,
+    "longitude": 142.682894,
+    "area": "日高山脈",
+    "name": "幌尻岳",
+    "reading": "ぽろしりだけ",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "幌尻岳",
+      "ぽろしりだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 9,
+    "id": "yoteizan",
+    "bookName": "後方羊蹄山",
+    "gsiSerial": 105,
+    "gsiIndex": "100",
+    "gsiName": "羊蹄山（蝦夷富士）",
+    "gsiReading": "ようていざん（えぞふじ）",
+    "elevation": 1898,
+    "latitude": 42.826659,
+    "longitude": 140.811488,
+    "area": "支笏・洞爺・積丹",
+    "name": "羊蹄山",
+    "reading": "ようていざん",
+    "prefectureCodes": [
+      "01"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "後方羊蹄山",
+      "羊蹄山（蝦夷富士）",
+      "ようていざん（えぞふじ）",
+      "しりべしやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 10,
+    "id": "iwakisan",
+    "bookName": "岩木山",
+    "gsiSerial": 174,
+    "gsiIndex": "166",
+    "gsiName": "岩木山",
+    "gsiReading": "いわきさん",
+    "elevation": 1624,
+    "latitude": 40.655916,
+    "longitude": 140.303075,
+    "area": "白神山地",
+    "name": "岩木山",
+    "reading": "いわきさん",
+    "prefectureCodes": [
+      "02"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "岩木山",
+      "いわきさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 11,
+    "id": "hakkodasan",
+    "bookName": "八甲田山",
+    "gsiSerial": 156,
+    "gsiIndex": "151-1",
+    "gsiName": "八甲田山＜大岳＞",
+    "gsiReading": "はっこうださん＜おおだけ＞",
+    "elevation": 1584,
+    "latitude": 40.658907,
+    "longitude": 140.877249,
+    "area": "奥羽山脈北部（八甲田山とその周辺）",
+    "name": "八甲田山",
+    "reading": "はっこうださん",
+    "prefectureCodes": [
+      "02"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "八甲田山",
+      "八甲田山＜大岳＞",
+      "はっこうださん＜おおだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 12,
+    "id": "hachimantai",
+    "bookName": "八幡平",
+    "gsiSerial": 167,
+    "gsiIndex": "161-1",
+    "gsiName": "八幡平",
+    "gsiReading": "はちまんたい",
+    "elevation": 1613,
+    "latitude": 39.957808,
+    "longitude": 140.854094,
+    "area": "奥羽山脈北部",
+    "name": "八幡平",
+    "reading": "はちまんたい",
+    "prefectureCodes": [
+      "03"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "八幡平",
+      "はちまんたい"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 13,
+    "id": "iwatesan",
+    "bookName": "岩手山",
+    "gsiSerial": 171,
+    "gsiIndex": "163",
+    "gsiName": "岩手山",
+    "gsiReading": "いわてさん",
+    "elevation": 2038,
+    "latitude": 39.852607,
+    "longitude": 141.001018,
+    "area": "奥羽山脈北部",
+    "name": "岩手山",
+    "reading": "いわてさん",
+    "prefectureCodes": [
+      "03"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "岩手山",
+      "いわてさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 14,
+    "id": "hayachinesan",
+    "bookName": "早池峰",
+    "gsiSerial": 146,
+    "gsiIndex": "141",
+    "gsiName": "早池峰山",
+    "gsiReading": "はやちねさん",
+    "elevation": 1917,
+    "latitude": 39.558445,
+    "longitude": 141.488876,
+    "area": "北上高地",
+    "name": "早池峰山",
+    "reading": "はやちねさん",
+    "prefectureCodes": [
+      "03"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "早池峰",
+      "早池峰山",
+      "はやちねさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 15,
+    "id": "chokaisan",
+    "bookName": "鳥海山",
+    "gsiSerial": 185,
+    "gsiIndex": "177",
+    "gsiName": "鳥海山＜新山＞",
+    "gsiReading": "ちょうかいさん＜しんざん＞",
+    "elevation": 2236,
+    "latitude": 39.099369,
+    "longitude": 140.048885,
+    "area": "出羽山地",
+    "name": "鳥海山",
+    "reading": "ちょうかいさん",
+    "prefectureCodes": [
+      "06"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "鳥海山",
+      "鳥海山＜新山＞",
+      "ちょうかいさん＜しんざん＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 16,
+    "id": "gassan",
+    "bookName": "月山",
+    "gsiSerial": 232,
+    "gsiIndex": "216",
+    "gsiName": "月山",
+    "gsiReading": "がっさん",
+    "elevation": 1984,
+    "latitude": 38.549136,
+    "longitude": 140.026971,
+    "area": "朝日山地",
+    "name": "月山",
+    "reading": "がっさん",
+    "prefectureCodes": [
+      "06"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "月山",
+      "がっさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 17,
+    "id": "asahidake",
+    "bookName": "朝日岳",
+    "gsiSerial": 237,
+    "gsiIndex": "221",
+    "gsiName": "朝日岳＜大朝日岳＞",
+    "gsiReading": "あさひだけ＜おおあさひだけ＞",
+    "elevation": 1870,
+    "latitude": 38.260533,
+    "longitude": 139.922321,
+    "area": "朝日山地",
+    "name": "朝日岳",
+    "reading": "あさひだけ",
+    "prefectureCodes": [
+      "06"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "朝日岳",
+      "朝日岳＜大朝日岳＞",
+      "あさひだけ＜おおあさひだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 18,
+    "id": "zao",
+    "bookName": "蔵王山",
+    "gsiSerial": 212,
+    "gsiIndex": "204-1",
+    "gsiName": "蔵王山＜熊野岳＞",
+    "gsiReading": "ざおうざん（ざおうさん）＜くまのだけ＞",
+    "elevation": 1841,
+    "latitude": 38.143878,
+    "longitude": 140.439741,
+    "area": "奥羽山脈南部（蔵王山とその周辺）",
+    "name": "蔵王山",
+    "reading": "ざおうざん",
+    "prefectureCodes": [
+      "06"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "蔵王山",
+      "蔵王山＜熊野岳＞",
+      "ざおうざん（ざおうさん）＜くまのだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 19,
+    "id": "iidesan",
+    "bookName": "飯豊山",
+    "gsiSerial": 244,
+    "gsiIndex": "228",
+    "gsiName": "飯豊山",
+    "gsiReading": "いいでさん",
+    "elevation": 2105,
+    "latitude": 37.854831,
+    "longitude": 139.70711,
+    "area": "飯豊山地",
+    "name": "飯豊山",
+    "reading": "いいでさん",
+    "prefectureCodes": [
+      "07"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "飯豊山",
+      "いいでさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 20,
+    "id": "azumayama",
+    "bookName": "吾妻山",
+    "gsiSerial": 219,
+    "gsiIndex": "208-1",
+    "gsiName": "西吾妻山",
+    "gsiReading": "にしあづまやま",
+    "elevation": 2035,
+    "latitude": 37.73814,
+    "longitude": 140.1408,
+    "area": "奥羽山脈南部（吾妻山とその周辺）",
+    "name": "西吾妻山",
+    "reading": "にしあづまやま",
+    "prefectureCodes": [
+      "07",
+      "06"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "吾妻山",
+      "西吾妻山",
+      "にしあづまやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 21,
+    "id": "adatarayama",
+    "bookName": "安達太良山",
+    "gsiSerial": 227,
+    "gsiIndex": "211-2",
+    "gsiName": "安達太良山",
+    "gsiReading": "あだたらやま",
+    "elevation": 1700,
+    "latitude": 37.621123,
+    "longitude": 140.287891,
+    "area": "奥羽山脈南部（吾妻山とその周辺）",
+    "name": "安達太良山",
+    "reading": "あだたらやま",
+    "prefectureCodes": [
+      "07"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "安達太良山",
+      "あだたらやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 22,
+    "id": "bandaisan",
+    "bookName": "磐梯山",
+    "gsiSerial": 228,
+    "gsiIndex": "212",
+    "gsiName": "磐梯山",
+    "gsiReading": "ばんだいさん",
+    "elevation": 1816,
+    "latitude": 37.600975,
+    "longitude": 140.072248,
+    "area": "奥羽山脈南部（吾妻山とその周辺）",
+    "name": "磐梯山",
+    "reading": "ばんだいさん",
+    "prefectureCodes": [
+      "07"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "磐梯山",
+      "ばんだいさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 23,
+    "id": "aizukomagatake",
+    "bookName": "会津駒ヶ岳",
+    "gsiSerial": 291,
+    "gsiIndex": "272",
+    "gsiName": "駒ヶ岳",
+    "gsiReading": "こまがたけ",
+    "elevation": 2133,
+    "latitude": 37.047574,
+    "longitude": 139.353543,
+    "area": "南会津・尾瀬",
+    "name": "会津駒ヶ岳",
+    "reading": "あいづこまがたけ",
+    "prefectureCodes": [
+      "07"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "会津駒ヶ岳",
+      "駒ヶ岳",
+      "こまがたけ",
+      "あいづこまがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 24,
+    "id": "nasudake",
+    "bookName": "那須岳",
+    "gsiSerial": 265,
+    "gsiIndex": "249",
+    "gsiName": "那須岳＜茶臼岳＞",
+    "gsiReading": "なすだけ＜ちゃうすだけ＞",
+    "elevation": 1915,
+    "latitude": 37.124861,
+    "longitude": 139.963135,
+    "area": "那須・日光",
+    "name": "那須岳",
+    "reading": "なすだけ",
+    "prefectureCodes": [
+      "09"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "那須岳",
+      "那須岳＜茶臼岳＞",
+      "なすだけ＜ちゃうすだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 25,
+    "id": "echigokomagatake",
+    "bookName": "魚沼駒ヶ岳",
+    "gsiSerial": 304,
+    "gsiIndex": "285",
+    "gsiName": "駒ヶ岳",
+    "gsiReading": "こまがたけ",
+    "elevation": 2003,
+    "latitude": 37.12362,
+    "longitude": 139.075249,
+    "area": "越後山脈",
+    "name": "越後駒ヶ岳",
+    "reading": "えちごこまがたけ",
+    "prefectureCodes": [
+      "15"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "魚沼駒ヶ岳",
+      "駒ヶ岳",
+      "こまがたけ",
+      "越後駒ヶ岳（えちごこまがたけ）魚沼駒ヶ岳",
+      "うおぬまこまがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 26,
+    "id": "hiragatake",
+    "bookName": "平ヶ岳",
+    "gsiSerial": 292,
+    "gsiIndex": "273",
+    "gsiName": "平ヶ岳",
+    "gsiReading": "ひらがたけ",
+    "elevation": 2141,
+    "latitude": 37.002089,
+    "longitude": 139.170919,
+    "area": "南会津・尾瀬",
+    "name": "平ヶ岳",
+    "reading": "ひらがたけ",
+    "prefectureCodes": [
+      "10",
+      "15"
+    ],
+    "regionIds": [
+      "kanto",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "平ヶ岳",
+      "ひらがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 27,
+    "id": "makihatayama",
+    "bookName": "巻機山",
+    "gsiSerial": 309,
+    "gsiIndex": "290",
+    "gsiName": "巻機山",
+    "gsiReading": "まきはたやま",
+    "elevation": 1967,
+    "latitude": 36.978551,
+    "longitude": 138.964448,
+    "area": "越後山脈",
+    "name": "巻機山",
+    "reading": "まきはたやま",
+    "prefectureCodes": [
+      "10",
+      "15"
+    ],
+    "regionIds": [
+      "kanto",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "巻機山",
+      "まきはたやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 28,
+    "id": "hiuchigatake",
+    "bookName": "燧岳",
+    "gsiSerial": 294,
+    "gsiIndex": "275",
+    "gsiName": "燧ヶ岳＜柴安嵓＞",
+    "gsiReading": "ひうちがたけ＜しばやすぐら＞",
+    "elevation": 2356,
+    "latitude": 36.955102,
+    "longitude": 139.285334,
+    "area": "南会津・尾瀬",
+    "name": "燧ヶ岳",
+    "reading": "ひうちがたけ",
+    "prefectureCodes": [
+      "07"
+    ],
+    "regionIds": [
+      "hokkaido_tohoku"
+    ],
+    "aliases": [
+      "燧岳",
+      "燧ヶ岳＜柴安嵓＞",
+      "ひうちがたけ＜しばやすぐら＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 29,
+    "id": "shibutsusan",
+    "bookName": "至仏山",
+    "gsiSerial": 295,
+    "gsiIndex": "276",
+    "gsiName": "至仏山",
+    "gsiReading": "しぶつさん",
+    "elevation": 2228,
+    "latitude": 36.903474,
+    "longitude": 139.173248,
+    "area": "南会津・尾瀬",
+    "name": "至仏山",
+    "reading": "しぶつさん",
+    "prefectureCodes": [
+      "10"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "至仏山",
+      "しぶつさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 30,
+    "id": "tanigawadake",
+    "bookName": "谷川岳",
+    "gsiSerial": 315,
+    "gsiIndex": "293-3",
+    "gsiName": "谷川岳＜オキノ耳＞",
+    "gsiReading": "たにがわだけ＜おきのみみ＞",
+    "elevation": 1977,
+    "latitude": 36.837115,
+    "longitude": 138.930157,
+    "area": "越後山脈",
+    "name": "谷川岳",
+    "reading": "たにがわだけ",
+    "prefectureCodes": [
+      "10",
+      "15"
+    ],
+    "regionIds": [
+      "kanto",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "谷川岳",
+      "谷川岳＜オキノ耳＞",
+      "たにがわだけ＜おきのみみ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 31,
+    "id": "amakazariyama",
+    "bookName": "雨飾山",
+    "gsiSerial": 430,
+    "gsiIndex": "401",
+    "gsiName": "雨飾山",
+    "gsiReading": "あまかざりやま",
+    "elevation": 1963,
+    "latitude": 36.902021,
+    "longitude": 137.96261,
+    "area": "妙高山とその周辺",
+    "name": "雨飾山",
+    "reading": "あまかざりやま",
+    "prefectureCodes": [
+      "15",
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "雨飾山",
+      "あまかざりやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 32,
+    "id": "naebasan",
+    "bookName": "苗場山",
+    "gsiSerial": 319,
+    "gsiIndex": "297",
+    "gsiName": "苗場山",
+    "gsiReading": "なえばさん",
+    "elevation": 2145,
+    "latitude": 36.845937,
+    "longitude": 138.69032,
+    "area": "苗場山・白根山・浅間山",
+    "name": "苗場山",
+    "reading": "なえばさん",
+    "prefectureCodes": [
+      "15",
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "苗場山",
+      "なえばさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 33,
+    "id": "myokosan",
+    "bookName": "妙高山",
+    "gsiSerial": 432,
+    "gsiIndex": "403",
+    "gsiName": "妙高山",
+    "gsiReading": "みょうこうさん",
+    "elevation": 2454,
+    "latitude": 36.89126,
+    "longitude": 138.113457,
+    "area": "妙高山とその周辺",
+    "name": "妙高山",
+    "reading": "みょうこうさん",
+    "prefectureCodes": [
+      "15"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "妙高山",
+      "みょうこうさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 34,
+    "id": "hiuchiyama",
+    "bookName": "火打山",
+    "gsiSerial": 431,
+    "gsiIndex": "402",
+    "gsiName": "火打山",
+    "gsiReading": "ひうちやま",
+    "elevation": 2462,
+    "latitude": 36.922702,
+    "longitude": 138.068122,
+    "area": "妙高山とその周辺",
+    "name": "火打山",
+    "reading": "ひうちやま",
+    "prefectureCodes": [
+      "15"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "火打山",
+      "ひうちやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 35,
+    "id": "takatsumayama",
+    "bookName": "高妻山",
+    "gsiSerial": 434,
+    "gsiIndex": "405",
+    "gsiName": "高妻山",
+    "gsiReading": "たかつまやま",
+    "elevation": 2353,
+    "latitude": 36.800046,
+    "longitude": 138.051934,
+    "area": "妙高山とその周辺",
+    "name": "高妻山",
+    "reading": "たかつまやま",
+    "prefectureCodes": [
+      "15",
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "高妻山",
+      "たかつまやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 36,
+    "id": "nantaisan",
+    "bookName": "男体山",
+    "gsiSerial": 273,
+    "gsiIndex": "255",
+    "gsiName": "男体山",
+    "gsiReading": "なんたいさん",
+    "elevation": 2486,
+    "latitude": 36.764951,
+    "longitude": 139.490684,
+    "area": "那須・日光",
+    "name": "男体山",
+    "reading": "なんたいさん",
+    "prefectureCodes": [
+      "09"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "男体山",
+      "なんたいさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 37,
+    "id": "nikkoshiranesan",
+    "bookName": "奥白根山",
+    "gsiSerial": 274,
+    "gsiIndex": "256",
+    "gsiName": "白根山",
+    "gsiReading": "しらねさん",
+    "elevation": 2578,
+    "latitude": 36.798602,
+    "longitude": 139.375921,
+    "area": "那須・日光",
+    "name": "日光白根山",
+    "reading": "にっこうしらねさん",
+    "prefectureCodes": [
+      "10",
+      "09"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "奥白根山",
+      "白根山",
+      "しらねさん",
+      "日光白根山",
+      "にっこうしらねさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 38,
+    "id": "sukai",
+    "bookName": "皇海山",
+    "gsiSerial": 275,
+    "gsiIndex": "257",
+    "gsiName": "皇海山",
+    "gsiReading": "すかいさん",
+    "elevation": 2144,
+    "latitude": 36.689863,
+    "longitude": 139.336965,
+    "area": "那須・日光",
+    "name": "皇海山",
+    "reading": "すかいさん",
+    "prefectureCodes": [
+      "09",
+      "10"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "皇海山",
+      "すかいさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 39,
+    "id": "hotaka",
+    "bookName": "武尊山",
+    "gsiSerial": 296,
+    "gsiIndex": "277",
+    "gsiName": "武尊山",
+    "gsiReading": "ほたかやま",
+    "elevation": 2158,
+    "latitude": 36.805189,
+    "longitude": 139.132601,
+    "area": "南会津・尾瀬",
+    "name": "武尊山",
+    "reading": "ほたかやま",
+    "prefectureCodes": [
+      "10"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "武尊山",
+      "ほたかやま",
+      "沖武尊山",
+      "おきほたかやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 40,
+    "id": "akagi",
+    "bookName": "赤城山",
+    "gsiSerial": 279,
+    "gsiIndex": "261-1",
+    "gsiName": "赤城山＜黒檜山＞",
+    "gsiReading": "あかぎさん＜くろびさん＞",
+    "elevation": 1828,
+    "latitude": 36.560367,
+    "longitude": 139.19327,
+    "area": "那須・日光",
+    "name": "赤城山",
+    "reading": "あかぎさん",
+    "prefectureCodes": [
+      "10"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "赤城山",
+      "赤城山＜黒檜山＞",
+      "あかぎさん＜くろびさん＞",
+      "あかぎやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 41,
+    "id": "kusatsushirane",
+    "bookName": "草津白根山",
+    "gsiSerial": 330,
+    "gsiIndex": "307",
+    "gsiName": "本白根山",
+    "gsiReading": "もとしらねさん",
+    "elevation": 2171,
+    "latitude": 36.622923,
+    "longitude": 138.531722,
+    "area": "苗場山・白根山・浅間山",
+    "name": "本白根山",
+    "reading": "もとしらねさん",
+    "prefectureCodes": [
+      "10"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "草津白根山",
+      "本白根山",
+      "もとしらねさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 42,
+    "id": "azumayasan",
+    "bookName": "四阿山",
+    "gsiSerial": 331,
+    "gsiIndex": "308-1",
+    "gsiName": "四阿山",
+    "gsiReading": "あずまやさん",
+    "elevation": 2354,
+    "latitude": 36.541764,
+    "longitude": 138.412969,
+    "area": "苗場山・白根山・浅間山",
+    "name": "四阿山",
+    "reading": "あずまやさん",
+    "prefectureCodes": [
+      "20",
+      "10"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "kanto"
+    ],
+    "aliases": [
+      "四阿山",
+      "あずまやさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 43,
+    "id": "asamayama",
+    "bookName": "浅間山",
+    "gsiSerial": 335,
+    "gsiIndex": "311",
+    "gsiName": "浅間山",
+    "gsiReading": "あさまやま",
+    "elevation": 2568,
+    "latitude": 36.406526,
+    "longitude": 138.522963,
+    "area": "苗場山・白根山・浅間山",
+    "name": "浅間山",
+    "reading": "あさまやま",
+    "prefectureCodes": [
+      "10",
+      "20"
+    ],
+    "regionIds": [
+      "kanto",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "浅間山",
+      "あさまやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 44,
+    "id": "tsukubasan",
+    "bookName": "筑波山",
+    "gsiSerial": 263,
+    "gsiIndex": "247",
+    "gsiName": "筑波山",
+    "gsiReading": "つくばさん",
+    "elevation": 877,
+    "latitude": 36.225359,
+    "longitude": 140.106942,
+    "area": "八溝山・筑波山",
+    "name": "筑波山",
+    "reading": "つくばさん",
+    "prefectureCodes": [
+      "08"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "筑波山",
+      "つくばさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 45,
+    "id": "shiroumadake",
+    "bookName": "白馬岳",
+    "gsiSerial": 465,
+    "gsiIndex": "434",
+    "gsiName": "白馬岳",
+    "gsiReading": "しろうまだけ",
+    "elevation": 2932,
+    "latitude": 36.75851,
+    "longitude": 137.758555,
+    "area": "北アルプス（山脈北部）",
+    "name": "白馬岳",
+    "reading": "しろうまだけ",
+    "prefectureCodes": [
+      "16",
+      "20"
+    ],
+    "regionIds": [
+      "hokuriku_tokai",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "白馬岳",
+      "しろうまだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 46,
+    "id": "goryudake",
+    "bookName": "五竜岳",
+    "gsiSerial": 471,
+    "gsiIndex": "440",
+    "gsiName": "五龍岳",
+    "gsiReading": "ごりゅうだけ",
+    "elevation": 2814,
+    "latitude": 36.658407,
+    "longitude": 137.752691,
+    "area": "北アルプス（山脈北部）",
+    "name": "五龍岳",
+    "reading": "ごりゅうだけ",
+    "prefectureCodes": [
+      "16"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "五竜岳",
+      "五龍岳",
+      "ごりゅうだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 47,
+    "id": "kashimayarigatake",
+    "bookName": "鹿島槍岳",
+    "gsiSerial": 472,
+    "gsiIndex": "441",
+    "gsiName": "鹿島槍ヶ岳",
+    "gsiReading": "かしまやりがたけ",
+    "elevation": 2889,
+    "latitude": 36.624553,
+    "longitude": 137.747058,
+    "area": "北アルプス（山脈北部）",
+    "name": "鹿島槍ヶ岳",
+    "reading": "かしまやりがたけ",
+    "prefectureCodes": [
+      "16",
+      "20"
+    ],
+    "regionIds": [
+      "hokuriku_tokai",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "鹿島槍岳",
+      "鹿島槍ヶ岳",
+      "かしまやりがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 48,
+    "id": "tsurugidake",
+    "bookName": "剣岳",
+    "gsiSerial": 496,
+    "gsiIndex": "465",
+    "gsiName": "剱岳",
+    "gsiReading": "つるぎだけ",
+    "elevation": 2999,
+    "latitude": 36.623248,
+    "longitude": 137.616878,
+    "area": "北アルプス（山脈北部）",
+    "name": "剱岳",
+    "reading": "つるぎだけ",
+    "prefectureCodes": [
+      "16"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "剣岳",
+      "剱岳",
+      "つるぎだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 49,
+    "id": "tateyama",
+    "bookName": "立山",
+    "gsiSerial": 502,
+    "gsiIndex": "471",
+    "gsiName": "立山＜大汝山＞",
+    "gsiReading": "たてやま＜おおなんじやま＞",
+    "elevation": 3015,
+    "latitude": 36.575959,
+    "longitude": 137.619808,
+    "area": "北アルプス（山脈北部）",
+    "name": "立山",
+    "reading": "たてやま",
+    "prefectureCodes": [
+      "16"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "立山",
+      "立山＜大汝山＞",
+      "たてやま＜おおなんじやま＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 50,
+    "id": "yakushidake",
+    "bookName": "薬師岳",
+    "gsiSerial": 510,
+    "gsiIndex": "478",
+    "gsiName": "薬師岳",
+    "gsiReading": "やくしだけ",
+    "elevation": 2926,
+    "latitude": 36.468841,
+    "longitude": 137.5448,
+    "area": "北アルプス（山脈北部）",
+    "name": "薬師岳",
+    "reading": "やくしだけ",
+    "prefectureCodes": [
+      "16"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "薬師岳",
+      "やくしだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 51,
+    "id": "kurobegorodake",
+    "bookName": "黒部五郎岳",
+    "gsiSerial": 512,
+    "gsiIndex": "480",
+    "gsiName": "黒部五郎岳（中ノ俣岳）",
+    "gsiReading": "くろべごろうだけ（なかのまただけ）",
+    "elevation": 2840,
+    "latitude": 36.39255,
+    "longitude": 137.539948,
+    "area": "北アルプス（山脈北部）",
+    "name": "黒部五郎岳",
+    "reading": "くろべごろうだけ",
+    "prefectureCodes": [
+      "16",
+      "21"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "黒部五郎岳",
+      "黒部五郎岳（中ノ俣岳）",
+      "くろべごろうだけ（なかのまただけ）"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 52,
+    "id": "suishodake",
+    "bookName": "黒岳(水晶岳)",
+    "gsiSerial": 488,
+    "gsiIndex": "457",
+    "gsiName": "水晶岳（黒岳）",
+    "gsiReading": "すいしょうだけ（くろだけ）",
+    "elevation": 2986,
+    "latitude": 36.426363,
+    "longitude": 137.602779,
+    "area": "北アルプス（山脈北部）",
+    "name": "水晶岳",
+    "reading": "すいしょうだけ",
+    "prefectureCodes": [
+      "16"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "黒岳(水晶岳)",
+      "水晶岳（黒岳）",
+      "すいしょうだけ（くろだけ）"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 53,
+    "id": "washubadake",
+    "bookName": "鷲羽岳",
+    "gsiSerial": 490,
+    "gsiIndex": "459",
+    "gsiName": "鷲羽岳",
+    "gsiReading": "わしばだけ",
+    "elevation": 2924,
+    "latitude": 36.402996,
+    "longitude": 137.60525,
+    "area": "北アルプス（山脈北部）",
+    "name": "鷲羽岳",
+    "reading": "わしばだけ",
+    "prefectureCodes": [
+      "16",
+      "20"
+    ],
+    "regionIds": [
+      "hokuriku_tokai",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "鷲羽岳",
+      "わしばだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 54,
+    "id": "yarigatake",
+    "bookName": "槍ヶ岳",
+    "gsiSerial": 533,
+    "gsiIndex": "501",
+    "gsiName": "槍ヶ岳",
+    "gsiReading": "やりがたけ",
+    "elevation": 3180,
+    "latitude": 36.342024,
+    "longitude": 137.647643,
+    "area": "北アルプス（山脈南部）",
+    "name": "槍ヶ岳",
+    "reading": "やりがたけ",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "槍ヶ岳",
+      "やりがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 55,
+    "id": "hotakadake",
+    "bookName": "穂高岳",
+    "gsiSerial": 539,
+    "gsiIndex": "507",
+    "gsiName": "奥穂高岳",
+    "gsiReading": "おくほたかだけ",
+    "elevation": 3190,
+    "latitude": 36.289226,
+    "longitude": 137.647988,
+    "area": "北アルプス（山脈南部）",
+    "name": "奥穂高岳",
+    "reading": "おくほたかだけ",
+    "prefectureCodes": [
+      "20",
+      "21"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "穂高岳",
+      "奥穂高岳",
+      "おくほたかだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 56,
+    "id": "jonendake",
+    "bookName": "常念岳",
+    "gsiSerial": 527,
+    "gsiIndex": "495",
+    "gsiName": "常念岳",
+    "gsiReading": "じょうねんだけ",
+    "elevation": 2857,
+    "latitude": 36.325524,
+    "longitude": 137.727592,
+    "area": "北アルプス（山脈南部）",
+    "name": "常念岳",
+    "reading": "じょうねんだけ",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "常念岳",
+      "じょうねんだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 57,
+    "id": "kasagatake",
+    "bookName": "笠ヶ岳",
+    "gsiSerial": 517,
+    "gsiIndex": "485",
+    "gsiName": "笠ヶ岳",
+    "gsiReading": "かさがたけ",
+    "elevation": 2897,
+    "latitude": 36.315477,
+    "longitude": 137.550401,
+    "area": "北アルプス（山脈北部）",
+    "name": "笠ヶ岳",
+    "reading": "かさがたけ",
+    "prefectureCodes": [
+      "21"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "笠ヶ岳",
+      "かさがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 58,
+    "id": "yakedake",
+    "bookName": "焼岳",
+    "gsiSerial": 542,
+    "gsiIndex": "510",
+    "gsiName": "焼岳",
+    "gsiReading": "やけだけ",
+    "elevation": 2455,
+    "latitude": 36.226864,
+    "longitude": 137.587067,
+    "area": "北アルプス（山脈南部）",
+    "name": "焼岳",
+    "reading": "やけだけ",
+    "prefectureCodes": [
+      "20",
+      "21"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "焼岳",
+      "やけだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 59,
+    "id": "norikuradake",
+    "bookName": "乗鞍岳",
+    "gsiSerial": 546,
+    "gsiIndex": "514",
+    "gsiName": "乗鞍岳＜剣ヶ峰＞",
+    "gsiReading": "のりくらだけ＜けんがみね＞",
+    "elevation": 3026,
+    "latitude": 36.106487,
+    "longitude": 137.553634,
+    "area": "北アルプス（山脈南部）",
+    "name": "乗鞍岳",
+    "reading": "のりくらだけ",
+    "prefectureCodes": [
+      "21",
+      "20"
+    ],
+    "regionIds": [
+      "hokuriku_tokai",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "乗鞍岳",
+      "乗鞍岳＜剣ヶ峰＞",
+      "のりくらだけ＜けんがみね＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 60,
+    "id": "ontakesan",
+    "bookName": "御嶽",
+    "gsiSerial": 549,
+    "gsiIndex": "517",
+    "gsiName": "御嶽山＜剣ヶ峰＞",
+    "gsiReading": "おんたけさん＜けんがみね＞",
+    "elevation": 3067,
+    "latitude": 35.893014,
+    "longitude": 137.480439,
+    "area": "御嶽山とその周辺",
+    "name": "御嶽山",
+    "reading": "おんたけさん",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "御嶽",
+      "御嶽山＜剣ヶ峰＞",
+      "おんたけさん＜けんがみね＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 61,
+    "id": "utsukushigahara",
+    "bookName": "美ヶ原",
+    "gsiSerial": 440,
+    "gsiIndex": "411",
+    "gsiName": "美ヶ原＜王ヶ頭＞",
+    "gsiReading": "うつくしがはら＜おうがとう＞",
+    "elevation": 2034,
+    "latitude": 36.225796,
+    "longitude": 138.107445,
+    "area": "筑摩山地",
+    "name": "美ヶ原",
+    "reading": "うつくしがはら",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "美ヶ原",
+      "美ヶ原＜王ヶ頭＞",
+      "うつくしがはら＜おうがとう＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 62,
+    "id": "kirigamine",
+    "bookName": "霧ヶ峰",
+    "gsiSerial": 442,
+    "gsiIndex": "413",
+    "gsiName": "霧ヶ峰＜車山＞",
+    "gsiReading": "きりがみね＜くるまやま＞",
+    "elevation": 1925,
+    "latitude": 36.102894,
+    "longitude": 138.196669,
+    "area": "霧ケ峰・八ケ岳",
+    "name": "霧ヶ峰",
+    "reading": "きりがみね",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "霧ヶ峰",
+      "霧ヶ峰＜車山＞",
+      "きりがみね＜くるまやま＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 63,
+    "id": "tateshinayama",
+    "bookName": "蓼科山",
+    "gsiSerial": 443,
+    "gsiIndex": "414",
+    "gsiName": "蓼科山",
+    "gsiReading": "たてしなやま",
+    "elevation": 2531,
+    "latitude": 36.103729,
+    "longitude": 138.295071,
+    "area": "霧ケ峰・八ケ岳",
+    "name": "蓼科山",
+    "reading": "たてしなやま",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "蓼科山",
+      "たてしなやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 64,
+    "id": "yatsugatake",
+    "bookName": "八ヶ岳",
+    "gsiSerial": 450,
+    "gsiIndex": "421",
+    "gsiName": "赤岳",
+    "gsiReading": "あかだけ",
+    "elevation": 2899,
+    "latitude": 35.970797,
+    "longitude": 138.370067,
+    "area": "霧ケ峰・八ケ岳",
+    "name": "八ヶ岳",
+    "reading": "やつがたけ",
+    "prefectureCodes": [
+      "20",
+      "19"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "八ヶ岳",
+      "赤岳",
+      "あかだけ"
+    ],
+    "nature": [
+      "長野県の自然解説では、山腹の緩やかな斜面と山稜の岩場の対比が紹介されています。北部と南部で地形の特徴が異なる山塊です。"
+    ],
+    "extraSources": [
+      {
+        "title": "長野県：八ヶ岳の紹介",
+        "url": "https://www.shinshu-ikimono.pref.nagano.lg.jp/biodirersity/shinshu/hotspot/yatsugatake/"
+      }
+    ]
+  },
+  {
+    "number": 65,
+    "id": "ryokamisan",
+    "bookName": "両神山",
+    "gsiSerial": 345,
+    "gsiIndex": "321",
+    "gsiName": "両神山",
+    "gsiReading": "りょうかみさん",
+    "elevation": 1723,
+    "latitude": 36.0234,
+    "longitude": 138.841317,
+    "area": "関東山地",
+    "name": "両神山",
+    "reading": "りょうかみさん",
+    "prefectureCodes": [
+      "11"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "両神山",
+      "りょうかみさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 66,
+    "id": "kumotoriyama",
+    "bookName": "雲取山",
+    "gsiSerial": 363,
+    "gsiIndex": "339",
+    "gsiName": "雲取山",
+    "gsiReading": "くもとりやま",
+    "elevation": 2017,
+    "latitude": 35.855508,
+    "longitude": 138.943913,
+    "area": "関東山地",
+    "name": "雲取山",
+    "reading": "くもとりやま",
+    "prefectureCodes": [
+      "11",
+      "13"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "雲取山",
+      "くもとりやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 67,
+    "id": "kobushigatake",
+    "bookName": "甲武信岳",
+    "gsiSerial": 348,
+    "gsiIndex": "324",
+    "gsiName": "甲武信ヶ岳",
+    "gsiReading": "こぶしがたけ",
+    "elevation": 2475,
+    "latitude": 35.909115,
+    "longitude": 138.728908,
+    "area": "関東山地",
+    "name": "甲武信ヶ岳",
+    "reading": "こぶしがたけ",
+    "prefectureCodes": [
+      "11",
+      "19",
+      "20"
+    ],
+    "regionIds": [
+      "kanto",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "甲武信岳",
+      "甲武信ヶ岳",
+      "こぶしがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 68,
+    "id": "kinpusan",
+    "bookName": "金峰山",
+    "gsiSerial": 351,
+    "gsiIndex": "327",
+    "gsiName": "金峰山",
+    "gsiReading": "きんぷさん",
+    "elevation": 2599,
+    "latitude": 35.871661,
+    "longitude": 138.62553,
+    "area": "関東山地",
+    "name": "金峰山",
+    "reading": "きんぷさん",
+    "prefectureCodes": [
+      "19",
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "金峰山",
+      "きんぷさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 69,
+    "id": "mizugakiyama",
+    "bookName": "瑞がき山",
+    "gsiSerial": 350,
+    "gsiIndex": "326",
+    "gsiName": "瑞牆山",
+    "gsiReading": "みずがきやま",
+    "elevation": 2230,
+    "latitude": 35.893455,
+    "longitude": 138.592088,
+    "area": "関東山地",
+    "name": "瑞牆山",
+    "reading": "みずがきやま",
+    "prefectureCodes": [
+      "19"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "瑞がき山",
+      "瑞牆山",
+      "みずがきやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 70,
+    "id": "daibosatsurei",
+    "bookName": "大菩薩岳",
+    "gsiSerial": 368,
+    "gsiIndex": "344",
+    "gsiName": "大菩薩嶺",
+    "gsiReading": "だいぼさつれい",
+    "elevation": 2057,
+    "latitude": 35.748762,
+    "longitude": 138.845506,
+    "area": "関東山地",
+    "name": "大菩薩嶺",
+    "reading": "だいぼさつれい",
+    "prefectureCodes": [
+      "19"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "大菩薩岳",
+      "大菩薩嶺",
+      "だいぼさつれい"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 71,
+    "id": "tanzawasan",
+    "bookName": "丹沢山",
+    "gsiSerial": 387,
+    "gsiIndex": "361-2",
+    "gsiName": "丹沢山",
+    "gsiReading": "たんざわさん",
+    "elevation": 1567,
+    "latitude": 35.474293,
+    "longitude": 139.16268,
+    "area": "丹沢山地",
+    "name": "丹沢山",
+    "reading": "たんざわさん",
+    "prefectureCodes": [
+      "14"
+    ],
+    "regionIds": [
+      "kanto"
+    ],
+    "aliases": [
+      "丹沢山",
+      "たんざわさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 72,
+    "id": "fujisan",
+    "bookName": "富士山",
+    "gsiSerial": 396,
+    "gsiIndex": "368",
+    "gsiName": "富士山＜剣ヶ峯＞",
+    "gsiReading": "ふじさん＜けんがみね＞",
+    "elevation": 3776,
+    "latitude": 35.360738,
+    "longitude": 138.727373,
+    "area": "富士山とその周辺",
+    "name": "富士山",
+    "reading": "ふじさん",
+    "prefectureCodes": [
+      "19",
+      "22"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "富士山",
+      "富士山＜剣ヶ峯＞",
+      "ふじさん＜けんがみね＞"
+    ],
+    "nature": [
+      "気象庁は、小御岳・古富士の上に発達した成層火山と説明しています。山容を知る資料と、現在の火山活動・入山規制は分けて確認する必要があります。"
+    ],
+    "extraSources": [
+      {
+        "title": "気象庁：富士山",
+        "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_index.html"
+      }
+    ]
+  },
+  {
+    "number": 73,
+    "id": "amagisan",
+    "bookName": "天城山",
+    "gsiSerial": 404,
+    "gsiIndex": "375",
+    "gsiName": "天城山＜万三郎岳＞",
+    "gsiReading": "あまぎさん＜ばんざぶろうだけ＞",
+    "elevation": 1405,
+    "latitude": 34.862844,
+    "longitude": 139.001803,
+    "area": "箱根山・伊豆半島",
+    "name": "天城山",
+    "reading": "あまぎさん",
+    "prefectureCodes": [
+      "22"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "天城山",
+      "天城山＜万三郎岳＞",
+      "あまぎさん＜ばんざぶろうだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 74,
+    "id": "kisokomagatake",
+    "bookName": "木曽駒ヶ岳",
+    "gsiSerial": 558,
+    "gsiIndex": "525-1",
+    "gsiName": "駒ヶ岳",
+    "gsiReading": "こまがたけ",
+    "elevation": 2956,
+    "latitude": 35.78955,
+    "longitude": 137.804574,
+    "area": "木曽山脈",
+    "name": "木曽駒ヶ岳",
+    "reading": "きそこまがたけ",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "木曽駒ヶ岳",
+      "駒ヶ岳",
+      "こまがたけ",
+      "きそこまがたけ",
+      "西駒ヶ岳",
+      "にしこまがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 75,
+    "id": "utsugidake",
+    "bookName": "空木岳",
+    "gsiSerial": 565,
+    "gsiIndex": "530",
+    "gsiName": "空木岳",
+    "gsiReading": "うつぎだけ",
+    "elevation": 2864,
+    "latitude": 35.718979,
+    "longitude": 137.817092,
+    "area": "木曽山脈",
+    "name": "空木岳",
+    "reading": "うつぎだけ",
+    "prefectureCodes": [
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "空木岳",
+      "うつぎだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 76,
+    "id": "enasan",
+    "bookName": "恵那山",
+    "gsiSerial": 574,
+    "gsiIndex": "538",
+    "gsiName": "恵那山",
+    "gsiReading": "えなさん",
+    "elevation": 2191,
+    "latitude": 35.443044,
+    "longitude": 137.597891,
+    "area": "木曽山脈",
+    "name": "恵那山",
+    "reading": "えなさん",
+    "prefectureCodes": [
+      "20",
+      "21"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "恵那山",
+      "えなさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 77,
+    "id": "kaikomagatake",
+    "bookName": "甲斐駒ヶ岳",
+    "gsiSerial": 578,
+    "gsiIndex": "542",
+    "gsiName": "駒ヶ岳",
+    "gsiReading": "こまがたけ",
+    "elevation": 2967,
+    "latitude": 35.758009,
+    "longitude": 138.236688,
+    "area": "赤石山脈北部",
+    "name": "甲斐駒ヶ岳",
+    "reading": "かいこまがたけ",
+    "prefectureCodes": [
+      "19",
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "甲斐駒ヶ岳",
+      "駒ヶ岳",
+      "こまがたけ",
+      "かいこまがたけ",
+      "東駒ヶ岳",
+      "ひがしこまがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 78,
+    "id": "senjogatake",
+    "bookName": "仙丈岳",
+    "gsiSerial": 589,
+    "gsiIndex": "552",
+    "gsiName": "仙丈ヶ岳",
+    "gsiReading": "せんじょうがたけ",
+    "elevation": 3033,
+    "latitude": 35.720069,
+    "longitude": 138.183581,
+    "area": "赤石山脈北部",
+    "name": "仙丈ヶ岳",
+    "reading": "せんじょうがたけ",
+    "prefectureCodes": [
+      "19",
+      "20"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "仙丈岳",
+      "仙丈ヶ岳",
+      "せんじょうがたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 79,
+    "id": "hoozan",
+    "bookName": "鳳凰山",
+    "gsiSerial": 585,
+    "gsiIndex": "548",
+    "gsiName": "観音ヶ岳",
+    "gsiReading": "かんのんがだけ",
+    "elevation": 2841,
+    "latitude": 35.70173,
+    "longitude": 138.304594,
+    "area": "赤石山脈北部（鳳凰山）",
+    "name": "鳳凰山",
+    "reading": "ほうおうざん",
+    "prefectureCodes": [
+      "19"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "鳳凰山",
+      "観音ヶ岳",
+      "かんのんがだけ"
+    ],
+    "nature": [],
+    "extraSources": [
+      {
+        "title": "国土地理院：地名集日本（鳳凰山の読み）",
+        "url": "https://www.gsi.go.jp/common/000238259.pdf"
+      }
+    ]
+  },
+  {
+    "number": 80,
+    "id": "kitadake",
+    "bookName": "北岳",
+    "gsiSerial": 592,
+    "gsiIndex": "555",
+    "gsiName": "北岳",
+    "gsiReading": "きただけ",
+    "elevation": 3193,
+    "latitude": 35.674314,
+    "longitude": 138.238828,
+    "area": "赤石山脈北部（白根山）",
+    "name": "北岳",
+    "reading": "きただけ",
+    "prefectureCodes": [
+      "19"
+    ],
+    "regionIds": [
+      "koshinetsu"
+    ],
+    "aliases": [
+      "北岳",
+      "きただけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 81,
+    "id": "ainodake",
+    "bookName": "間ノ岳",
+    "gsiSerial": 593,
+    "gsiIndex": "556",
+    "gsiName": "間ノ岳",
+    "gsiReading": "あいのたけ",
+    "elevation": 3190,
+    "latitude": 35.646012,
+    "longitude": 138.228324,
+    "area": "赤石山脈北部（白根山）",
+    "name": "間ノ岳",
+    "reading": "あいのたけ",
+    "prefectureCodes": [
+      "19",
+      "22"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "間ノ岳",
+      "あいのたけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 82,
+    "id": "shiomidake",
+    "bookName": "塩見岳",
+    "gsiSerial": 604,
+    "gsiIndex": "566",
+    "gsiName": "塩見岳",
+    "gsiReading": "しおみだけ",
+    "elevation": 3052,
+    "latitude": 35.573139,
+    "longitude": 138.183636,
+    "area": "赤石山脈北部",
+    "name": "塩見岳",
+    "reading": "しおみだけ",
+    "prefectureCodes": [
+      "20",
+      "22"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "塩見岳",
+      "しおみだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 83,
+    "id": "warusawadake",
+    "bookName": "悪沢岳",
+    "gsiSerial": 614,
+    "gsiIndex": "576",
+    "gsiName": "東岳（悪沢岳）",
+    "gsiReading": "ひがしだけ（わるさわだけ）",
+    "elevation": 3141,
+    "latitude": 35.500735,
+    "longitude": 138.182477,
+    "area": "赤石山脈南部",
+    "name": "悪沢岳",
+    "reading": "わるさわだけ",
+    "prefectureCodes": [
+      "22"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "悪沢岳",
+      "東岳（悪沢岳）",
+      "ひがしだけ（わるさわだけ）",
+      "荒川東岳",
+      "あらかわひがしだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 84,
+    "id": "akaishidake",
+    "bookName": "赤石岳",
+    "gsiSerial": 617,
+    "gsiIndex": "578",
+    "gsiName": "赤石岳",
+    "gsiReading": "あかいしだけ",
+    "elevation": 3121,
+    "latitude": 35.461206,
+    "longitude": 138.15736,
+    "area": "赤石山脈南部",
+    "name": "赤石岳",
+    "reading": "あかいしだけ",
+    "prefectureCodes": [
+      "20",
+      "22"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "赤石岳",
+      "あかいしだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 85,
+    "id": "hijiridake",
+    "bookName": "聖岳",
+    "gsiSerial": 623,
+    "gsiIndex": "584",
+    "gsiName": "聖岳＜前聖岳＞",
+    "gsiReading": "ひじりだけ＜まえひじりだけ＞",
+    "elevation": 3013,
+    "latitude": 35.42254,
+    "longitude": 138.139629,
+    "area": "赤石山脈南部",
+    "name": "聖岳",
+    "reading": "ひじりだけ",
+    "prefectureCodes": [
+      "20",
+      "22"
+    ],
+    "regionIds": [
+      "koshinetsu",
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "聖岳",
+      "聖岳＜前聖岳＞",
+      "ひじりだけ＜まえひじりだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 86,
+    "id": "tekari",
+    "bookName": "光岳",
+    "gsiSerial": 627,
+    "gsiIndex": "588",
+    "gsiName": "光岳",
+    "gsiReading": "てかりだけ",
+    "elevation": 2592,
+    "latitude": 35.338176,
+    "longitude": 138.083779,
+    "area": "赤石山脈南部",
+    "name": "光岳",
+    "reading": "てかりだけ",
+    "prefectureCodes": [
+      "22",
+      "20"
+    ],
+    "regionIds": [
+      "hokuriku_tokai",
+      "koshinetsu"
+    ],
+    "aliases": [
+      "光岳",
+      "てかりだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 87,
+    "id": "hakusan",
+    "bookName": "白山",
+    "gsiSerial": 683,
+    "gsiIndex": "644",
+    "gsiName": "白山＜御前峰＞",
+    "gsiReading": "はくさん＜ごぜんがみね＞",
+    "elevation": 2702,
+    "latitude": 36.155063,
+    "longitude": 136.771449,
+    "area": "白山山地",
+    "name": "白山",
+    "reading": "はくさん",
+    "prefectureCodes": [
+      "17",
+      "21"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "白山",
+      "白山＜御前峰＞",
+      "はくさん＜ごぜんがみね＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 88,
+    "id": "arashimadake",
+    "bookName": "荒島岳",
+    "gsiSerial": 698,
+    "gsiIndex": "659",
+    "gsiName": "荒島岳",
+    "gsiReading": "あらしまだけ",
+    "elevation": 1523,
+    "latitude": 35.934289,
+    "longitude": 136.601273,
+    "area": "越美・伊吹山地",
+    "name": "荒島岳",
+    "reading": "あらしまだけ",
+    "prefectureCodes": [
+      "18"
+    ],
+    "regionIds": [
+      "hokuriku_tokai"
+    ],
+    "aliases": [
+      "荒島岳",
+      "あらしまだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 89,
+    "id": "ibukiyama",
+    "bookName": "伊吹山",
+    "gsiSerial": 707,
+    "gsiIndex": "668",
+    "gsiName": "伊吹山",
+    "gsiReading": "いぶきやま",
+    "elevation": 1377,
+    "latitude": 35.417836,
+    "longitude": 136.406346,
+    "area": "越美・伊吹山地",
+    "name": "伊吹山",
+    "reading": "いぶきやま",
+    "prefectureCodes": [
+      "25"
+    ],
+    "regionIds": [
+      "kansai"
+    ],
+    "aliases": [
+      "伊吹山",
+      "いぶきやま"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 90,
+    "id": "odaigahara",
+    "bookName": "大台ヶ原山",
+    "gsiSerial": 753,
+    "gsiIndex": "714",
+    "gsiName": "大台ヶ原山＜日出ヶ岳＞",
+    "gsiReading": "おおだいがはらざん＜ひでがたけ＞",
+    "elevation": 1695,
+    "latitude": 34.185227,
+    "longitude": 136.109199,
+    "area": "紀伊山地東部（大台原山とその周辺）",
+    "name": "大台ヶ原山",
+    "reading": "おおだいがはらざん",
+    "prefectureCodes": [
+      "29",
+      "24"
+    ],
+    "regionIds": [
+      "kansai"
+    ],
+    "aliases": [
+      "大台ヶ原山",
+      "大台ヶ原山＜日出ヶ岳＞",
+      "おおだいがはらざん＜ひでがたけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 91,
+    "id": "ominesan",
+    "bookName": "大峰山",
+    "gsiSerial": 757,
+    "gsiIndex": "718",
+    "gsiName": "八経ヶ岳",
+    "gsiReading": "はっきょうがだけ",
+    "elevation": 1915,
+    "latitude": 34.173586,
+    "longitude": 135.90755,
+    "area": "紀伊山地東部（大峰山脈）",
+    "name": "八経ヶ岳（大峰山）",
+    "reading": "はっきょうがだけ",
+    "prefectureCodes": [
+      "29"
+    ],
+    "regionIds": [
+      "kansai"
+    ],
+    "aliases": [
+      "大峰山",
+      "八経ヶ岳",
+      "はっきょうがだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 92,
+    "id": "daisen",
+    "bookName": "大山",
+    "gsiSerial": 832,
+    "gsiIndex": "793",
+    "gsiName": "大山＜剣ヶ峰＞",
+    "gsiReading": "だいせん＜けんがみね＞",
+    "elevation": 1729,
+    "latitude": 35.371204,
+    "longitude": 133.546356,
+    "area": "中国山地中部",
+    "name": "大山",
+    "reading": "だいせん",
+    "prefectureCodes": [
+      "31"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "大山",
+      "大山＜剣ヶ峰＞",
+      "だいせん＜けんがみね＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 93,
+    "id": "tsurugisan",
+    "bookName": "剣山",
+    "gsiSerial": 906,
+    "gsiIndex": "866-1",
+    "gsiName": "剣山",
+    "gsiReading": "つるぎさん",
+    "elevation": 1955,
+    "latitude": 33.853576,
+    "longitude": 134.094281,
+    "area": "四国山地東部（剣山地）",
+    "name": "剣山",
+    "reading": "つるぎさん",
+    "prefectureCodes": [
+      "36"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "剣山",
+      "つるぎさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 94,
+    "id": "ishizuchi",
+    "bookName": "石鎚山",
+    "gsiSerial": 929,
+    "gsiIndex": "888",
+    "gsiName": "石鎚山＜天狗岳＞",
+    "gsiReading": "いしづちさん＜てんぐだけ＞",
+    "elevation": 1982,
+    "latitude": 33.76777,
+    "longitude": 133.115086,
+    "area": "四国山地西部（石鎚山地）",
+    "name": "石鎚山",
+    "reading": "いしづちさん",
+    "prefectureCodes": [
+      "38"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "石鎚山",
+      "石鎚山＜天狗岳＞",
+      "いしづちさん＜てんぐだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 95,
+    "id": "kujusan",
+    "bookName": "九重山",
+    "gsiSerial": 967,
+    "gsiIndex": "926-1",
+    "gsiName": "くじゅう連山＜中岳＞",
+    "gsiReading": "くじゅうれんざん＜なかだけ＞",
+    "elevation": 1791,
+    "latitude": 33.085955,
+    "longitude": 131.249001,
+    "area": "阿蘇・くじゅうとその周辺",
+    "name": "九重山",
+    "reading": "くじゅうさん",
+    "prefectureCodes": [
+      "44"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "九重山",
+      "くじゅう連山＜中岳＞",
+      "くじゅうれんざん＜なかだけ＞"
+    ],
+    "nature": [
+      "気象庁は、多くの火山からなる山群で、溶岩ドームなどが見られると説明しています。図鑑の標高は中岳の値を採用しています。"
+    ],
+    "extraSources": [
+      {
+        "title": "気象庁：九重山",
+        "url": "https://www.data.jma.go.jp/vois/data/fukuoka/502_Kujusan/502_index.html"
+      }
+    ]
+  },
+  {
+    "number": 96,
+    "id": "sobosan",
+    "bookName": "祖母山",
+    "gsiSerial": 1004,
+    "gsiIndex": "951",
+    "gsiName": "祖母山",
+    "gsiReading": "そぼさん",
+    "elevation": 1756,
+    "latitude": 32.828131,
+    "longitude": 131.347045,
+    "area": "九州山地",
+    "name": "祖母山",
+    "reading": "そぼさん",
+    "prefectureCodes": [
+      "44",
+      "45"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "祖母山",
+      "そぼさん"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 97,
+    "id": "asosan",
+    "bookName": "阿蘇山",
+    "gsiSerial": 973,
+    "gsiIndex": "927-1",
+    "gsiName": "阿蘇山＜高岳＞",
+    "gsiReading": "あそさん＜たかだけ＞",
+    "elevation": 1592,
+    "latitude": 32.884318,
+    "longitude": 131.103918,
+    "area": "阿蘇・くじゅうとその周辺",
+    "name": "阿蘇山",
+    "reading": "あそさん",
+    "prefectureCodes": [
+      "43"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "阿蘇山",
+      "阿蘇山＜高岳＞",
+      "あそさん＜たかだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 98,
+    "id": "kirishimayama",
+    "bookName": "霧島山",
+    "gsiSerial": 1020,
+    "gsiIndex": "967-1",
+    "gsiName": "霧島山＜韓国岳＞",
+    "gsiReading": "きりしまやま＜からくにだけ＞",
+    "elevation": 1700,
+    "latitude": 31.93417,
+    "longitude": 130.861577,
+    "area": "九州南部",
+    "name": "霧島山",
+    "reading": "きりしまやま",
+    "prefectureCodes": [
+      "45",
+      "46"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "霧島山",
+      "霧島山＜韓国岳＞",
+      "きりしまやま＜からくにだけ＞"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 99,
+    "id": "kaimondake",
+    "bookName": "開聞岳",
+    "gsiSerial": 1033,
+    "gsiIndex": "977",
+    "gsiName": "開聞岳",
+    "gsiReading": "かいもんだけ",
+    "elevation": 924,
+    "latitude": 31.179926,
+    "longitude": 130.528406,
+    "area": "九州南部",
+    "name": "開聞岳",
+    "reading": "かいもんだけ",
+    "prefectureCodes": [
+      "46"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "開聞岳",
+      "かいもんだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  },
+  {
+    "number": 100,
+    "id": "miyanouradake",
+    "bookName": "宮之浦岳",
+    "gsiSerial": 1041,
+    "gsiIndex": "985",
+    "gsiName": "宮之浦岳",
+    "gsiReading": "みやのうらだけ",
+    "elevation": 1936,
+    "latitude": 30.335951,
+    "longitude": 130.504287,
+    "area": "大隅諸島（屋久島）",
+    "name": "宮之浦岳",
+    "reading": "みやのうらだけ",
+    "prefectureCodes": [
+      "46"
+    ],
+    "regionIds": [
+      "west_japan"
+    ],
+    "aliases": [
+      "宮之浦岳",
+      "みやのうらだけ"
+    ],
+    "nature": [],
+    "extraSources": []
+  }
+]

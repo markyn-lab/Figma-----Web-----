@@ -1,3 +1,4 @@
+import { validateEncyclopedia } from "./src/data/encyclopedia/validate.ts"
 import { defineConfig, type HtmlTagDescriptor, type Plugin } from "vite"
 import react from "@vitejs/plugin-react"
 import tailwindcss from "@tailwindcss/vite"
@@ -17,6 +18,8 @@ export default defineConfig(({ mode }) => {
   // .figma/make/deploy-preview passes `--mode development` for cached-preview builds.
   if (manualValidationErrors.length)
     throw new Error(manualValidationErrors.join("\n"))
+  const encyclopediaErrors=validateEncyclopedia()
+  if(encyclopediaErrors.length)throw new Error(encyclopediaErrors.join("\n"))
   const emitSourcemaps = mode === "development"
 
   return {

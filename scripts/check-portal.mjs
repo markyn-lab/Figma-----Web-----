@@ -100,7 +100,7 @@ try {
         item.id + ": 詳細の基本構造",
       )
       check(
-        html.includes("イメージ写真"),
+        (html.includes("イメージ写真") || html.includes("写真準備中") || html.includes("AI生成イメージ")),
         item.id + ": 写真の対象を誤認させない",
       )
       if (item.kind === "sample")
@@ -140,7 +140,7 @@ try {
       facility.operation === null && facility.fee === null,
       "現在の営業・料金を推測しない",
     )
-  check(searchMountains(params("")).length === 3, "図鑑は実在3山")
+  check(searchMountains(params("")).length === 100, "図鑑は百名山100座")
   check(
     searchMountains(params("dataset=sample")).length === 5,
     "架空5山は明示選択",
@@ -151,15 +151,15 @@ try {
       .join() === "ontakesan",
     "読みで山検索",
   )
-  check(searchMountains(params("elevation=3000plus")).length === 2, "3000m以上")
+  check(searchMountains(params("elevation=3000plus")).length === 13, "3000m以上")
   check(
-    searchMountains(params("elevation=2000to2999"))
+    searchMountains(params("elevation=2000to2999&q=白山"))
       .map((m) => m.id)
       .join() === "hakusan",
     "2000m台",
   )
   check(
-    searchMountains(params("sort=height"))[0].id === "yarigatake",
+    searchMountains(params("sort=height"))[0].id === "fujisan",
     "標高の高い順",
   )
   for (const query of [

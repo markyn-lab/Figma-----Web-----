@@ -1,3 +1,4 @@
+import { SingleClimbCheck } from "../portal/ClimbRecords"
 import { exploreUrl } from "../portal/urls"
 import {
   catalog,
@@ -60,6 +61,9 @@ export default function MountainDetailPage({
       <a className="app-link mb-5 inline-block py-3" href={exploreUrl(id)}>
         この山の魅力・ルート・関連施設を読む →
       </a>
+      <div className="mb-5">
+        <SingleClimbCheck id={id} />
+      </div>
       <section className="rounded-lg border border-[#dce2da] bg-white p-5">
         <h2 className="mb-4 text-lg font-bold">
           山の基本情報

@@ -247,6 +247,16 @@ export default function PlanPage({ params }: { params: URLSearchParams }) {
               <div className="grid gap-2 sm:grid-cols-2">
                 {[
                   ...getDataset("real").mountains,
+                  ...catalog.mountains.filter(
+                    (m) =>
+                      plan.mountainIds.includes(m.id) &&
+                      !getDataset("real").mountains.some(
+                        (existing) => existing.id === m.id,
+                      ) &&
+                      !getDataset("sample").mountains.some(
+                        (existing) => existing.id === m.id,
+                      ),
+                  ),
                   ...getDataset("sample").mountains,
                 ].map((mountain) => (
                   <label

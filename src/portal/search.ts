@@ -1,3 +1,4 @@
+import { encyclopediaMountains, getPeak } from "../data/encyclopedia/index"
 import { catalog, getDataset } from "../lib/catalog"
 import {
   mountainProfiles,
@@ -15,22 +16,27 @@ export function searchMountains(params: URLSearchParams) {
     .trim()
     .split(/\s+/)
     .filter(Boolean)
-  return getDataset(dataset)
-    .mountains.filter((mountain) => {
+  return (
+    dataset === "sample" ? getDataset(dataset).mountains : encyclopediaMountains
+  )
+    .filter((mountain) => {
       const profile = mountainProfiles.find((p) => p.mountainId === mountain.id)
       const text = normalize(
         [
           mountain.name,
           mountain.reading.kind === "known" ? mountain.reading.value : "",
           ...mountain.aliases,
+          getPeak(mountain.id)?.area ?? "",
           profile?.description ?? "",
         ].join(" "),
       )
-      const region = mountain.areaIds.some(
-        (id) =>
-          catalog.areas.find((area) => area.id === id)?.regionId ===
-          params.get("region"),
-      )
+      const region =
+        getPeak(mountain.id)?.regionIds.includes(params.get("region") ?? "") ||
+        mountain.areaIds.some(
+          (id) =>
+            catalog.areas.find((area) => area.id === id)?.regionId ===
+            params.get("region"),
+        )
       const elevation = mountain.elevationMeters
       const band = params.get("elevation")
       const heightMatches =
