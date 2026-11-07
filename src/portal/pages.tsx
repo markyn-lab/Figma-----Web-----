@@ -139,11 +139,7 @@ function BrowseForm({
     </form>
   )
 }
-export function MountainCard({
-  mountain,
-}: {
-  mountain: Mountain
-}) {
+export function MountainCard({ mountain }: { mountain: Mountain }) {
   const profile = mountainProfiles.find((p) => p.mountainId === mountain.id)
   const real = !!getPeak(mountain.id)
   return (
@@ -159,10 +155,19 @@ export function MountainCard({
             </p>
           )}
           <p className="mt-4 text-xs text-[#536159]">
-            {mountain.areaIds
-              .map((id) => catalog.areas.find((area) => area.id === id)?.name)
-              .join("・")}
+            {getPeak(mountain.id)?.area ??
+              mountain.areaIds
+                .map((id) => catalog.areas.find((area) => area.id === id)?.name)
+                .join("・")}
           </p>
+          {getPeak(mountain.id) && (
+            <p className="mt-2 text-xs leading-6 text-[#536159]">
+              山頂所在：
+              {mountain.prefectureCodes
+                .map((code) => prefectures[code])
+                .join("・")}
+            </p>
+          )}
           <h2 className="mt-2 font-['Noto_Serif_JP:SemiBold'] text-2xl font-semibold text-[#285344] group-hover:underline">
             {mountain.name}
             <span className="ml-3 font-sans text-sm font-normal">
@@ -301,7 +306,7 @@ function ExploreIndexContent({ params }: { params: URLSearchParams }) {
         <section className="mt-8 text-sm leading-7">
           <h2 className="font-bold">100座の選定と基本情報</h2>
           <p>
-            選定名は『日本百名山』準拠の一覧と照合。標高・読み・山頂所在は国土地理院の2026年3月31日版を採用し、山域・別名は同院の山岳一覧を参照しています。都道府県は明記した山頂の所在です。
+            選定名は『日本百名山』準拠の一覧と照合。標高・読み・山頂所在は国土地理院の2026年3月31日版を採用し、山域・別名は同院の山岳一覧を参照しています。都道府県は明記した山頂の所在です。数値は表示した代表山頂のもので、山群全体の最高峰を示すとは限りません。
           </p>
           <a className="app-link" href={encyclopediaSources.membership}>
             100座の選定名の照合元（宇宙システム開発利用推進機構）
@@ -494,7 +499,8 @@ function ExploreDetailContent({ id }: { id: string }) {
           <p className="my-3">
             国土地理院の資料を山歩のすすめが抽出・編集。CSV連番{peak.gsiSerial}
             ／索引{peak.gsiIndex}。山群の選定名「{peak.bookName}
-            」と、数値の対象「{peak.gsiName}」を区別しています。原文確認：
+            」と、数値の対象「{peak.gsiName}
+            」を区別しています。山群の最高峰を自動選択した値ではありません。原文確認：
             <time dateTime={encyclopediaCheckedAt}>
               2026年11月7日（日本時間）
             </time>

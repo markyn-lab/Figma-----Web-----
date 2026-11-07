@@ -24,20 +24,20 @@ export async function checkPortalBrowser({
   await goto("explore/", "山を知る、次の山旅を見つける")
   check(
     await evaluate(
-      `document.body.innerText.includes('紹介 3件') && !document.querySelector('main').innerText.includes('青葉岳')`,
+      `document.body.innerText.includes('紹介 100件') && !document.querySelector('main').innerText.includes('青葉岳')`,
     ),
-    "図鑑は実在3山が既定",
+    "図鑑は百名山100座が既定",
   )
   await evaluate(
     `document.querySelector('[name="elevation"]').value='3000plus';document.querySelector('form').requestSubmit()`,
   )
   await wait(
-    `location.search.includes('elevation=3000plus') && document.body.innerText.includes('紹介 2件')`,
+    `location.search.includes('elevation=3000plus') && document.body.innerText.includes('紹介 13件')`,
     "標高による絞り込み",
   )
   check(
-    await evaluate(`document.querySelectorAll('main article').length===2`),
-    "標高フィルターで2山",
+    await evaluate(`document.querySelectorAll('main article').length===13`),
+    "標高フィルターで13山",
   )
   await goto("explore/?region=__proto__", "紹介 0件")
   check(
@@ -131,7 +131,11 @@ export async function checkPortalBrowser({
     "guides/missing/",
   ]) {
     await goto(path, "紹介が見つかりません")
-    if(label === 'build') check((await fetch(origin+base+path)).status===404,'未登録の紹介URLはHTTP404: '+path)
+    if (label === "build")
+      check(
+        (await fetch(origin + base + path)).status === 404,
+        "未登録の紹介URLはHTTP404: " + path,
+      )
     check(
       await evaluate(`!!document.querySelector('main a[href$="/"]')`),
       "紹介の404から復帰 " + path,

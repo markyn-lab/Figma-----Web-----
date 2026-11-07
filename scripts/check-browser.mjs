@@ -1,3 +1,4 @@
+import { checkEncyclopediaBrowser } from "./browser-encyclopedia.mjs"
 import { checkMobileBrowser } from "./browser-mobile.mjs"
 import { checkPortalBrowser } from "./browser-portal.mjs"
 // 追加パッケージ不要。ローカルのChromeとCDP（ブラウザ操作用通信）で検証する。
@@ -94,6 +95,11 @@ try {
     console.log('SCREENSHOT', temp)
   } else {
   for (const [label,origin] of [['dev',devOrigin],['build',staticOrigin]]) {
+    if (process.env.TEST_ENCYCLOPEDIA_ONLY) {
+      await checkEncyclopediaBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+      console.log(`PASS ${label}: 百名山・登頂記録の重点検証`)
+      continue
+    }
     if (process.env.TEST_MOBILE_ONLY) {
       await checkMobileBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
       console.log(`PASS ${label}: モバイル重点検証`)
@@ -286,6 +292,7 @@ try {
     }
     await checkPortalBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
     await checkMobileBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    await checkEncyclopediaBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
     console.log(`PASS ${label}: 操作・検索・URL・履歴・直接アクセス・390/768/1440px`)
   }
   await send('Emulation.setScriptExecutionDisabled', {value:true})

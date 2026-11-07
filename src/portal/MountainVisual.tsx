@@ -41,8 +41,8 @@ export default function MountainVisual({
       <img
         src={siteUrl(media.path)}
         alt={media.alt}
-        width="1448"
-        height="1088"
+        width={media.width}
+        height={media.height}
         loading="lazy"
         decoding="async"
         className={`w-full object-contain bg-[#eaf0e9] ${

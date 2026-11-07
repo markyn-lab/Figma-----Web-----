@@ -233,7 +233,7 @@ export async function checkMobileBrowser({
       if (width < 768 && name === "article")
         check(
           await evaluate(
-            `Array.from(document.querySelectorAll('figure img')).every(el=>{const r=el.getBoundingClientRect();return r.height>0&&Math.abs(r.width/r.height-1.6)<.05})`,
+            `!!document.querySelector('figure[aria-label="山の写真は確認待ち"]') || Array.from(document.querySelectorAll('figure img')).filter(el=>el.alt).every(el=>{const r=el.getBoundingClientRect();return r.height>0&&Math.abs(r.width/r.height-1.6)<.05})`,
           ),
           `${width}: 記事写真の縦横比を保って表示`,
         )

@@ -3,6 +3,8 @@ export interface MountainMedia {
   mountainId: string
   kind: "ai" | "photo"
   status: "verified" | "pending" | "rejected"
+  width: number
+  height: number
   path: string
   alt: string
   referenceUrl: string
@@ -20,6 +22,8 @@ export const mountainMedia: MountainMedia[] = [
     kind: "ai",
     status: "verified",
     path: "assets/mountains/fuji-ai-lake-tanuki.png",
+    width: 1447,
+    height: 1087,
     alt: "AI生成イメージ：田貫湖岸から見た富士山。静岡県の写真を参照した描画。",
     referenceUrl: "https://opendata.pref.shizuoka.jp/dataset/fuji-159.html",
     licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja",
