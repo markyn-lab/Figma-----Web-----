@@ -198,7 +198,9 @@ function ExploreIndexContent({ params }: { params: URLSearchParams }) {
           elevation: { label: "標高", options: elevationOptions },
           sort: {
             label: "並び順",
-            options: { name: "山名順", height: "標高の高い順" },
+            options: sample
+              ? { name: "山名順", height: "標高の高い順" }
+              : { north: "北から順", name: "山名順", height: "標高の高い順" },
           },
         }}
       />

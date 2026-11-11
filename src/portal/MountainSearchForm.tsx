@@ -101,8 +101,12 @@ export default function MountainSearchForm({
           <FilterSelect
             name="sort"
             label="並び順"
-            emptyLabel="山名順"
-            options={{ name: "山名順", height: "標高の高い順" }}
+            emptyLabel={sample ? "山名順" : "北から順"}
+            options={
+              sample
+                ? { name: "山名順", height: "標高の高い順" }
+                : { north: "北から順", name: "山名順", height: "標高の高い順" }
+            }
             params={params}
           />
         </div>

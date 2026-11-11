@@ -51,14 +51,25 @@ export function searchMountains(params: URLSearchParams) {
         (band === "unknown" && elevation.kind === "unknown")
       return matchesQuery && (!params.get("region") || region) && heightMatches
     })
-    .sort((a, b) =>
-      params.get("sort") === "height"
-        ? (b.elevationMeters.kind === "known" ? b.elevationMeters.value : -1) -
+    .sort((a, b) => {
+      if (params.get("sort") === "height")
+        return (
+          (b.elevationMeters.kind === "known" ? b.elevationMeters.value : -1) -
             (a.elevationMeters.kind === "known"
               ? a.elevationMeters.value
               : -1) || a.id.localeCompare(b.id)
-        : a.name.localeCompare(b.name, "ja"),
-    )
+        )
+      if (params.get("sort") !== "name" && dataset !== "sample") {
+        // 山頂の緯度が高い順。位置未確認の山は末尾へ送り、推測しない。
+        const latitude = (mountain: typeof a) =>
+          mountain.location.kind === "known"
+            ? mountain.location.value.latitude
+            : -Infinity
+        const northFirst = latitude(b) - latitude(a)
+        if (northFirst) return northFirst
+      }
+      return a.name.localeCompare(b.name, "ja")
+    })
 }
 export function searchContent(items: PortalContent[], params: URLSearchParams) {
   const words = normalize(params.get("q") ?? "")

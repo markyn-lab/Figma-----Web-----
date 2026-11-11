@@ -13,7 +13,7 @@ const check = (ok, message) => {
   count++
 }
 try {
-  const { hundredPeaks, encyclopediaMountains } = await server.ssrLoadModule(
+  const { hundredPeaks, encyclopediaMountains, getPeak } = await server.ssrLoadModule(
     "/src/data/encyclopedia/index.ts",
   )
   const { validateEncyclopedia } = await server.ssrLoadModule(
@@ -299,6 +299,39 @@ try {
   check(
     searchMountains(new URLSearchParams("sort=height"))[0].id === "fujisan",
     "標高順は富士山が先頭",
+  )
+  const northFirst = searchMountains(new URLSearchParams())
+  check(
+    northFirst[0].id === "rishirizan" &&
+      northFirst.at(-1).id === "miyanouradake",
+    "標準の北から順は利尻山から宮之浦岳まで",
+  )
+  for (const query of ["", "q=長野県", "elevation=3000plus"]) {
+    const sorted = searchMountains(new URLSearchParams(query))
+    check(
+      sorted.every(
+        (mountain, index) =>
+          index === 0 ||
+          getPeak(sorted[index - 1].id).latitude >=
+            getPeak(mountain.id).latitude,
+      ),
+      "絞り込み後も山頂の緯度が高い順：" + query,
+    )
+  }
+  check(
+    searchMountains(new URLSearchParams("sort=north"))
+      .map((m) => m.id)
+      .join() === northFirst.map((m) => m.id).join(),
+    "明示的な北から順と標準の並びが一致",
+  )
+  const byName = searchMountains(new URLSearchParams("sort=name"))
+  check(
+    byName.every(
+      (mountain, index) =>
+        index === 0 ||
+        byName[index - 1].name.localeCompare(mountain.name, "ja") <= 0,
+    ),
+    "既存の山名順も選択できる",
   )
   check(
     searchMountains(new URLSearchParams("region=west_japan")).some(
