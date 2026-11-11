@@ -218,7 +218,7 @@ function ExploreIndexContent({ params }: { params: URLSearchParams }) {
       )}
       {!mapView &&
         (mountains.length ? (
-          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <section className="mountain-compact-list" aria-label="山の一覧">
             {visible.map((mountain) => (
               <MountainCard
                 key={mountain.id}
@@ -227,7 +227,7 @@ function ExploreIndexContent({ params }: { params: URLSearchParams }) {
                 returnQuery={returnQuery}
               />
             ))}
-          </div>
+          </section>
         ) : (
           <EmptyResults />
         ))}

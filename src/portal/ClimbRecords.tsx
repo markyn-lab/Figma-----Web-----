@@ -138,12 +138,24 @@ export function ClimbProvider({ children }: { children: ReactNode }) {
     </Context.Provider>
   )
 }
-export function ClimbCheck({ id }: { id: string }) {
+export function ClimbCheck({
+  id,
+  compact = false,
+}: {
+  id: string
+  compact?: boolean
+}) {
   const state = useContext(Context),
     peak = getPeak(id)
   if (!state || !peak) return null
   return (
-    <label className="climb-check flex min-h-12 items-center gap-3 rounded border border-[#dce2da] bg-white px-4 py-3 text-sm">
+    <label
+      className={
+        compact
+          ? "climb-check mountain-row-check"
+          : "climb-check flex min-h-12 items-center gap-3 rounded border border-[#dce2da] bg-white px-4 py-3 text-sm"
+      }
+    >
       <input
         type="checkbox"
         disabled={!state.ready}
@@ -151,7 +163,7 @@ export function ClimbCheck({ id }: { id: string }) {
         onChange={(event) => state.toggle(id, event.target.checked)}
         aria-label={`${peak.name}の登頂済みチェック`}
       />
-      <span>登頂済みとして記録</span>
+      <span>{compact ? "登頂済み" : "登頂済みとして記録"}</span>
     </label>
   )
 }

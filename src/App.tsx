@@ -37,7 +37,7 @@ export default function App() {
             次の山旅を、ここから。
           </h1>
           <p className="mt-3 max-w-2xl text-base leading-8 text-[#536159]">
-            行きたい山から、登山と下山後の予定を調べましょう。
+            山名や地域から、次の山旅を調べましょう。
           </p>
         </section>
         <div className="mt-6 grid gap-6 lg:grid-cols-[1.3fr_1fr] lg:items-start">
@@ -51,58 +51,64 @@ export default function App() {
                 className="flex min-h-12 items-center justify-center rounded border border-[#a7b6ab] bg-white px-3 py-3 text-center text-base font-bold text-[#285344]"
                 href={exploreUrl() + "?view=map"}
               >
-                日本地図から
+                日本地図から探す
               </a>
               <a
                 className="flex min-h-12 items-center justify-center rounded border border-[#a7b6ab] bg-white px-3 py-3 text-center text-base font-bold text-[#285344]"
                 href={exploreUrl()}
               >
-                100座の一覧から
+                百名山一覧から探す
               </a>
             </nav>
           </section>
           <PlanEntry />
         </div>
         <section className="mt-10" aria-labelledby="home-how-title">
-          <h2 id="home-how-title" className="text-xl font-bold">
-            山旅の調べ方
-          </h2>
-          <ol className="mt-4 grid gap-3 sm:grid-cols-3">
-            {[
-              [
-                "01",
-                "山を探す",
-                "山名や地域から、気になる山を選びます。",
-                exploreUrl(),
-              ],
-              [
-                "02",
-                "山と周辺を調べる",
-                "山の詳細でルート・アクセス・温泉・食・前泊を確認します。",
-                exploreUrl(),
-              ],
-              [
-                "03",
-                "出発前に確認する",
-                "規制や営業、交通の公式情報を確かめます。",
-                informationUrl() + "?dataset=real",
-              ],
-            ].map(([number, title, text, url]) => (
-              <li
-                key={number}
-                className="rounded-lg border border-[#dce2da] bg-white p-4"
-              >
-                <p className="text-sm text-[#53705d]">{number}</p>
-                <h3 className="mt-1 text-lg font-bold">{title}</h3>
-                <p className="mt-2 text-base leading-7 text-[#536159]">
-                  {text}
-                </p>
-                <a className="app-link mt-2" href={url}>
-                  {title} →
-                </a>
-              </li>
-            ))}
-          </ol>
+          <details className="home-how-to">
+            <summary>
+              <h2 id="home-how-title" className="inline text-lg font-bold">
+                初めての方へ：山旅の調べ方
+              </h2>
+            </summary>
+            <ol className="mt-4 grid gap-3 sm:grid-cols-3">
+              {[
+                [
+                  "01",
+                  "山を探す",
+                  "山名や地域から、気になる山を選びます。",
+                  "",
+                ],
+                [
+                  "02",
+                  "山と周辺を調べる",
+                  "山の詳細でルート・アクセス・温泉・食・前泊を確認します。",
+                  "",
+                ],
+                [
+                  "03",
+                  "出発前に確認する",
+                  "規制や営業、交通の公式情報を確かめます。",
+                  informationUrl() + "?dataset=real",
+                ],
+              ].map(([number, title, text, url]) => (
+                <li
+                  key={number}
+                  className="rounded-lg border border-[#dce2da] bg-white p-4"
+                >
+                  <p className="text-sm text-[#53705d]">{number}</p>
+                  <h3 className="mt-1 text-lg font-bold">{title}</h3>
+                  <p className="mt-2 text-base leading-7 text-[#536159]">
+                    {text}
+                  </p>
+                  {url && (
+                    <a className="app-link mt-2" href={url}>
+                      {title} →
+                    </a>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </details>
         </section>
         <section
           className="mt-10 overflow-hidden rounded-lg border border-[#dce2da] bg-white"

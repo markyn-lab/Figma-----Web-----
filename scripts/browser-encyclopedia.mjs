@@ -80,9 +80,9 @@ export async function checkEncyclopediaBrowser({
   )
   check(
     await evaluate(
-      `document.querySelector('main article').innerText.includes('AI生成イメージ')&&!document.querySelector('main article a input')`,
+      `!document.querySelector('main article img')&&!document.querySelector('main article a input')&&document.querySelector('main article a').getAttribute('aria-label').includes('富士山')`,
     ),
-    "AIラベルと、リンクから独立したチェック欄",
+    "コンパクト一覧には画像を置かず、詳細リンクとチェック欄を独立させる",
   )
   await tap(".climb-check input")
   await wait(

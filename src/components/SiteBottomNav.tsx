@@ -1,9 +1,33 @@
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { siteUrl } from "../lib/routes"
 import { exploreUrl, planUrl } from "../portal/urls"
 
 export default function SiteBottomNav({ active }: { active: string }) {
   const [editing, setEditing] = useState(false)
+  const navigation = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const element = navigation.current
+    if (!element) return
+    const root = document.documentElement
+    const previous = root.style.getPropertyValue("--site-bottom-nav-height")
+    // 文字拡大・セーフエリアを含む実際の高さを本文の余白へ反映する。
+    // 入力中に隠れても余白は維持し、ページ全体の高さが急に変わるのを防ぐ。
+    const measure = () => {
+      const height = element.getBoundingClientRect().height
+      if (height > 0 && getComputedStyle(element).position === "fixed")
+        root.style.setProperty("--site-bottom-nav-height", `${height}px`)
+    }
+    const observer = new ResizeObserver(measure)
+    observer.observe(element)
+    window.addEventListener("resize", measure)
+    measure()
+    return () => {
+      observer.disconnect()
+      window.removeEventListener("resize", measure)
+      if (previous) root.style.setProperty("--site-bottom-nav-height", previous)
+      else root.style.removeProperty("--site-bottom-nav-height")
+    }
+  }, [])
   useEffect(() => {
     const update = () => {
       const element = document.activeElement
@@ -44,6 +68,7 @@ export default function SiteBottomNav({ active }: { active: string }) {
   ]
   return (
     <nav
+      ref={navigation}
       className="site-bottom-navigation"
       aria-label="スマートフォンの主要ナビゲーション"
       data-editing={editing}

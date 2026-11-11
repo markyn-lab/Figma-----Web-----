@@ -1,0 +1,39 @@
+[
+  {
+    "width": 320,
+    "firstRowHeight": 314,
+    "visibleRows": 2,
+    "totalHeight": 8612
+  },
+  {
+    "width": 375,
+    "firstRowHeight": 314,
+    "visibleRows": 2,
+    "totalHeight": 8549
+  },
+  {
+    "width": 390,
+    "firstRowHeight": 314,
+    "visibleRows": 2,
+    "totalHeight": 8521
+  },
+  {
+    "width": 430,
+    "firstRowHeight": 314,
+    "visibleRows": 2,
+    "totalHeight": 8403
+  },
+  {
+    "width": 768,
+    "firstRowHeight": 322,
+    "visibleRows": 4,
+    "totalHeight": 4838
+  },
+  {
+    "width": 1440,
+    "firstRowHeight": 322,
+    "visibleRows": 6,
+    "totalHeight": 3689,
+    "visibleRowsMethod": "before-rows-1440.pngを目視確認。自動計測で非表示ナビを境界にしていたため補正。"
+  }
+]

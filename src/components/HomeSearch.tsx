@@ -36,7 +36,7 @@ export default function HomeSearch() {
         data-name="Search action"
         className="mt-3 flex min-h-12 w-full items-center justify-center rounded bg-[#285344] px-5 py-3 text-base font-bold text-white"
       >
-        山を探す
+        検索する
       </button>
     </form>
   )

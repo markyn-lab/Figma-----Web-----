@@ -1,0 +1,38 @@
+[
+  {
+    "width": 320,
+    "firstRowHeight": 89,
+    "visibleRows": 7,
+    "totalHeight": 3743
+  },
+  {
+    "width": 375,
+    "firstRowHeight": 89,
+    "visibleRows": 8,
+    "totalHeight": 3582
+  },
+  {
+    "width": 390,
+    "firstRowHeight": 89,
+    "visibleRows": 8,
+    "totalHeight": 3554
+  },
+  {
+    "width": 430,
+    "firstRowHeight": 89,
+    "visibleRows": 8,
+    "totalHeight": 3436
+  },
+  {
+    "width": 768,
+    "firstRowHeight": 89,
+    "visibleRows": 16,
+    "totalHeight": 2282
+  },
+  {
+    "width": 1440,
+    "firstRowHeight": 89,
+    "visibleRows": 16,
+    "totalHeight": 2183
+  }
+]

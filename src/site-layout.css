@@ -1,6 +1,11 @@
 /* 実サイトの入口とナビゲーション。データ・保存形式・写真は既存のものを利用する。 */
 @layer base {
-  @media (max-width: 1023px) { body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); } }
+  :root { --site-bottom-nav-height: calc(64px + env(safe-area-inset-bottom, 0px)); }
+  body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
+  @media (max-width: 1023px) {
+    body { padding-bottom: var(--site-bottom-nav-height); }
+    html { scroll-padding-bottom: calc(var(--site-bottom-nav-height) + 12px); }
+  }
 }
 @layer components {
   .site-header { padding: 10px 16px; }
@@ -14,13 +19,28 @@
   .site-secondary-links a { font-size: 14px; min-height: 48px; }
   .site-main-links { display: grid; }
   .site-main-links a { min-height: 48px; }
-  .site-bottom-navigation { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); position: fixed; z-index: 40; bottom: 0; inset-inline: 0; border-top: 1px solid #c6d2c1; background: white; padding: 4px 8px calc(5px + env(safe-area-inset-bottom)); }
-  .site-bottom-navigation a { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 3px; min-height: 66px; color: #536159; font-size: 14px; line-height: 1.5; text-align: center; text-decoration: none; }
+  .site-bottom-navigation { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); position: fixed; z-index: 40; bottom: 0; inset-inline: 0; border-top: 1px solid #c6d2c1; background: white; padding: 3px max(8px, env(safe-area-inset-right, 0px)) calc(4px + env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); }
+  .site-bottom-navigation a { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 3px; min-height: 56px; color: #536159; font-size: .875rem; line-height: 1.5; text-align: center; text-decoration: none; }
   .site-bottom-navigation a[aria-current='page'] { color: #285344; background: #eaf0e9; font-weight: 700; border-radius: 5px; }
   .site-bottom-navigation a:focus-visible { outline: 2px solid #285344; outline-offset: -2px; }
   .site-bottom-navigation[data-editing='true'] { display: none; }
   .home-page h1 { max-width: 100%; overflow-wrap: anywhere; }
   .home-page main a:not(.app-link), .home-page main button { min-height: 48px; }
+  .home-how-to { border-block: 1px solid #dce2da; padding-block: 4px; }
+  .home-how-to > summary { min-height: 48px; padding: 12px 4px; color: #285344; }
+  .mountain-compact-list { display: grid; border: 1px solid #dce2da; border-radius: 8px; background: white; }
+  .mountain-card-compact { display: grid; grid-template-columns: minmax(0, 1fr) min(5rem, 96px); border-bottom: 1px solid #dce2da; }
+  .mountain-card-compact:last-child { border-bottom: 0; }
+  .mountain-row-link { display: grid; grid-template-columns: minmax(0, 1fr) 12px; align-items: center; gap: 8px; min-width: 0; min-height: 5.5rem; padding: 12px; color: #285344; }
+  .mountain-row-link:only-child { grid-column: 1 / -1; }
+  .mountain-row-link:focus-visible { outline-offset: -3px; }
+  .mountain-row-name { font-size: 1.125rem; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; }
+  .app-page .mountain-row-meta { display: flex; flex-wrap: wrap; gap: 0 10px; margin-top: 3px; color: #536159; font-size: 1rem; line-height: 1.5; }
+  .mountain-row-elevation { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .mountain-row-arrow { font-size: 1.5rem; line-height: 1; }
+  .mountain-card-compact .mountain-row-check { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; min-height: 48px; padding: 8px 4px; border-left: 1px solid #dce2da; font-size: 1rem; line-height: 1.5; cursor: pointer; }
+  .mountain-row-check:focus-within { outline: 2px solid #285344; outline-offset: -3px; }
+  .mountain-row-check:has(input:checked) { background: #eaf0e9; }
   .explore-page main { padding-top: 20px; }
   .explore-page main > h1 { margin-top: 0; font-size: 28px; line-height: 1.6; }
   .mountain-search-row { display: grid; grid-template-columns: minmax(0,1fr) 64px; gap: 8px; }
@@ -42,6 +62,10 @@
     .map-region-select { display: none; }
     .map-region-buttons { display: flex; }
     .mountain-view-toggle { flex: 0 1 420px; }
+  }
+  @media(min-width: 768px) {
+    .mountain-compact-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+    .mountain-card-compact { align-self: stretch; }
   }
   @media(min-width: 1024px) {
     .site-header { padding: 18px 40px; }

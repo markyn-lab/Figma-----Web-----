@@ -6,8 +6,6 @@ import { ContentBadge, PortalPhoto } from "./shared"
 import { ClimbCheck } from "./ClimbRecords"
 import MountainVisual from "./MountainVisual"
 import type { Mountain } from "../types/mountain"
-import { publishedMedia } from "../data/encyclopedia/media"
-import { getMountainTravelGuide } from "../data/travel/guides"
 export function MountainCard({
   mountain,
   compact = false,
@@ -23,56 +21,44 @@ export function MountainCard({
     exploreUrl(mountain.id) + (returnQuery ? `?${returnQuery}` : "")
   if (compact)
     return (
-      <article className="mountain-card-compact rounded-lg border border-[#dce2da] bg-white">
-        <a href={detailUrl} className="group block rounded-lg p-4 sm:p-5">
-          <div className="flex items-start justify-between gap-3">
-            <h2 className="text-xl font-bold text-[#285344] group-hover:underline">
+      <article className="mountain-card-compact">
+        <a
+          href={detailUrl}
+          className="mountain-row-link group"
+          aria-label={`${mountain.name}の詳細を見る`}
+        >
+          <div>
+            <h2 className="mountain-row-name group-hover:underline">
               {mountain.name}
             </h2>
-            <span aria-hidden="true">→</span>
-          </div>
-          <p className="mt-2 text-base leading-7">
-            {mountain.prefectureCodes
-              .map((code) => prefectures[code])
-              .join("・")}{" "}
-            ／{" "}
-            {mountain.elevationMeters.kind === "known"
-              ? `${mountain.elevationMeters.value.toLocaleString("ja-JP")}m`
-              : "標高未確認"}
-          </p>
-          <p className="mt-1 text-sm leading-7 text-[#536159]">
-            {getPeak(mountain.id)?.area ??
-              mountain.areaIds
-                .map((id) => catalog.areas.find((a) => a.id === id)?.name)
-                .join("・")}
-          </p>
-          {getPeak(mountain.id) && (
-            <p className="mt-1 text-sm leading-7 text-[#536159]">
-              選定名：{getPeak(mountain.id)!.bookName}
+            <p className="mountain-row-meta">
+              <span className="mountain-row-elevation">
+                {mountain.elevationMeters.kind === "known"
+                  ? `${mountain.elevationMeters.value.toLocaleString("ja-JP")} m`
+                  : "標高未確認"}
+              </span>
+              <span>
+                {mountain.prefectureCodes.length
+                  ? mountain.prefectureCodes
+                      .map((code) => prefectures[code])
+                      .join("・")
+                  : mountain.areaIds
+                      .map(
+                        (id) =>
+                          catalog.areas.find((area) => area.id === id)?.name,
+                      )
+                      .join("・") || "所在地未確認"}
+              </span>
             </p>
-          )}
-          <p className="mt-3 text-sm font-bold text-[#53705d]">
-            {!real
-              ? "架空サンプル"
-              : getMountainTravelGuide(mountain.id)
-                ? "山旅ガイド掲載"
-                : "基本情報を掲載"}
-          </p>
-          {!publishedMedia(mountain.id) && (
-            <p className="mt-1 text-sm text-[#536159]">写真準備中</p>
-          )}
-          <span className="mt-3 inline-block text-base font-bold text-[#285344]">
-            山の詳細を見る →
+            {!real && (
+              <span className="text-sm text-[#536159]">架空サンプル</span>
+            )}
+          </div>
+          <span className="mountain-row-arrow" aria-hidden="true">
+            ›
           </span>
         </a>
-        {publishedMedia(mountain.id) && (
-          <div className="px-4 pb-3">
-            <MountainVisual id={mountain.id} />
-          </div>
-        )}
-        <div className="px-4 pb-3">
-          <ClimbCheck id={mountain.id} />
-        </div>
+        {real && <ClimbCheck id={mountain.id} compact />}
       </article>
     )
   return (

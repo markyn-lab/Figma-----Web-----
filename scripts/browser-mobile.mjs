@@ -218,7 +218,7 @@ export async function checkMobileBrowser({
       if (name === "home") {
         check(
           await evaluate(
-            `Array.from(document.querySelectorAll('[aria-labelledby="home-how-title"] li, [aria-labelledby="home-reading-title"]')).every(el=>{const r=el.getBoundingClientRect();return r.width>=200&&r.left>=0&&r.right<=innerWidth+1})`,
+            `Array.from(document.querySelectorAll('[aria-labelledby="home-how-title"] li, [aria-labelledby="home-reading-title"]')).filter(el=>el.getBoundingClientRect().width>0).every(el=>{const r=el.getBoundingClientRect();return r.width>=200&&r.left>=0&&r.right<=innerWidth+1})`,
           ),
           `${width}: トップのカードを親の切り取りで隠さない`,
         )

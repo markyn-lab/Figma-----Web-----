@@ -1,4 +1,5 @@
 import { checkDetailBrowser } from "./browser-detail.mjs"
+import { checkSmartphoneBrowser } from "./browser-smartphone.mjs"
 import { checkUIRefreshBrowser } from "./browser-ui-refresh.mjs"
 import { checkDiscoveryBrowser } from "./browser-discovery.mjs"
 import { checkEncyclopediaBrowser } from "./browser-encyclopedia.mjs"
@@ -110,6 +111,11 @@ try {
   for (const [label,origin] of [['dev',devOrigin],['build',staticOrigin]]) {
     if (browserTarget && browserTarget !== label) continue
     console.log(`START ${label}: ブラウザ検証`)
+    if (process.env.TEST_SMARTPHONE_ONLY) {
+      await checkSmartphoneBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+      console.log(`PASS ${label}: スマートフォンUIの重点検証`)
+      continue
+    }
     // 前の検証が残したスマホ幅・タッチ設定を次の配信方式へ持ち越さない。
     await send('Emulation.setDeviceMetricsOverride', {width:1440,height:900,deviceScaleFactor:1,mobile:false})
     await send('Emulation.setTouchEmulationEnabled', {enabled:false})
