@@ -73,6 +73,12 @@ export function validateEncyclopedia(
         !item.path.startsWith("assets/mountains/") ||
         !item.referenceUrl.startsWith("https://") ||
         !item.licenseUrl.startsWith("https://") ||
+        !item.referencePath?.startsWith("assets/mountains/") ||
+        !item.referenceAlt ||
+        !item.referenceCredit ||
+        !item.licenseLabel ||
+        !item.referenceWidth ||
+        !item.referenceHeight ||
         !item.credit ||
         !item.location ||
         !item.direction ||

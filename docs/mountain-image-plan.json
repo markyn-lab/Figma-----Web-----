@@ -254,12 +254,12 @@
     {
       "mountainId": "hiragatake",
       "selectionNumber": 26,
-      "status": "reference_pending",
+      "status": "reviewed",
       "terrainReference": "https://maps.gsi.go.jp/#14/37.002089/139.170919/&base=std&ls=std%7Crelief&disp=11",
-      "photoReference": null,
-      "viewpoint": "未確認",
-      "direction": "未確認",
-      "prompt": "山岳百科用のAI生成イメージ。対象は平ヶ岳（選定名：平ヶ岳、標高対象：平ヶ岳、南会津・尾瀬）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+      "photoReference": "https://commons.wikimedia.org/wiki/File:Mt._Hiragatake_0809.JPG",
+      "viewpoint": "至仏山から望む平ヶ岳（参照写真：2008年9月24日）",
+      "direction": "南側から平ヶ岳を望む。参照写真の説明に基づく。",
+      "prompt": "Use case: scientific-educational. Asset type: one landscape editorial illustration for a Japanese mountain travel portal, landscape 4:3. Reference image: Qwert1234's own photograph 'Mt. Hiragatake 0809.JPG', 2008-09-24, Wikimedia Commons CC BY-SA 4.0, Hiragatake viewed from the SOUTH from Mount Shibutsu. Create a clearly drawn watercolor and colored-pencil interpretation using ONLY the reference's visible silhouette and composition. Preserve the distinctive LOW, BROAD, ALMOST FLAT main skyline, the gentle broad summit plateau around the middle-left, slight ridge rise on the right and long shallow descending right shoulder. It must not become a pointed cone, craggy alpine peak, or a dramatic pyramid. Preserve dark forested lower ridges in the foreground and the few pale erosion streaks on the main slope. Soft pale blue sky and subtle loose clouds occupy the upper half; natural muted forest greens and blue-grey distance with restrained early-autumn tones matching the reference. Preserve peak heights, broad width and skyline inflections exactly, simplifying texture. No added summit buildings, trails, huts, people, signs, text, labels, watermarks, lakes or imaginary mountains. Clearly an illustrated interpretation, not a photograph, route guide or current conditions report. This generated derivative will be attributed to the photo author and offered under the same CC BY-SA 4.0 license."
     },
     {
       "mountainId": "makihatayama",
@@ -274,12 +274,12 @@
     {
       "mountainId": "hiuchigatake",
       "selectionNumber": 28,
-      "status": "reference_pending",
+      "status": "reviewed",
       "terrainReference": "https://maps.gsi.go.jp/#14/36.955102/139.285334/&base=std&ls=std%7Crelief&disp=11",
-      "photoReference": null,
-      "viewpoint": "未確認",
-      "direction": "未確認",
-      "prompt": "山岳百科用のAI生成イメージ。対象は燧ヶ岳（選定名：燧岳、標高対象：燧ヶ岳＜柴安嵓＞、南会津・尾瀬）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+      "photoReference": "https://commons.wikimedia.org/wiki/File:Mt.Hiuchigatake_16.jpg",
+      "viewpoint": "尾瀬沼湖畔から望む燧ヶ岳（参照写真：2017年8月6日）",
+      "direction": "尾瀬沼湖畔からの眺望。写真の説明に方位の記載がなく、推測しない。",
+      "prompt": "Use case: scientific-educational. Asset type: one landscape watercolor and colored-pencil illustration for a Japanese mountain travel portal, 3:2 landscape. Reference image: Sigma64 (Σ64), 'Mt.Hiuchigatake 16.jpg', photographed 2017-08-06 from the shore of Ozenuma, CC BY 3.0, Wikimedia Commons. Illustrate this specific reference scene faithfully. Preserve a broad, green forested Hiuchigatake rising beyond a calm lake, summit ridge around the upper center with a rounded left high point and a slightly higher rounded right high point close together, gentle descending outer shoulders, the distant low treeline running across the image at about 40% from top, lake covering the lower half with muted reflection and transparent shallow-water texture along the bottom. Keep major skyline inflections and relative peak heights and positions close to the photo; no extra sharp cone, isolated pyramid, cliffs or dramatic invented ridges. Retain the soft white clouds and pale summer blue sky; make a restrained, clearly hand-painted editorial interpretation, not a documentary photograph. Do not add boats, people, buildings, paths, huts, signage, text, logos, volcano plume, watermarks or route markings. This will be prominently labelled AI-generated; individual vegetation and precise terrain are not claimed to be factual."
     },
     {
       "mountainId": "shibutsusan",
@@ -534,12 +534,12 @@
     {
       "mountainId": "yarigatake",
       "selectionNumber": 54,
-      "status": "reference_pending",
+      "status": "reviewed",
       "terrainReference": "https://maps.gsi.go.jp/#14/36.342024/137.647643/&base=std&ls=std%7Crelief&disp=11",
-      "photoReference": null,
-      "viewpoint": "未確認",
-      "direction": "未確認",
-      "prompt": "山岳百科用のAI生成イメージ。対象は槍ヶ岳（選定名：槍ヶ岳、標高対象：槍ヶ岳、北アルプス（山脈南部））。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+      "photoReference": "https://commons.wikimedia.org/wiki/File:Mount_Yari_from_Mount_Jonen_1999-8-1.jpg",
+      "viewpoint": "常念岳から望む槍ヶ岳（参照写真：1999年8月1日）",
+      "direction": "参照写真の説明は常念岳からの眺望。方位の数値は未記載のため推測しない。",
+      "prompt": "Use case: scientific-educational. Asset type: one landscape editorial illustration for a Japanese mountain travel portal, landscape 3:2. Reference image: Alpsdake's own photograph 'Mount Yari from Mount Jonen 1999-8-1.jpg', CC0 1.0, taken 1999-08-01 from Mount Jonen. Create a clearly hand-drawn watercolor and colored-pencil interpretation of THIS reference viewpoint, not a generic mountain. Preserve the full reference composition and the mountain skyline with close fidelity: the main dark spear-shaped Yari peak is a little right of center, the broad rounded high ridge with snow patches is on the left, a deep saddle connects them, lower jagged shoulders descend toward the right. Preserve the long central triangular foreground ridge descending from the peak toward lower left and the dark forested foreground ridges. Keep relative peak heights, width, position, and skyline inflections; do not enlarge the main spire or move peaks. Natural restrained blue sky, muted stone grey and summer alpine green, small existing snow patches. Simplify tiny manmade objects from the photo rather than inventing infrastructure. This is an illustrative interpretation and will be prominently labelled AI-generated in the UI, not a route guide or a real photograph. No new peaks, exaggerated drama, paths, huts, people, signs, text, labels, logos, eruptions, or watermarks. Keep an obviously illustrated painterly finish."
     },
     {
       "mountainId": "hotakadake",
@@ -974,12 +974,12 @@
     {
       "mountainId": "kirishimayama",
       "selectionNumber": 98,
-      "status": "reference_pending",
+      "status": "reviewed",
       "terrainReference": "https://maps.gsi.go.jp/#14/31.93417/130.861577/&base=std&ls=std%7Crelief&disp=11",
-      "photoReference": null,
-      "viewpoint": "未確認",
-      "direction": "未確認",
-      "prompt": "山岳百科用のAI生成イメージ。対象は霧島山（選定名：霧島山、標高対象：霧島山＜韓国岳＞、九州南部）。制作前に地理院地図と、撮影地点・利用条件が確認された実写資料を用意する。確認した視点からの主峰の輪郭・稜線・山頂の位置を保ち、誇張・架空の峰・道・山小屋を追加しない。実写と誤認しない描画表現にする。写真が未確認なら制作を開始しない。生成後に山容を照合し、一致しなければ掲載しない。画像外のUIで「AI生成イメージ」と参照出典を明示する。"
+      "photoReference": "https://commons.wikimedia.org/wiki/File:Kirishima_Karakunidake_2.jpg",
+      "viewpoint": "えびの展望台（えびの高原）から望む韓国岳（参照写真：2008年9月）",
+      "direction": "参照写真の撮影地点はえびの展望台。方位の数値は未記載のため推測しない。",
+      "prompt": "Use case: scientific-educational. Asset type: one landscape watercolor and colored-pencil illustration for a Japanese mountain travel portal, 4:3 landscape. Reference image: Ray_go, 'Kirishima Karakunidake 2.jpg', September 2008, photographed from Ebino Observatory in Ebino Kogen, Wikimedia Commons CC BY-SA 3.0. Faithfully illustrate the specific Karakunidake/Kirishima mountain skyline in this reference. Preserve its distinctive two sides of the crater rim: a narrower lower left peak with a steep face on its right, a deep broad saddle slightly left of center, and a WIDER, HIGHER, BROADLY ROUNDED right summit mass with a long gently descending right shoulder. Retain relative summit heights, width and placement and every major skyline inflection; do not make the mountain into a Fuji-like cone or alpine spire. Keep the dark green pine-covered foreground and midground, sparse open pale terrain at lower-left midground, pale blue sky with soft clouds, subdued late-summer green with subtle autumn hues. Simplify any tiny road and railing details rather than inventing or emphasizing route infrastructure. Clearly illustrated with paper texture and fine natural pencil detail, not a real photograph or route guide. No extra peaks, people, buildings, trails, signs, text, logos, eruption, smoke or watermarks. The generated derivative will be attributed to Ray_go and offered under CC BY-SA 3.0, matching the chosen reference license."
     },
     {
       "mountainId": "kaimondake",

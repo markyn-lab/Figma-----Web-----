@@ -13,7 +13,8 @@ export default function FilterOptions({
   const [open, setOpen] = useState(false)
   const id = useId()
   const count = [...params.entries()].filter(
-    ([key, value]) => !["q", "dataset", "sort"].includes(key) && value,
+    ([key, value]) =>
+      !["q", "dataset", "sort", "view", "page"].includes(key) && value,
   ).length
   return (
     <div className="filter-options">

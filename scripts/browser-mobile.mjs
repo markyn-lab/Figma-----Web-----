@@ -59,7 +59,7 @@ export async function checkMobileBrowser({
   }
   for (const width of [320, 375, 390, 430, 768]) {
     await viewport(width)
-    await goto("", "山名・キーワード（公式情報）")
+    await goto("", "百名山100座を検索")
     check(
       await evaluate(
         `document.querySelector('.site-menu-toggle').getAttribute('aria-expanded')==='false' && getComputedStyle(document.getElementById('site-navigation')).display==='none'`,
@@ -180,7 +180,7 @@ export async function checkMobileBrowser({
       "条件を個別解除",
     )
     const targets = [
-      ["", "まだ知らない景色に、", "home"],
+      ["", "次の山旅を、ここから。", "home"],
       ["information/?dataset=real", "登山情報一覧", "information"],
       [
         "information/real-yari-kamikochi-winter-20261115/",
@@ -188,7 +188,7 @@ export async function checkMobileBrowser({
         "detail",
       ],
       ["changes/?dataset=real", "変更履歴", "history"],
-      ["explore/", "山を知る、", "explore"],
+      ["explore/", "百名山を探す", "explore"],
       ["explore/hakusan/", "この山の魅力", "mountain"],
       ["facilities/", "山小屋・テント場・温泉", "facilities"],
       ["facilities/shiramine-soyu/", "白峰温泉総湯", "facility"],
@@ -218,14 +218,14 @@ export async function checkMobileBrowser({
       if (name === "home") {
         check(
           await evaluate(
-            `Array.from(document.querySelectorAll('[data-name="Knowledge article"],[data-name="Autumn hiking feature"],[data-name="Autumn equipment feature"],[data-name="Example itinerary"],[data-name="Preparation step"]')).every(el=>{const r=el.getBoundingClientRect();return r.width>=200&&r.left>=0&&r.right<=innerWidth+1})`,
+            `Array.from(document.querySelectorAll('[aria-labelledby="home-how-title"] li, [aria-labelledby="home-reading-title"]')).every(el=>{const r=el.getBoundingClientRect();return r.width>=200&&r.left>=0&&r.right<=innerWidth+1})`,
           ),
           `${width}: トップのカードを親の切り取りで隠さない`,
         )
         if (width < 768)
           check(
             await evaluate(
-              `(()=>{const h=document.querySelector('[data-name="Hero introduction"]').getBoundingClientRect(),s=document.querySelector('[data-name="Search bar"]').getBoundingClientRect();return h.bottom<=s.top&&s.height<300})()`,
+              `(()=>{const h=document.querySelector('[aria-labelledby="home-title"]').getBoundingClientRect(),s=document.querySelector('[data-name="Search bar"]').getBoundingClientRect();return h.bottom<=s.top&&s.height<300})()`,
             ),
             `${width}: 見出しと検索が重ならずコンパクト`,
           )
@@ -301,38 +301,17 @@ export async function checkMobileBrowser({
   await evaluate(
     `URL.createObjectURL=window.__mobileURL;HTMLAnchorElement.prototype.click=window.__mobileClick;localStorage.removeItem('sanpo:plan:v1')`,
   )
-  // メニューを開いた状態からPCへ拡大しても、閉じるボタンが残らない。
-  await goto("", "山名・キーワード（公式情報）")
+  // PCでも「その他」は操作可能。主な3ページはメニューを開かず辿れる。
+  await goto("", "百名山100座を検索")
   await tap(".site-menu-toggle")
   await evaluate(`document.querySelector('.site-menu-toggle').focus()`)
   await viewport(1440)
-  await wait(
-    `getComputedStyle(document.querySelector('.site-menu-toggle')).display==='none'`,
-    "PCナビへ切替",
-  )
-  check(
-    await evaluate(
-      `getComputedStyle(document.getElementById('site-navigation')).display!=='none'&&document.documentElement.scrollWidth<=innerWidth+1`,
-    ),
-    "PCはメニュー操作なしでナビゲーションを利用",
-  )
-  check(
-    await evaluate(
-      `document.activeElement===document.querySelector('#site-navigation a')`,
-    ),
-    "PCへの切替で非表示ボタンにフォーカスを残さない",
-  )
+  await wait(`document.querySelector('.site-menu-toggle').getAttribute('aria-expanded')==='false'`, "PCへ切替後は補助メニューを閉じる")
+  check(await evaluate(`getComputedStyle(document.querySelector('.site-desktop-primary')).display!=='none'&&getComputedStyle(document.querySelector('.site-bottom-navigation')).display==='none'&&document.documentElement.scrollWidth<=innerWidth+1`), "PCは主な3ページをヘッダーから利用")
+  await evaluate(`document.querySelector('.site-desktop-primary a').focus()`)
   await viewport(390)
-  await wait(
-    `document.querySelector('.site-menu-toggle').getAttribute('aria-expanded')==='false'`,
-    "幅を戻したらメニューは閉じる",
-  )
-  check(
-    await evaluate(
-      `document.activeElement===document.querySelector('.site-menu-toggle')`,
-    ),
-    "スマホへの切替で非表示リンクにフォーカスを残さない",
-  )
+  await wait(`document.activeElement===document.querySelector('.site-menu-toggle')`, "スマホへの切替で隠れたPCリンクにフォーカスを残さない")
+  check(await evaluate(`getComputedStyle(document.querySelector('.site-bottom-navigation')).display!=='none'`), "スマホは下部に主要ナビを表示")
   // キーボード表示に近い短い高さでも固定要素による切り取りがない。
   await send("Emulation.setDeviceMetricsOverride", {
     width: 390,

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react"
+import PlanMountainPicker from "./PlanMountainPicker"
 import { catalog, getDataset } from "../lib/catalog"
 import { hikingRoutes } from "./data"
 import { blankPlan, parsePlan, planText, PLAN_STORAGE_KEY } from "./plan"
@@ -240,57 +241,22 @@ export default function PlanPage({ params }: { params: URLSearchParams }) {
                 />
               </label>
             </div>
-            <fieldset className="mt-5">
-              <legend className="mb-3 text-sm font-bold">
-                山を選ぶ（複数選択できます）
-              </legend>
-              <div className="grid gap-2 sm:grid-cols-2">
-                {[
-                  ...getDataset("real").mountains,
-                  ...catalog.mountains.filter(
-                    (m) =>
-                      plan.mountainIds.includes(m.id) &&
-                      !getDataset("real").mountains.some(
-                        (existing) => existing.id === m.id,
-                      ) &&
-                      !getDataset("sample").mountains.some(
-                        (existing) => existing.id === m.id,
-                      ),
-                  ),
-                  ...getDataset("sample").mountains,
-                ].map((mountain) => (
-                  <label
-                    key={mountain.id}
-                    className="plan-choice flex min-h-11 items-center gap-3 rounded border border-[#dce2da] px-3 py-2 text-sm"
-                  >
-                    <input
-                      type="checkbox"
-                      checked={plan.mountainIds.includes(mountain.id)}
-                      onChange={(event) => {
-                        const mountainIds = event.target.checked
-                          ? [...plan.mountainIds, mountain.id]
-                          : plan.mountainIds.filter((id) => id !== mountain.id)
-                        const route = hikingRoutes.find(
-                          (route) => route.id === plan.routeId,
-                        )
-                        edit({
-                          mountainIds,
-                          routeId: route?.mountainIds.every((id) =>
-                            mountainIds.includes(id),
-                          )
-                            ? plan.routeId
-                            : "",
-                        })
-                      }}
-                    />
-                    {mountain.name}
-                    {getDataset("sample").mountains.some(
-                      (m) => m.id === mountain.id,
-                    ) && "（架空）"}
-                  </label>
-                ))}
-              </div>
-            </fieldset>
+            <PlanMountainPicker
+              selectedIds={plan.mountainIds}
+              onChange={(mountainIds) => {
+                const route = hikingRoutes.find(
+                  (route) => route.id === plan.routeId,
+                )
+                edit({
+                  mountainIds,
+                  routeId: route?.mountainIds.every((id) =>
+                    mountainIds.includes(id),
+                  )
+                    ? plan.routeId
+                    : "",
+                })
+              }}
+            />
             <label className="mt-5 block text-sm font-bold">
               ルートの参考
               <select

@@ -1,3 +1,6 @@
+import { checkDetailBrowser } from "./browser-detail.mjs"
+import { checkUIRefreshBrowser } from "./browser-ui-refresh.mjs"
+import { checkDiscoveryBrowser } from "./browser-discovery.mjs"
 import { checkEncyclopediaBrowser } from "./browser-encyclopedia.mjs"
 import { checkTravelBrowser } from "./browser-travel.mjs"
 import { checkMobileBrowser } from "./browser-mobile.mjs"
@@ -13,6 +16,9 @@ import { createServer } from 'vite'
 
 const chromePath = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 if (!fs.existsSync(chromePath)) throw new Error('Chromeが見つかりません。CHROME_PATHを指定してください。')
+// 一方の配信方式だけを再確認する場合も、既定では両方を検証する。
+const browserTarget = process.env.TEST_BROWSER_TARGET
+assert.ok(!browserTarget || ['dev', 'build'].includes(browserTarget), 'TEST_BROWSER_TARGETはdevまたはbuildを指定してください。')
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'mountain-browser-'))
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
 let chrome, vite, socket
@@ -72,8 +78,14 @@ try {
   }
   // 遷移前のDOMが条件に一致していても、次の操作へ進まない。
   const navigate = async (url,text) => {
+    const currentUrl = await evaluate('location.href')
     await evaluate('window.__mountainTestNavigating = true')
-    await send('Page.navigate',{url})
+    if (currentUrl === new URL(url).href) await send('Page.reload')
+    else {
+      const result = await send('Page.navigate',{url})
+      // アンカーだけの移動は同じDocumentのまま。新しい文書の待機と区別する。
+      if (!result.loaderId) await evaluate('window.__mountainTestNavigating = false')
+    }
     await wait(`!window.__mountainTestNavigating && document.readyState === 'complete' && document.body.innerText.includes(${JSON.stringify(text)})`,text)
   }
   const reload = async () => {
@@ -86,7 +98,7 @@ try {
     await send('Input.dispatchKeyEvent', {type:'keyUp', key:'Enter', code:'Enter', windowsVirtualKeyCode:13})
   }
   const screenshot = async name => { await wait(`Array.from(document.images).filter(img=>{const r=img.getBoundingClientRect();return r.width>0 && r.height>0 && r.bottom>0 && r.top<innerHeight && r.right>0 && r.left<innerWidth}).every(img=>img.complete && img.naturalWidth>0)`, '表示中の画像の読み込み'); const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false}); fs.writeFileSync(path.join(temp,`${name}.png`),Buffer.from(shot.data,'base64')) }
-  await send('Page.enable'); await send('Runtime.enable')
+  await send('Page.enable'); await send('Runtime.enable'); await send('Page.bringToFront')
   if (process.env.DIAGNOSE_ONLY) {
     await send('Page.navigate', {url: devOrigin + base})
     await sleep(5000)
@@ -96,9 +108,26 @@ try {
     console.log('SCREENSHOT', temp)
   } else {
   for (const [label,origin] of [['dev',devOrigin],['build',staticOrigin]]) {
+    if (browserTarget && browserTarget !== label) continue
+    console.log(`START ${label}: ブラウザ検証`)
     // 前の検証が残したスマホ幅・タッチ設定を次の配信方式へ持ち越さない。
     await send('Emulation.setDeviceMetricsOverride', {width:1440,height:900,deviceScaleFactor:1,mobile:false})
     await send('Emulation.setTouchEmulationEnabled', {enabled:false})
+    if (process.env.TEST_DETAIL_ONLY) {
+      await checkDetailBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+      console.log(`PASS ${label}: 山の詳細・6区画・計画への移動`)
+      continue
+    }
+    if (process.env.TEST_UI_REFRESH_ONLY) {
+      await checkUIRefreshBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+      console.log(`PASS ${label}: 実サイトの入口・ナビ・保存互換性`)
+      continue
+    }
+    if (process.env.TEST_DISCOVERY_ONLY) {
+      await checkDiscoveryBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+      console.log(`PASS ${label}: 百名山検索・地図・計画選択`)
+      continue
+    }
     if (process.env.TEST_TRAVEL_ONLY) {
       await checkTravelBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
       console.log(`PASS ${label}: 山旅ガイド5座の重点検証`)
@@ -114,12 +143,12 @@ try {
       console.log(`PASS ${label}: モバイル重点検証`)
       continue
     }
-    await navigate(origin+base, '山名・キーワード（公式情報）')
+    await navigate(origin+base, '百名山100座を検索')
     check(await evaluate(`document.documentElement.lang === 'ja'`), 'トップの言語は日本語')
     const accessibility = await send('Accessibility.getFullAXTree')
     const exposed = accessibility.nodes.filter(node=>!node.ignored)
     check(exposed.filter(node=>node.role?.value === 'main').length === 1, 'トップの本文領域は1つ')
-    check(exposed.some(node=>node.role?.value === 'heading' && node.properties?.some(property=>property.name === 'level' && property.value.value === 1) && node.name?.value.includes('まだ知らない景色に、')), '読み上げ用の主見出し')
+    check(exposed.some(node=>node.role?.value === 'heading' && node.properties?.some(property=>property.name === 'level' && property.value.value === 1) && node.name?.value.includes('次の山旅を、ここから。')), '読み上げ用の主見出し')
 
     await evaluate(`document.querySelector('a[href="#home-content"]').focus()`)
     await pressEnter()
@@ -127,10 +156,11 @@ try {
     check(await evaluate(`document.querySelectorAll('h1').length === 1`), 'トップの主見出しは1つ')
     await evaluate(`document.getElementById('home-search-query').focus();document.getElementById('home-search-query').value='御嶽山'`)
     await pressEnter()
-    await wait(`location.search.includes('dataset=real') && document.querySelector('[name="q"]')?.value === '御嶽山' && document.body.innerText.includes('検索結果 2件')`, 'トップのEnter検索')
-    await navigate(origin+base, '山名・キーワード（公式情報）')
+    await wait(`location.search.includes('dataset=real') && document.querySelector('[name="q"]')?.value === '御嶽山' && location.pathname.endsWith('/explore/') && document.body.innerText.includes('紹介 1件')`, 'トップから百名山をEnter検索')
+    await navigate(origin+base, '百名山100座を検索')
     await evaluate(`document.querySelector('[data-name="Search action"]').click()`)
-    await wait(`location.search.includes('dataset=real') && document.body.innerText.includes('検索結果 ${realCount}件')`, 'トップから公式情報へ')
+    await wait(`location.search.includes('dataset=real') && document.body.innerText.includes('紹介 100件')`, '空のトップ検索から百名山100座へ')
+    await navigate(origin+base+'information/?dataset=real', `検索結果 ${realCount}件`)
     check(await evaluate(`document.body.innerText.includes('対象の山から探す')`), '3山の入口')
     await evaluate(`document.querySelector('nav[aria-label="対象の山から探す"] a[href*="mountains/hakusan/"]').click()`)
     await wait(`document.body.innerText.includes('この山の掲載範囲')`, '山別の掲載範囲')
@@ -249,7 +279,7 @@ try {
 
     for (const width of [320, 1101, 1280, 1281, 1366]) {
       await send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width === 320})
-      await navigate(origin+base, '山名・キーワード（公式情報）')
+      await navigate(origin+base, '百名山100座を検索')
       check(await evaluate(`document.documentElement.scrollWidth <= innerWidth + 1`), `${width}pxのトップが横にはみ出さない`)
       check(await evaluate(`Array.from(document.querySelectorAll('[data-name="Main navigation"] a')).every(a=>{const r=a.getBoundingClientRect();return r.left>=0 && r.right<=innerWidth})`), `${width}pxのナビゲーションを切り取らない`)
       check(await evaluate(`(()=>{const form=document.querySelector('[data-name="Search bar"]').getBoundingClientRect();const action=document.querySelector('[data-name="Search action"]').getBoundingClientRect();return action.left>=form.left && action.right<=form.right+1 && action.top>=form.top && action.bottom<=form.bottom+1})()`), `${width}pxの検索ボタン全体が検索欄内に収まる`)
@@ -263,7 +293,7 @@ try {
       for (const [route,text,name] of [
         ['information/?dataset=real',`検索結果 ${realCount}件`,'official-list'], ['information/?dataset=real&q='+('long-'.repeat(80)),'該当する情報はありません','long-filter'], ['mountains/ontakesan/','この山の掲載範囲','official-mountain'],
         ['information/real-yari-kamikochi-winter-20261115/','規制予定','official-road'], ['about-information/?dataset=real','日時の見方','about'], ['information/','検索結果 8件','list'], ['information/info-trail-002/','この情報の変更履歴','detail'],
-        ['mountains/mountain-c/','山の基本情報','mountain'], ['changes/','変更前と変更後','changes'], ['', 'まだ知らない景色に、','home'],
+        ['mountains/mountain-c/','山の基本情報','mountain'], ['changes/','変更前と変更後','changes'], ['', '次の山旅を、ここから。','home'],
       ]) {
         await navigate(origin+base+route,text)
         check(await evaluate(`document.documentElement.scrollWidth <= innerWidth + 1`),`${label} ${width}px ${name}: 横はみ出しなし`)
@@ -277,7 +307,7 @@ try {
           if (name === 'home') {
             const headline = await evaluate(`document.querySelector('h1').getBoundingClientRect().toJSON()`)
             check(headline.width > 0 && headline.height > 20 && headline.right <= width, 'トップの見出しが画面内に収まる')
-            const textWidths = await evaluate(`['Field content', 'Heading'].map(name=>{const e=document.querySelector('[data-name="'+name+'"] input, [data-name="'+name+'"] p:last-child');return e.getBoundingClientRect().width})`)
+            const textWidths = await evaluate(`['#home-search-query', '#home-how-title'].map(selector=>document.querySelector(selector).getBoundingClientRect().width)`)
             check(textWidths.every(value=>value > 150), 'トップの検索案内・節見出しが縦一列にならない')
           }
           await screenshot(`${name}-${width}`)
@@ -291,8 +321,8 @@ try {
           }
 
           if (name === 'home' && width === 390) {
-            for (const section of ['Popular mountains and routes', 'Mountain newsletter', 'Footer']) {
-              await evaluate(`document.querySelector('[data-name="${section}"]').scrollIntoView({behavior:'instant'})`)
+            for (const section of ['home-how-title', 'home-reading-title', 'Footer']) {
+              await evaluate(`(document.getElementById('${section}') || document.querySelector('[data-name="${section}"]')).scrollIntoView({behavior:'instant'})`)
               await screenshot(`home-${section.replaceAll(' ', '-')}-${width}`)
             }
           }
@@ -300,9 +330,19 @@ try {
       }
     }
     await checkPortalBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: ルート・施設・計画の保存と復元`)
+    await checkUIRefreshBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: 入口・ナビ・保存互換性`)
+    await checkDiscoveryBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: 百名山検索・地図・計画選択`)
     await checkMobileBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: モバイル操作・表示`)
     await checkEncyclopediaBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: 百名山・登頂記録`)
     await checkTravelBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: 山旅ガイド5座`)
+    await checkDetailBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: 詳細6区画・計画への移動`)
     console.log(`PASS ${label}: 操作・検索・URL・履歴・直接アクセス・390/768/1440px`)
   }
   await send('Emulation.setScriptExecutionDisabled', {value:true})

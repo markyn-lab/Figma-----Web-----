@@ -11,8 +11,8 @@ import PlanPage from "./portal/PlanPage"
 import NotFoundPage from "./pages/NotFoundPage"
 import { resolveRoute } from "./lib/routes"
 import "./index.css"
-import "./home-responsive.css"
 import "./mobile.css"
+import "./site-layout.css"
 
 const route = resolveRoute(window.location.pathname, import.meta.env.BASE_URL)
 const params = new URLSearchParams(window.location.search)
@@ -25,7 +25,9 @@ function CurrentPage({ portal }: { portal: PortalPages | null }) {
     case "explore":
       return portal && <portal.ExplorePage params={params} />
     case "exploreDetail":
-      return portal && <portal.ExploreDetailPage id={route.id} />
+      return (
+        portal && <portal.ExploreDetailPage id={route.id} params={params} />
+      )
     case "routes":
     case "facilities":
     case "stories":

@@ -17,6 +17,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
         text: "登拝と浅間信仰、近世の富士講、絵画などの芸術が重なる山。登山前後に山麓の文化を知ると、山頂を目指すだけでは見えない富士山との関わりが分かります。",
         sourceIds: ["fuji-culture"],
       },
+      {
+        title: "白糸ノ滝で山麓の水と信仰を知る",
+        text: "富士宮側の山麓には、地層の境から湧き出す水がつくる白糸の滝があります。周辺は世界遺産富士山の構成資産で、富士講の巡礼・修行とも結び付く場所です。登山ルートそのものではなく、前後の観光として別に時間を確保しましょう。",
+        sourceIds: ["fuji-shiraito-new"],
+      },
     ],
     routes: [
       {
@@ -58,6 +63,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
       },
     ],
     places: [
+      {
+        placeId: "fuji-sensui",
+        relationship:
+          "吉田口・富士吉田側へ戻る場合の入浴候補。御殿場・富士宮側の帰路とは別です。",
+      },
       {
         placeId: "otainai",
         relationship:
@@ -103,6 +113,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
         text: "槍ヶ岳山荘の解説では、1828年に播隆が登頂した歴史を紹介しています。近代登山以前の信仰から、今日の山小屋を利用する山旅へと続く背景を知る手がかりです。",
         sourceIds: ["yari-history"],
       },
+      {
+        title: "上高地・田代池の季節の色",
+        text: "上高地側では、田代池・田代湿原の新緑、夏の草花、秋の黄葉が山旅の見どころになります。池越しに見る穂高連峰と、槍ヶ岳登山の山頂景観は別のものです。散策の追加時間と帰りの交通を分けて計画し、現在の色づき・散策路の状況は公式情報で確認してください。",
+        sourceIds: ["yari-tashiro-new"],
+      },
     ],
     routes: [
       {
@@ -137,6 +152,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
       },
     ],
     places: [
+      {
+        placeId: "kojin-yu",
+        relationship:
+          "新穂高から栃尾温泉方面へ戻る場合の立ち寄り候補。上高地・沢渡側の帰路とは区別します。",
+      },
       {
         placeId: "yari-lodges",
         relationship: "上高地・槍沢側の行程で確認する宿泊先。",
@@ -181,6 +201,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
         text: "新潟県側の山旅で通る銀山平は、1641年の銀鉱発見から1860年の閉山まで鉱山として栄えた地域です。これは山麓の歴史であり、平ヶ岳の開山史とは区別して紹介しています。",
         sourceIds: ["ginzan-history"],
       },
+      {
+        title: "奥只見湖・銀山湖をめぐる山麓の旅",
+        text: "新潟県側の奥只見湖は、只見川をせき止めてできた人造湖で、銀山湖とも呼ばれます。湖畔や新緑・紅葉の景観を楽しむ旅は、長い登山と別日に組む選択肢もあります。観光協会の遊覧船の通常案内は5月中旬〜11月上旬で、当年の運航日と道路の通行条件は未確認です。",
+        sourceIds: ["hiraga-okutadami-new"],
+      },
     ],
     routes: [
       {
@@ -220,6 +245,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
       },
     ],
     places: [
+      {
+        placeId: "yamodoya",
+        relationship:
+          "福島県・檜枝岐側へ出る場合の食事・物産候補。冬季休業告知と国道352号の規制を先に確認し、新潟側からの通り抜けを前提にしません。",
+      },
       {
         placeId: "takanosu-parking",
         relationship: "鷹ノ巣コースの駐車拠点。車中泊許可は未確認。",
@@ -274,6 +304,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
         text: "尾瀬は開発と自然保護の歴史を持つ地域です。2007年に日光国立公園から独立し、尾瀬国立公園となりました。木道や決められた道から景観を楽しむ旅につなげましょう。",
         sourceIds: ["oze-history"],
       },
+      {
+        title: "檜枝岐歌舞伎と村の文化",
+        text: "檜枝岐では江戸時代から村民が歌舞伎を伝えてきました。鎮守神社の境内にある舞台や歌舞伎伝承館を知ると、湿原・温泉・食に村の文化を加えた旅になります。上演日・開館日は別に確認し、下山した日に必ず見学できるとは扱いません。",
+        sourceIds: ["hiuchi-kabuki-new"],
+      },
     ],
     routes: [
       {
@@ -313,6 +348,16 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
       },
     ],
     places: [
+      {
+        placeId: "hiuchi-yu",
+        relationship:
+          "御池から檜枝岐村内へ戻る場合の入浴候補。駒の湯とは別施設で、期間別の営業時間を確認してください。",
+      },
+      {
+        placeId: "yamodoya",
+        relationship:
+          "御池から村内へ戻る際の軽食・土産候補。冬季休業の告知があるため、訪問日の営業を先に確認してください。",
+      },
       {
         placeId: "miike-parking",
         relationship: "御池起点の駐車情報。夜間の体験と公式許可は別です。",
@@ -361,6 +406,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
         text: "霧島神宮の現在の社殿は1715年に復興されたものと神宮公式が紹介しています。山麓の信仰・建築の歴史を知る立ち寄り先で、韓国岳への登山経路とは別の観光候補です。",
         sourceIds: ["kirishima-history"],
       },
+      {
+        title: "火口湖とミヤマキリシマの彩り",
+        text: "えびの高原には、六観音御池や白紫池などの火口湖とミヤマキリシマの群生地があります。花や紅葉を目的にする日も、韓国岳への登山と池めぐりの範囲は分けて計画してください。ここでの紹介は現在の開花・色づきや、火山規制の解除を示すものではありません。",
+        sourceIds: ["kirishima-seasons-new"],
+      },
     ],
     routes: [
       {
@@ -395,6 +445,11 @@ export const mountainTravelGuides: MountainTravelGuide[] = [
       },
     ],
     places: [
+      {
+        placeId: "hotto-kirishima",
+        relationship:
+          "鹿児島県側・霧島神宮周辺へ下る場合の昼食候補。丸尾の温泉市場や宮崎県側のえびの市街とは別の場所です。",
+      },
       {
         placeId: "shiratori-ueyu",
         relationship:

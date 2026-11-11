@@ -8,27 +8,24 @@ import {
   guides,
 } from "./data"
 import type { PortalContent } from "./types"
+import { matchesMountainQuery } from "../lib/mountainSearch"
 const normalize = (value: string) =>
   value.normalize("NFKC").toLocaleLowerCase("ja-JP")
 export function searchMountains(params: URLSearchParams) {
   const dataset = params.get("dataset") === "sample" ? "sample" : "real"
-  const words = normalize(params.get("q") ?? "")
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean)
   return (
     dataset === "sample" ? getDataset(dataset).mountains : encyclopediaMountains
   )
     .filter((mountain) => {
       const profile = mountainProfiles.find((p) => p.mountainId === mountain.id)
-      const text = normalize(
+      const matchesQuery = matchesMountainQuery(
+        mountain,
+        params.get("q") ?? "",
         [
-          mountain.name,
-          mountain.reading.kind === "known" ? mountain.reading.value : "",
-          ...mountain.aliases,
+          getPeak(mountain.id)?.bookName ?? "",
           getPeak(mountain.id)?.area ?? "",
           profile?.description ?? "",
-        ].join(" "),
+        ],
       )
       const region =
         getPeak(mountain.id)?.regionIds.includes(params.get("region") ?? "") ||
@@ -52,11 +49,7 @@ export function searchMountains(params: URLSearchParams) {
           elevation.kind === "known" &&
           elevation.value >= 3000) ||
         (band === "unknown" && elevation.kind === "unknown")
-      return (
-        words.every((word) => text.includes(word)) &&
-        (!params.get("region") || region) &&
-        heightMatches
-      )
+      return matchesQuery && (!params.get("region") || region) && heightMatches
     })
     .sort((a, b) =>
       params.get("sort") === "height"

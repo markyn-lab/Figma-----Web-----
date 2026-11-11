@@ -1,0 +1,63 @@
+/* 実サイトの入口とナビゲーション。データ・保存形式・写真は既存のものを利用する。 */
+@layer base {
+  @media (max-width: 1023px) { body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); } }
+}
+@layer components {
+  .site-header { padding: 10px 16px; }
+  .site-header-inner { display: block; }
+  .site-brand { margin-right: auto; }
+  .site-desktop-primary { display: none; }
+  .site-menu-toggle { display: flex; min-width: 66px; min-height: 48px; font-size: 13px; }
+  .site-navigation, .site-navigation[data-open='false'] { display: none; padding-top: 12px; }
+  .site-navigation[data-open='true'] { display: block; }
+  .site-secondary-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px 12px; }
+  .site-secondary-links a { font-size: 14px; min-height: 48px; }
+  .site-main-links { display: grid; }
+  .site-main-links a { min-height: 48px; }
+  .site-bottom-navigation { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); position: fixed; z-index: 40; bottom: 0; inset-inline: 0; border-top: 1px solid #c6d2c1; background: white; padding: 4px 8px calc(5px + env(safe-area-inset-bottom)); }
+  .site-bottom-navigation a { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 3px; min-height: 66px; color: #536159; font-size: 14px; line-height: 1.5; text-align: center; text-decoration: none; }
+  .site-bottom-navigation a[aria-current='page'] { color: #285344; background: #eaf0e9; font-weight: 700; border-radius: 5px; }
+  .site-bottom-navigation a:focus-visible { outline: 2px solid #285344; outline-offset: -2px; }
+  .site-bottom-navigation[data-editing='true'] { display: none; }
+  .home-page h1 { max-width: 100%; overflow-wrap: anywhere; }
+  .home-page main a:not(.app-link), .home-page main button { min-height: 48px; }
+  .explore-page main { padding-top: 20px; }
+  .explore-page main > h1 { margin-top: 0; font-size: 28px; line-height: 1.6; }
+  .mountain-search-row { display: grid; grid-template-columns: minmax(0,1fr) 64px; gap: 8px; }
+  .mountain-search-row input { min-height: 48px; }
+  .mountain-search-controls { display: flex; gap: 8px; align-items: stretch; margin-top: 12px; margin-bottom: 16px; }
+  .mountain-view-toggle { display: grid; flex: 1; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .app-page .mountain-view-toggle a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 4px; border: 1px solid #a7b6ab; border-radius: 5px; background: white; color: #285344; text-align: center; font-size: 14px; }
+  .mountain-view-toggle a[aria-current='page'] { background: #285344; color: white; font-weight: bold; }
+  .mountain-filter-toggle { flex-shrink: 0; min-height: 48px; padding: 8px 10px; border: 1px solid #a7b6ab; border-radius: 5px; background: white; font-size: 14px; }
+  .mountain-filter-fields { padding: 16px; background: white; border: 1px solid #dce2da; border-radius: 6px; margin-bottom: 16px; }
+  .mountain-filter-fields[hidden] { display: none; }
+  .explore-page #mountain-results { margin-bottom: 12px; font-size: 16px; font-weight: bold; }
+  .explore-page .mountain-map-panel { padding: 0; border: 0; background: transparent; }
+  .map-region-buttons { display: none; }
+  .map-region-select { display: grid; }
+  .climb-records-panel > summary { min-height: 48px; cursor: pointer; }
+  .climb-records-panel .climb-check { min-height: 48px; }
+  @media(min-width: 640px) {
+    .map-region-select { display: none; }
+    .map-region-buttons { display: flex; }
+    .mountain-view-toggle { flex: 0 1 420px; }
+  }
+  @media(min-width: 1024px) {
+    .site-header { padding: 18px 40px; }
+    .site-desktop-primary { display: flex; align-items: center; gap: 28px; margin-right: 20px; }
+    .site-desktop-primary a { display: flex; align-items: center; min-height: 48px; color: #285344; font-size: 16px; }
+    .site-desktop-primary a[aria-current='page'] { font-weight: bold; text-decoration: underline; text-underline-offset: 6px; }
+    .site-main-links { display: none; }
+    .site-secondary-links { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .site-bottom-navigation { display: none; }
+    .site-navigation[data-open='false'] { display: none; }
+    .site-navigation[data-open='true'] { padding-top: 16px; }
+  }
+  @media(max-height:520px) and (max-width:1023px) {
+    .site-bottom-navigation { position: static; }
+    .site-bottom-navigation[data-editing='true'] { display: none; }
+  }
+}
+@media(max-height:520px) and (max-width:1023px) { body { padding-bottom: 0; } }
+@media print { body { padding-bottom: 0; } .site-bottom-navigation { display: none; } }

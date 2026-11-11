@@ -12,7 +12,15 @@ export async function checkEncyclopediaBrowser({
   base,
   label,
 }) {
-  const goto = (url, text) => navigate(origin + base + url, text)
+  // 記録の操作テストは、実際の補助入口と同じアンカーでパネルを開く。
+  const goto = (url, text) =>
+    navigate(
+      origin +
+        base +
+        url +
+        (/^explore\/(?:\?|$)/.test(url) ? "#climb-records" : ""),
+      text,
+    )
   const click = async (text) =>
     evaluate(
       `Array.from(document.querySelectorAll('button')).find(el=>el.textContent.trim()===${JSON.stringify(text)}).click()`,
@@ -27,7 +35,7 @@ export async function checkEncyclopediaBrowser({
   await send("Emulation.setTouchEmulationEnabled", { enabled: true })
   const tap = async (selector) => {
     const r = await evaluate(
-      `(()=>{const el=document.querySelector(${JSON.stringify(selector)});el.scrollIntoView({behavior:'instant',block:'center'});const r=el.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}})()`,
+      `(async()=>{const el=document.querySelector(${JSON.stringify(selector)});el.scrollIntoView({behavior:'instant',block:'center'});await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));const r=el.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}})()`,
     )
     await send("Input.dispatchTouchEvent", {
       type: "touchStart",
@@ -50,7 +58,7 @@ export async function checkEncyclopediaBrowser({
   const allIds = []
   for (let page = 1; page <= 5; page++) {
     const ids = await evaluate(
-      `Array.from(document.querySelectorAll('main article a[href*="explore/"]')).map(el=>el.getAttribute('href').split('/').filter(Boolean).at(-1))`,
+      `Array.from(document.querySelectorAll('main article a[href*="explore/"]')).map(el=>new URL(el.href).pathname.split('/').filter(Boolean).at(-1))`,
     )
     check(ids.length === 20, "1ページ20座 " + page)
     allIds.push(...ids)

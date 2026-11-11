@@ -35,7 +35,8 @@ export default function SiteFooter() {
             className="grid grid-cols-2 gap-x-8 gap-y-1 text-sm"
           >
             {[
-              ["山岳図鑑", exploreUrl()],
+              ["山を探す", exploreUrl()],
+              ["登頂記録・達成率", exploreUrl() + "#climb-records"],
               ["ルート紹介", routeUrl()],
               ["山小屋・温泉", facilityUrl()],
               ["特集・読みもの", storyUrl()],

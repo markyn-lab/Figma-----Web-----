@@ -28,6 +28,42 @@ try {
   const { searchMountains } = await server.ssrLoadModule(
     "/src/portal/search.ts",
   )
+  const { exploreReturnUrl } = await server.ssrLoadModule("/src/portal/urls.ts")
+  const returnUrl = new URL(
+    exploreReturnUrl(
+      new URLSearchParams({
+        q: "長野県",
+        view: "map",
+        page: "2",
+        sort: "height",
+        returnTo: "https://example.com/",
+        id: "ignored",
+      }),
+    ),
+    "https://local.example",
+  )
+  check(
+    returnUrl.origin === "https://local.example" &&
+      returnUrl.pathname.endsWith("/explore/"),
+    "図鑑の戻り先は内部URLだけ",
+  )
+  check(
+    returnUrl.searchParams.get("q") === "長野県" &&
+      returnUrl.searchParams.get("view") === "map" &&
+      returnUrl.searchParams.get("page") === "2" &&
+      returnUrl.searchParams.get("sort") === "height",
+    "詳細から戻る検索条件を保持",
+  )
+  check(
+    !returnUrl.searchParams.has("returnTo") &&
+      !returnUrl.searchParams.has("id"),
+    "戻り先に不要な条件を持ち込まない",
+  )
+  const { clusterMountains, fitMountains, japanBounds, mapProjection } =
+    await server.ssrLoadModule("/src/portal/mapGeometry.ts")
+  const { default: PlanMountainPicker } = await server.ssrLoadModule(
+    "/src/portal/PlanMountainPicker.tsx",
+  )
   const { parseClimbs, emptyClimbs, mergeClimbs } = await server.ssrLoadModule(
     "/src/portal/climbs.ts",
   )
@@ -41,6 +77,115 @@ try {
     renderToStaticMarkup(createElement(Component, props))
   const evidence = JSON.parse(
     fs.readFileSync("docs/encyclopedia-source-checks.json", "utf8"),
+  )
+  for (const peak of hundredPeaks) {
+    const katakana = peak.reading.replace(/[\u3041-\u3096]/g, (c) =>
+      String.fromCharCode(c.charCodeAt(0) + 0x60),
+    )
+    for (const q of [katakana, peak.name, peak.bookName])
+      check(
+        searchMountains(new URLSearchParams({ q })).some(
+          (m) => m.id === peak.id,
+        ),
+        `${peak.id}: 山名・カナ・選定名の検索`,
+      )
+  }
+  for (const q of [
+    "ﾌｼﾞｻﾝ",
+    "フジサン",
+    "ふじさん",
+    "静岡 富士山",
+    "山梨県　フジサン",
+    "ヤマナシ フジサン",
+  ])
+    check(
+      searchMountains(new URLSearchParams({ q })).some(
+        (m) => m.id === "fujisan",
+      ),
+      "表記・都道府県の複合検索 " + q,
+    )
+  for (const q of ["長野県", "新潟", "東京都", "北海道"])
+    check(
+      searchMountains(new URLSearchParams({ q })).length > 0,
+      "山頂所在で検索 " + q,
+    )
+  check(
+    searchMountains(new URLSearchParams({ q: "長野県 フジサン" })).length === 0,
+    "合わない複合条件は0件",
+  )
+  check(
+    searchMountains(new URLSearchParams({ q: "槍ケ岳" })).some(
+      (m) => m.id === "yarigatake",
+    ),
+    "ヶとケの表記揺れ",
+  )
+  for (const width of [288, 358, 768]) {
+    const reached = new Set()
+    const visit = (mountains, bounds, depth = 0) => {
+      assert.ok(depth < 15, "密集マーカーの拡大が進む")
+      const groups = clusterMountains(mountains, bounds, width, 420)
+      check(
+        groups.flatMap((g) => g.mountains).length === mountains.length,
+        "地図に山の欠落なし",
+      )
+      for (const group of groups) {
+        check(
+          group.x >= 22 &&
+            group.x <= width - 22 &&
+            group.y >= 22 &&
+            group.y <= 398,
+          "マーカーを枠内に表示",
+        )
+        for (const other of groups.filter((g) => g !== group))
+          check(
+            Math.hypot(other.x - group.x, other.y - group.y) >= 54,
+            "タップ範囲が重ならない",
+          )
+        if (group.mountains.length === 1) reached.add(group.mountains[0].id)
+        else visit(group.mountains, fitMountains(group.mountains), depth + 1)
+      }
+    }
+    visit(encyclopediaMountains, japanBounds)
+    check(reached.size === 100, `${width}px: 拡大して100座すべてを選べる`)
+  }
+  const fujiPeak = hundredPeaks.find((p) => p.id === "fujisan")
+  const fujiPoint = mapProjection(japanBounds, 358, 420).project(
+    fujiPeak.longitude,
+    fujiPeak.latitude,
+  )
+  check(
+    Number.isFinite(fujiPoint.x) && Number.isFinite(fujiPoint.y),
+    "公式座標を地図へ投影",
+  )
+  const picker = render(PlanMountainPicker, {
+    selectedIds: ["fujisan", "mountain-a"],
+    onChange() {},
+  })
+  check(
+    (picker.match(/class="plan-choice /g) || []).length === 105,
+    "計画で100座と既存サンプル5座を保持",
+  )
+  check(
+    ["fujisan", "mountain-a"].every((id) =>
+      new RegExp(
+        '<input(?=[^>]*value="' + id + '")(?=[^>]*checked="")[^>]*>',
+      ).test(picker),
+    ),
+    "既存の実在山・架空山の選択を復元",
+  )
+  const mapHtml = render(ExplorePage, {
+    params: new URLSearchParams("view=map&q=フジサン"),
+  })
+  check(
+    mapHtml.includes('data-mountain-id="fujisan"') &&
+      mapHtml.includes('id="mountain-map"'),
+    "検索結果を地図に表示",
+  )
+  check(
+    render(ExplorePage, {
+      params: new URLSearchParams("view=map&q=未登録"),
+    }).includes("紹介 0件"),
+    "地図の0件表示",
   )
   check(validateEncyclopedia().length === 0, "100座と画像台帳が正しい")
   check(
@@ -97,6 +242,10 @@ try {
       peak.id + ": 読みで検索",
     )
     const html = render(ExploreDetailPage, { id: peak.id })
+    const detailTargets = ["trip-nature", "trip-routes", "trip-access", "trip-meals", "trip-night", "trip-check"]
+    check(detailTargets.every(id => html.includes(`id="${id}"`) && html.includes(`href="#${id}"`)), peak.id + ": 100座すべてで6区画を調べられる")
+    const detailIds = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1])
+    check(new Set(detailIds).size === detailIds.length, peak.id + ": 本文・出典の移動先IDに重複なし")
     check(
       html.includes(peak.name) &&
         html.includes(peak.gsiName) &&
@@ -135,9 +284,9 @@ try {
     })
     check((html.match(/<article/g) || []).length === 20, "1ページ20座 " + page)
     ids.push(
-      ...[...html.matchAll(/href="[^\"]*explore\/([a-z0-9-]+)\/"/g)].map(
-        (m) => m[1],
-      ),
+      ...[
+        ...html.matchAll(/href="[^\"]*explore\/([a-z0-9-]+)\/(?:\?[^\"]*)?"/g),
+      ].map((m) => m[1]),
     )
   }
   check(new Set(ids).size === 100, "ページ切替で100座を網羅")
@@ -157,12 +306,39 @@ try {
     ),
     "九州の山も地域検索",
   )
-  for (const peak of hundredPeaks.filter((p) => p.id !== "fujisan")) {
+  for (const peak of hundredPeaks) {
     const html = render(MountainVisual, { id: peak.id })
-    check(
-      html.includes("写真準備中") && !/\.png|\.jpg/.test(html),
-      "未確認の山岳写真を表示しない " + peak.id,
+    const media = mountainMedia.find(
+      (item) => item.mountainId === peak.id && item.status === "verified",
     )
+    if (media) {
+      check(
+        html.includes(media.path) &&
+          html.includes(media.alt) &&
+          html.includes(media.kind === "ai" ? "AI生成イメージ" : "確認済み写真") &&
+          !html.includes("写真準備中"),
+        "確認済み台帳と画像・説明が一致 " + peak.id,
+      )
+    } else {
+      check(
+        html.includes("写真準備中") && !/\.png|\.jpg/.test(html),
+        "未確認の山岳写真を表示しない " + peak.id,
+      )
+    }
+  }
+  const reviewedMedia = mountainMedia.find((item) => item.status === "verified")
+  const originalStatus = reviewedMedia.status
+  try {
+    for (const status of ["pending", "rejected"]) {
+      reviewedMedia.status = status
+      const html = render(MountainVisual, { id: reviewedMedia.mountainId })
+      check(
+        html.includes("写真準備中") && !html.includes(reviewedMedia.path),
+        status + "の画像は台帳にあっても表示しない",
+      )
+    }
+  } finally {
+    reviewedMedia.status = originalStatus
   }
   const fuji = render(MountainVisual, { id: "fujisan" })
   check(
@@ -172,7 +348,10 @@ try {
   for (const media of mountainMedia)
     check(
       fs.existsSync("public/" + media.path) &&
-        media.credit.includes("CC BY") &&
+        fs.existsSync("public/" + media.referencePath) &&
+        media.credit.includes(media.licenseLabel) &&
+        media.referenceCredit.includes(media.licenseLabel) &&
+        media.licenseUrl.startsWith("https://creativecommons.org/") &&
         media.checks.length >= 3,
       "掲載画像に実ファイル・条件・照合範囲",
     )

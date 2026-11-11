@@ -21,7 +21,7 @@ export async function checkPortalBrowser({
       `(()=>{const el=document.querySelector('[name="${name}"]');Object.getOwnPropertyDescriptor(el.tagName==='TEXTAREA'?HTMLTextAreaElement.prototype:HTMLInputElement.prototype,'value').set.call(el,${JSON.stringify(value)});el.dispatchEvent(new Event('input',{bubbles:true}));})()`,
     )
   }
-  await goto("explore/", "山を知る、次の山旅を見つける")
+  await goto("explore/", "百名山を探す")
   check(
     await evaluate(
       `document.body.innerText.includes('紹介 100件') && !document.querySelector('main').innerText.includes('青葉岳')`,
@@ -160,9 +160,7 @@ export async function checkPortalBrowser({
   await click("＋ 行程を追加")
   await input("stop-place-0", "確認した出発地点")
   await input("stop-time-0", "06:30")
-  await evaluate(
-    `document.querySelectorAll('input[type="checkbox"]')[8].click()`,
-  )
+  await evaluate(`document.querySelector('.plan-check input').click()`)
   check(
     await evaluate(`document.body.innerText.includes('未保存の変更')`),
     "入力後の未保存表示",
@@ -277,7 +275,7 @@ export async function checkPortalBrowser({
     `Storage.prototype.setItem=window.__originalSetItem;localStorage.removeItem('${key}');localStorage.removeItem('portal-test-unrelated')`,
   )
   const layoutPages = [
-    ["explore/", "山を知る、"],
+    ["explore/", "百名山を探す"],
     ["explore/hakusan/", "この山の魅力"],
     ["routes/hakusan-sabo/", "白山・砂防新道"],
     ["facilities/", "山小屋・テント場・温泉"],
@@ -303,7 +301,7 @@ export async function checkPortalBrowser({
       )
       check(
         await evaluate(
-          `document.querySelectorAll('h1').length===1 && document.querySelector('nav[aria-label="共通ナビゲーション"] a[href$="plan/"]') && !!document.querySelector('nav[aria-label="パンくずリスト"]')`,
+          `document.querySelectorAll('h1').length===1 && document.querySelector('nav[aria-label="共通ナビゲーション"] a[href$="plan/"]') && (!!document.querySelector('nav[aria-label="パンくずリスト"]')||!!document.querySelector('.explore-page')||!!document.querySelector('.mountain-detail-page a[href*="explore/"]'))`,
         ),
         "共通ナビ・パンくず・主見出し: " + path,
       )

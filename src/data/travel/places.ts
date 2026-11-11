@@ -66,6 +66,11 @@ export const travelPlaces: TravelPlace[] = [
     sourceIds: ["fuji-food", "fuji-food-hours"],
     details: [
       {
+        title: "富士宮やきそばの特徴",
+        text: "専用の蒸し麺のコシ、ラードを絞った後の肉かす、イワシなどのだし粉が特徴。学会は店ごとの麺やソースの違いも紹介しています。味の感想ではなく、素材の公式解説をもとに掲載。",
+        sourceIds: ["fuji-yakisoba-materials"],
+      },
+      {
         title: "営業時間・食事",
         text: "公式グルメガイドは10:00〜17:00（短縮あり）、不定休と案内。各店の営業時間・売り切れ・価格は個別確認。夕食営業があるとは扱いません。",
         sourceIds: ["fuji-food-hours"],
@@ -471,6 +476,112 @@ export const travelPlaces: TravelPlace[] = [
         title: "予約・利用条件",
         text: "完全予約制。予約期限に「前日まで」と「当日15時まで」が混在するため、期限は未確定として事前に施設へ照会。ペット・発電機・車外の椅子やテーブルは不可。",
         sourceIds: ["kirishima-rv"],
+      },
+    ],
+  },
+  {
+    id: "fuji-sensui",
+    kind: "onsen",
+    name: "富士山溶岩の湯 泉水",
+    location: "山梨県富士吉田市上吉田4261",
+    description:
+      "富士吉田側で立ち寄れる、富士山の伏流水を使う日帰り入浴施設。静岡県側の温泉とは山麓が異なります。",
+    sourceIds: ["fuji-sensui-new"],
+    details: [
+      {
+        title: "通常入浴・朝風呂",
+        text: "通常は10:00〜23:00、最終入館22:30、大人900円。朝風呂は6:00〜9:00、最終8:30、大人650円で木曜は休み。訪問日の変更は公式案内で再確認。",
+        sourceIds: ["fuji-sensui-new"],
+      },
+      {
+        title: "タオル・支払い",
+        text: "備え付けタオルはなく、券売機での購入案内があります。支払いは現金のみ。持参品と利用条件を出発前に確認してください。",
+        sourceIds: ["fuji-sensui-new"],
+      },
+    ],
+  },
+  {
+    id: "kojin-yu",
+    kind: "onsen",
+    name: "栃尾温泉 荒神の湯",
+    location: "岐阜県高山市奥飛騨温泉郷栃尾",
+    description:
+      "蒲田川の河原にある、男女別の共同露天風呂。洗い場がないため、体を洗う設備が必要なときは別の入浴施設を検討してください。",
+    sourceIds: ["yari-kojin-new"],
+    details: [
+      {
+        title: "時間・利用料の目安",
+        text: "観光協会の通常案内は8:00〜22:00、月・水・金は清掃のため12:00から。料金箱に寸志300円程度を納める案内です。臨時の利用制限は訪問前に確認。",
+        sourceIds: ["yari-kojin-new"],
+      },
+    ],
+  },
+  {
+    id: "yamodoya",
+    kind: "food",
+    name: "山人家（道の駅 尾瀬檜枝岐）",
+    location: "福島県南会津郡檜枝岐村見通1136",
+    description:
+      "村の加工品や軽食を扱う立ち寄り先。観光協会は、きのこけんちん、山菜パスタ、豚丼などを紹介しています。当日の提供品・価格は未確認です。",
+    sourceIds: ["yamodoya-new", "yamodoya-season-new"],
+    details: [
+      {
+        title: "冬季休業の告知を優先",
+        text: "11月11日に確認した店舗公式は冬季休業中と掲載し、2027年のゴールデンウィーク頃の再開を予定しています。通常の営業時間だけで訪問せず、再開日を店舗へ確認してください。",
+        sourceIds: ["yamodoya-season-new"],
+        appliesTo: "2026年11月11日に確認した店舗の告知。再開日は未確定。",
+      },
+      {
+        title: "営業期の食事と買物",
+        text: "通常案内では物産販売8:30〜16:30、立食処は平日11:00〜14:00、休日11:00〜15:00で早期終了の場合あり。火・水・木は休みが基本です。食事の支払いは観光協会が現金・券売機と案内。",
+        sourceIds: ["yamodoya-season-new", "yamodoya-new"],
+        appliesTo: "営業再開後も、この通常案内が適用されるか要確認。",
+      },
+    ],
+  },
+  {
+    id: "hiuchi-yu",
+    kind: "onsen",
+    name: "尾瀬檜枝岐温泉 燧の湯",
+    location: "福島県南会津郡檜枝岐村上ノ台208-1",
+    description:
+      "村内の川窪橋を渡った先にある、内風呂と露天風呂を備える公衆浴場。観光協会は単純硫黄泉の源泉かけ流しと紹介しています。",
+    sourceIds: ["hiuchi-spa-new"],
+    details: [
+      {
+        title: "掲載された時間表の対象期間",
+        text: "2026年4月25日〜11月8日の表では6:00〜20:00、最終受付19:30、火曜は13:00から。対象期間を過ぎた現在・冬季の営業時間は未確認です。",
+        sourceIds: ["hiuchi-spa-new"],
+        validFrom: "2026-04-25",
+        validThrough: "2026-11-08",
+        appliesTo: "2026年4月25日〜11月8日の時間表。",
+      },
+      {
+        title: "入浴料と宿泊割引",
+        text: "掲載の通常入浴料は大人1,000円、子ども500円。村内宿泊者の割引は対象施設で入浴券を求める案内のため、日帰り客へ一律に適用しません。",
+        sourceIds: ["hiuchi-spa-new"],
+      },
+    ],
+  },
+  {
+    id: "hotto-kirishima",
+    kind: "food",
+    name: "道の駅霧島 ほっと霧島館",
+    location: "鹿児島県霧島市・霧島神話の里公園内",
+    description:
+      "鹿児島県側で、黒豚料理や自家製さつま揚げを選べる食事処。えびの市街側の帰路とは分けて考える候補です。",
+    sourceIds: ["kirishima-shinwa-food-new"],
+    details: [
+      {
+        title: "昼営業と予約",
+        text: "施設公式は11:00〜16:00、注文は15:00までと案内。予約の受付を休止する告知があるため、予約できる前提で行程を組まないでください。",
+        sourceIds: ["kirishima-shinwa-food-new"],
+      },
+      {
+        title: "地元料理の掲載例",
+        text: "2026年10月からの税込価格として、黒豚とんかつ定食1,980円、自家製さつま揚げ600円を掲載。当日の提供・売り切れ・変更は施設へ確認。",
+        sourceIds: ["kirishima-shinwa-food-new"],
+        appliesTo: "2026年10月からの掲載メニュー・価格。",
       },
     ],
   },

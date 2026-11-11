@@ -14,6 +14,7 @@ export function PortalLayout({
   active,
   parents = [],
   children,
+  variant = "default",
 }: {
   title: string
   eyebrow?: string
@@ -24,11 +25,19 @@ export function PortalLayout({
     href: string
   }[]
   children: ReactNode
+  variant?: "default" | "explore" | "mountain"
 }) {
+  const compact = variant !== "default"
   return (
     <div
       lang="ja"
-      className="app-page flex min-h-screen flex-col bg-[#f8f9f6] text-[#202e29] font-['Noto_Sans_JP:Regular']"
+      className={`app-page ${
+        variant === "explore"
+          ? "explore-page"
+          : variant === "mountain"
+            ? "mountain-detail-page"
+            : ""
+      } flex min-h-screen flex-col bg-[#f8f9f6] text-[#202e29] font-['Noto_Sans_JP:Regular']`}
     >
       <a className="sr-only focus:not-sr-only focus:p-3" href="#main-content">
         本文へ移動
@@ -37,42 +46,56 @@ export function PortalLayout({
       <main
         id="main-content"
         tabIndex={-1}
-        className="mx-auto w-full max-w-7xl flex-1 px-5 pb-16 pt-7 md:px-10 md:pt-10"
+        className={`mx-auto w-full max-w-7xl flex-1 px-5 pb-16 md:px-10 ${
+          compact ? "pt-5" : "pt-7 md:pt-10"
+        }`}
       >
-        <nav
-          aria-label="パンくずリスト"
-          className="mb-7 text-xs leading-6 text-[#536159]"
-        >
-          <ol className="flex flex-wrap gap-x-2">
-            <li>
-              <a className="app-link" href={siteUrl()}>
-                トップ
-              </a>{" "}
-              /
-            </li>
-            {parents.map((p) => (
-              <li key={p.href}>
-                <a className="app-link" href={p.href}>
-                  {p.label}
+        {!compact && (
+          <nav
+            aria-label="パンくずリスト"
+            className="mb-7 text-xs leading-6 text-[#536159]"
+          >
+            <ol className="flex flex-wrap gap-x-2">
+              <li>
+                <a className="app-link" href={siteUrl()}>
+                  トップ
                 </a>{" "}
                 /
               </li>
-            ))}
-            <li aria-current="page">{title}</li>
-          </ol>
-        </nav>
-        <p className="text-xs font-bold tracking-[.18em] text-[#53705d]">
-          {eyebrow}
-        </p>
-        <h1 className="mt-3 font-['Noto_Serif_JP:SemiBold'] text-3xl font-semibold leading-relaxed md:text-4xl">
+              {parents.map((p) => (
+                <li key={p.href}>
+                  <a className="app-link" href={p.href}>
+                    {p.label}
+                  </a>{" "}
+                  /
+                </li>
+              ))}
+              <li aria-current="page">{title}</li>
+            </ol>
+          </nav>
+        )}
+        {!compact && (
+          <p className="text-xs font-bold tracking-[.18em] text-[#53705d]">
+            {eyebrow}
+          </p>
+        )}
+        <h1
+          className={`${
+            compact ? "mt-0 text-[28px]" : "mt-3 text-3xl md:text-4xl"
+          } font-['Noto_Serif_JP:SemiBold'] font-semibold leading-relaxed`}
+        >
           {title}
         </h1>
         {intro && (
-          <p className="mb-8 mt-4 max-w-3xl text-sm leading-8 text-[#536159]">
+          <p
+            className={`${
+              compact ? "mb-4 mt-2 text-base" : "mb-8 mt-4 text-sm"
+            } max-w-3xl leading-8 text-[#536159]`}
+          >
             {intro}
           </p>
         )}
-        <div className="mt-8">{children}</div>
+        <div className={compact ? "mt-4" : "mt-8"}>{children}</div>
       </main>
       <SiteFooter />
     </div>
@@ -150,10 +173,17 @@ export function PortalPhoto({
     </figure>
   )
 }
-export function SourceList({ sources }: { sources: PortalSource[] }) {
+export function SourceList({
+  sources,
+  heading = "h2",
+}: {
+  sources: PortalSource[]
+  heading?: "h2" | "h3"
+}) {
+  const Heading = heading
   return (
     <section className="mt-8 rounded-lg border border-[#dce2da] bg-white p-5 text-sm leading-7">
-      <h2 className="font-bold">出典と確認範囲</h2>
+      <Heading className="font-bold">出典と確認範囲</Heading>
       {sources.length ? (
         <ul className="mt-3 space-y-4">
           {sources.map((source) => (

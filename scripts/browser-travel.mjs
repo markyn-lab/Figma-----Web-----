@@ -18,7 +18,7 @@ export async function checkTravelBrowser({
   ]
   const tap = async (selector) => {
     const point = await evaluate(
-      `(()=>{const e=document.querySelector(${JSON.stringify(selector)});e.scrollIntoView({behavior:'instant',block:'center'});const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()`,
+      `(async()=>{const e=document.querySelector(${JSON.stringify(selector)});e.scrollIntoView({behavior:'instant',block:'center'});await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()`,
     )
     await send("Input.dispatchTouchEvent", {
       type: "touchStart",
@@ -164,7 +164,7 @@ export async function checkTravelBrowser({
       "ガイド詳細と100座一覧で登頂状態を共有",
     )
     await navigate(origin + base + "explore/fujisan/", "山と旅と、温泉と食")
-    await tap('#trip-sources a[href*="plan/"]')
+    await tap('.mountain-detail-plan a[href*="plan/"]')
     await wait(
       `document.body.innerText.includes('富士山')&&location.pathname.endsWith('/plan/')`,
       "山旅から既存計画へ山を引継ぐ",

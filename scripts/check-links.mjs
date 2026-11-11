@@ -54,6 +54,9 @@ try {
       html: renderToStaticMarkup(createElement(Component, props)),
     })
   addPortal(portal.ExplorePage, "explore/", { params: new URLSearchParams() })
+  addPortal(portal.ExplorePage, "explore/", {
+    params: new URLSearchParams("view=map"),
+  })
   for (const mountain of catalog.mountains)
     addPortal(portal.ExploreDetailPage, `explore/${mountain.id}/`, {
       id: mountain.id,
@@ -102,11 +105,11 @@ try {
         `公開用HTMLがないリンク：${page.path} → ${href}`,
       )
       if (target.hash) {
-        const targetPage =
-          target.pathname === page.path
-            ? page
-            : pages.find((item) => item.path === target.pathname)
         const id = decodeURIComponent(target.hash.slice(1))
+        const targetPage = pages.find(
+          (item) =>
+            item.path === target.pathname && item.html.includes(`id="${id}"`),
+        )
         assert.ok(
           targetPage?.html.includes(`id="${id}"`),
           `移動先の見出しがないリンク：${page.path} → ${href}`,

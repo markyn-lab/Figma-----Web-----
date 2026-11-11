@@ -1,0 +1,38 @@
+[
+  {
+    "mountainId": "yarigatake",
+    "mode": "built-in image_gen",
+    "generatedOn": "2026-11-11",
+    "path": "public/assets/mountains/yarigatake-ai-jonen.jpg",
+    "referencePath": "public/assets/mountains/references/yarigatake-commons-reference.jpg",
+    "prompt": "Use case: scientific-educational. Asset type: one landscape editorial illustration for a Japanese mountain travel portal, landscape 3:2. Reference image: Alpsdake's own photograph 'Mount Yari from Mount Jonen 1999-8-1.jpg', CC0 1.0, taken 1999-08-01 from Mount Jonen. Create a clearly hand-drawn watercolor and colored-pencil interpretation of THIS reference viewpoint, not a generic mountain. Preserve the full reference composition and the mountain skyline with close fidelity: the main dark spear-shaped Yari peak is a little right of center, the broad rounded high ridge with snow patches is on the left, a deep saddle connects them, lower jagged shoulders descend toward the right. Preserve the long central triangular foreground ridge descending from the peak toward lower left and the dark forested foreground ridges. Keep relative peak heights, width, position, and skyline inflections; do not enlarge the main spire or move peaks. Natural restrained blue sky, muted stone grey and summer alpine green, small existing snow patches. Simplify tiny manmade objects from the photo rather than inventing infrastructure. This is an illustrative interpretation and will be prominently labelled AI-generated in the UI, not a route guide or a real photograph. No new peaks, exaggerated drama, paths, huts, people, signs, text, labels, logos, eruptions, or watermarks. Keep an obviously illustrated painterly finish.",
+    "review": "参照実写と主峰・稜線・大きな配置を目視比較。個々の岩・植生・残雪の位置や精密な地形一致は未検証。"
+  },
+  {
+    "mountainId": "hiragatake",
+    "mode": "built-in image_gen",
+    "generatedOn": "2026-11-11",
+    "path": "public/assets/mountains/hiragatake-ai-shibutsu.jpg",
+    "referencePath": "public/assets/mountains/references/hiragatake-commons-reference.jpg",
+    "prompt": "Use case: scientific-educational. Asset type: one landscape editorial illustration for a Japanese mountain travel portal, landscape 4:3. Reference image: Qwert1234's own photograph 'Mt. Hiragatake 0809.JPG', 2008-09-24, Wikimedia Commons CC BY-SA 4.0, Hiragatake viewed from the SOUTH from Mount Shibutsu. Create a clearly drawn watercolor and colored-pencil interpretation using ONLY the reference's visible silhouette and composition. Preserve the distinctive LOW, BROAD, ALMOST FLAT main skyline, the gentle broad summit plateau around the middle-left, slight ridge rise on the right and long shallow descending right shoulder. It must not become a pointed cone, craggy alpine peak, or a dramatic pyramid. Preserve dark forested lower ridges in the foreground and the few pale erosion streaks on the main slope. Soft pale blue sky and subtle loose clouds occupy the upper half; natural muted forest greens and blue-grey distance with restrained early-autumn tones matching the reference. Preserve peak heights, broad width and skyline inflections exactly, simplifying texture. No added summit buildings, trails, huts, people, signs, text, labels, watermarks, lakes or imaginary mountains. Clearly an illustrated interpretation, not a photograph, route guide or current conditions report. This generated derivative will be attributed to the photo author and offered under the same CC BY-SA 4.0 license.",
+    "review": "参照実写と主峰・稜線・大きな配置を目視比較。個々の岩・植生・残雪の位置や精密な地形一致は未検証。"
+  },
+  {
+    "mountainId": "hiuchigatake",
+    "mode": "built-in image_gen",
+    "generatedOn": "2026-11-11",
+    "path": "public/assets/mountains/hiuchigatake-ai-ozenuma.jpg",
+    "referencePath": "public/assets/mountains/references/hiuchigatake-commons-reference.jpg",
+    "prompt": "Use case: scientific-educational. Asset type: one landscape watercolor and colored-pencil illustration for a Japanese mountain travel portal, 3:2 landscape. Reference image: Sigma64 (Σ64), 'Mt.Hiuchigatake 16.jpg', photographed 2017-08-06 from the shore of Ozenuma, CC BY 3.0, Wikimedia Commons. Illustrate this specific reference scene faithfully. Preserve a broad, green forested Hiuchigatake rising beyond a calm lake, summit ridge around the upper center with a rounded left high point and a slightly higher rounded right high point close together, gentle descending outer shoulders, the distant low treeline running across the image at about 40% from top, lake covering the lower half with muted reflection and transparent shallow-water texture along the bottom. Keep major skyline inflections and relative peak heights and positions close to the photo; no extra sharp cone, isolated pyramid, cliffs or dramatic invented ridges. Retain the soft white clouds and pale summer blue sky; make a restrained, clearly hand-painted editorial interpretation, not a documentary photograph. Do not add boats, people, buildings, paths, huts, signage, text, logos, volcano plume, watermarks or route markings. This will be prominently labelled AI-generated; individual vegetation and precise terrain are not claimed to be factual.",
+    "review": "参照実写と主峰・稜線・大きな配置を目視比較。個々の岩・植生・残雪の位置や精密な地形一致は未検証。"
+  },
+  {
+    "mountainId": "kirishimayama",
+    "mode": "built-in image_gen",
+    "generatedOn": "2026-11-11",
+    "path": "public/assets/mountains/kirishimayama-ai-ebino.jpg",
+    "referencePath": "public/assets/mountains/references/kirishimayama-commons-reference.jpg",
+    "prompt": "Use case: scientific-educational. Asset type: one landscape watercolor and colored-pencil illustration for a Japanese mountain travel portal, 4:3 landscape. Reference image: Ray_go, 'Kirishima Karakunidake 2.jpg', September 2008, photographed from Ebino Observatory in Ebino Kogen, Wikimedia Commons CC BY-SA 3.0. Faithfully illustrate the specific Karakunidake/Kirishima mountain skyline in this reference. Preserve its distinctive two sides of the crater rim: a narrower lower left peak with a steep face on its right, a deep broad saddle slightly left of center, and a WIDER, HIGHER, BROADLY ROUNDED right summit mass with a long gently descending right shoulder. Retain relative summit heights, width and placement and every major skyline inflection; do not make the mountain into a Fuji-like cone or alpine spire. Keep the dark green pine-covered foreground and midground, sparse open pale terrain at lower-left midground, pale blue sky with soft clouds, subdued late-summer green with subtle autumn hues. Simplify any tiny road and railing details rather than inventing or emphasizing route infrastructure. Clearly illustrated with paper texture and fine natural pencil detail, not a real photograph or route guide. No extra peaks, people, buildings, trails, signs, text, logos, eruption, smoke or watermarks. The generated derivative will be attributed to Ray_go and offered under CC BY-SA 3.0, matching the chosen reference license.",
+    "review": "参照実写と主峰・稜線・大きな配置を目視比較。個々の岩・植生・残雪の位置や精密な地形一致は未検証。"
+  }
+]
