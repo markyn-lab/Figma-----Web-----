@@ -1,0 +1,32 @@
+{
+  "checks": 102,
+  "results": [
+    {
+      "width": 390,
+      "mapTilesLoaded": 9,
+      "navColumns": 2,
+      "pageHeight": 14230
+    },
+    {
+      "width": 320,
+      "mapTilesLoaded": 9,
+      "navColumns": 1,
+      "pageHeight": 14970
+    },
+    {
+      "width": 430,
+      "mapTilesLoaded": 9,
+      "navColumns": 2,
+      "pageHeight": 13799
+    },
+    {
+      "width": 1440,
+      "mapTilesLoaded": 9,
+      "navColumns": 3,
+      "pageHeight": 9783
+    }
+  ],
+  "javaScriptErrors": [],
+  "storagePreserved": true,
+  "newDependencies": 0
+}

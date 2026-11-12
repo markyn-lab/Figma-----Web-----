@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bath",
+    "file": "bath.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onsen-7-bath.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Onsen-7-bath.jpg/960px-Onsen-7-bath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Onsen-7-bath.jpg",
+    "author": "Onsen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2007-10-09",
+    "description": "Bath (the Onsen)",
+    "width": 960,
+    "height": 720,
+    "checkedOn": "2026-11-12",
+    "sha256": "c25ffd383a5bd9cd43212b7ccb116d993ad2d5375ad8931d224417939372db70"
+  },
+  {
+    "id": "soba",
+    "file": "soba.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zaru-Soba-1.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Zaru-Soba-1.jpg/960px-Zaru-Soba-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Zaru-Soba-1.jpg",
+    "author": "Evelyn-rose",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2019-09-14 12:43:27",
+    "description": "愛知県岡崎市康生通東の「丸長」のざる蕎麦。",
+    "width": 960,
+    "height": 720,
+    "checkedOn": "2026-11-12",
+    "sha256": "69562b1d77fa80e1b99f2776cb91270c05e259a46539e737a4ad98f78b3bd0ea"
+  },
+  {
+    "id": "village",
+    "file": "village.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E3%81%AE%E9%A7%85%E5%B0%BE%E7%80%AC%E6%AA%9C%E6%9E%9D%E5%B2%90.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%E9%81%93%E3%81%AE%E9%A7%85%E5%B0%BE%E7%80%AC%E6%AA%9C%E6%9E%9D%E5%B2%90.jpg/960px-%E9%81%93%E3%81%AE%E9%A7%85%E5%B0%BE%E7%80%AC%E6%AA%9C%E6%9E%9D%E5%B2%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "道の駅尾瀬檜枝岐.jpg",
+    "author": "黒エサ屋さん",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2017-10-01 15:15:36",
+    "description": "国道352号本線と道の駅全景",
+    "width": 960,
+    "height": 540,
+    "checkedOn": "2026-11-12",
+    "sha256": "170db777d209f04c1fd0d8d814420431bf7799c21c7b1dd7b5ecdf074f42c400"
+  }
+]

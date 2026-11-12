@@ -1,0 +1,44 @@
+{
+  "version": 3,
+  "checks": 181,
+  "results": [
+    {
+      "width": 390,
+      "menuHeight": 823.546875,
+      "lastCardBottom": 781.15625,
+      "availableBottom": 831,
+      "allVisible": true,
+      "columns": 2,
+      "pageHeight": 14228
+    },
+    {
+      "width": 320,
+      "menuHeight": 799.5625,
+      "lastCardBottom": 757.5625,
+      "availableBottom": 831,
+      "allVisible": true,
+      "columns": 2,
+      "pageHeight": 14933
+    },
+    {
+      "width": 430,
+      "menuHeight": 823.546875,
+      "lastCardBottom": 781.5625,
+      "availableBottom": 831,
+      "allVisible": true,
+      "columns": 2,
+      "pageHeight": 13794
+    },
+    {
+      "width": 1440,
+      "menuHeight": 676.4375,
+      "lastCardBottom": 634.625,
+      "availableBottom": 900,
+      "allVisible": true,
+      "columns": 3,
+      "pageHeight": 10039
+    }
+  ],
+  "javaScriptErrors": [],
+  "storagePreserved": true
+}

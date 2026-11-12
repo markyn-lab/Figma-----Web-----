@@ -1,0 +1,59 @@
+{
+  "checkedOn": "2026-11-12",
+  "scope": "地点データ・地図出典だけを照合。営業・通行・積雪の現在状況は確認していない。",
+  "officialMap": "https://www.env.go.jp/nature/nationalparks/list/oze/spot/",
+  "kmlUrl": "https://www.google.com/maps/d/kml?mid=1HNJG4of_ozKhnOFe27koNIVCstSb4Co&forcekml=1",
+  "points": [
+    {
+      "id": "summit",
+      "name": "燧ヶ岳〈柴安嵓〉",
+      "latitude": 36.955102,
+      "longitude": 139.285334,
+      "symbol": "山",
+      "description": "標高2,356mの対象山頂。俎嵓とは別の峰です。",
+      "sourceUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv",
+      "method": "既存の国土地理院CSV台帳の山頂座標を継承。台帳の原文確認日は2026年11月7日。"
+    },
+    {
+      "id": "miike",
+      "name": "御池駐車場・登山口の拠点",
+      "latitude": 36.9837654019045,
+      "longitude": 139.3034789591008,
+      "symbol": "P",
+      "description": "御池から直接登る場合の拠点。駐車場は登山口・御池ロッジに接する案内です。車中泊の許可は未確認。",
+      "sourceUrl": "https://www.oze-info.jp/ozh_shop/miikeparking/",
+      "method": "観光協会の公式埋め込み地図の表示中心。駐車場付近を示し、登山道の分岐・入口・駐車区画の正確な位置ではない。",
+      "approximate": true
+    },
+    {
+      "id": "ozenuma",
+      "name": "尾瀬沼",
+      "latitude": 36.92814,
+      "longitude": 139.302475,
+      "symbol": "沼",
+      "description": "御池往復とは異なる下山先として紹介している尾瀬沼方面。交通・宿泊の確保が必要です。",
+      "sourceUrl": "https://www.env.go.jp/nature/nationalparks/list/oze/spot/",
+      "method": "環境省の見どころページがリンクする公式公開地図のKML「尾瀬沼」のPoint。湖の代表点で、岸の到着地点ではない。"
+    },
+    {
+      "id": "visitor",
+      "name": "尾瀬沼ビジターセンター",
+      "latitude": 36.926978,
+      "longitude": 139.315974,
+      "symbol": "i",
+      "description": "尾瀬沼東岸の自然・登山道情報の拠点。訪問日の開館状況は未確認です。",
+      "sourceUrl": "https://www.env.go.jp/nature/nationalparks/list/oze/spot/",
+      "method": "環境省の見どころページがリンクする公式公開地図のKML「尾瀬沼ビジターセンター」のPoint。"
+    },
+    {
+      "id": "village",
+      "name": "尾瀬檜枝岐山旅案内所",
+      "latitude": 37.03331,
+      "longitude": 139.395624,
+      "symbol": "案",
+      "description": "村内側の案内拠点。温泉・食事は村内へ戻る場合の候補として紹介しています。訪問日の営業は未確認です。",
+      "sourceUrl": "https://www.env.go.jp/nature/nationalparks/list/oze/spot/",
+      "method": "環境省の見どころページがリンクする公式公開地図のKML「尾瀬檜枝岐山旅案内所」のPoint。"
+    }
+  ]
+}
