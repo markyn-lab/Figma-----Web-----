@@ -21,9 +21,14 @@ for (const [file, previous] of Object.entries(baseline.trackedFiles)) {
 }
 const before = fs.readFileSync(`${directory}/ver3/before/index.html`, "utf8")
 const after = fs.readFileSync(`${directory}/index.html`, "utf8")
+// ユーザー指定で削除した冒頭の戻るリンクは出典ではない。
+const removedNavigationUrl =
+  "http://localhost:8443/Figma-----Web-----/explore/hiuchigatake/"
 const urls = [
   ...new Set(
-    [...before.matchAll(/href="(https?:[^"]+)"/g)].map((match) => match[1]),
+    [...before.matchAll(/href="(https?:[^"]+)"/g)]
+      .map((match) => match[1])
+      .filter((url) => url !== removedNavigationUrl),
   ),
 ]
 for (const url of urls)
@@ -76,6 +81,7 @@ const result = {
   checks,
   trackedFilesUnchanged: Object.keys(baseline.trackedFiles).length,
   previousRoughExternalUrlsRetained: urls.length,
+  removedNavigationUrls: [removedNavigationUrl],
   confirmationDateValuesRetained: dates.length,
   originalSourceReferencesRetained: 23,
   prototypeVersion: 3,

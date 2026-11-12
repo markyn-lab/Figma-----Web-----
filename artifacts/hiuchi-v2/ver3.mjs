@@ -79,11 +79,23 @@ export function buildHiuchiV3(html) {
       "Ver.3 デザインラフ · レビュー待ち",
     )
 
-  const nav = `<section id="topics" class="section topics-section" tabindex="-1" aria-labelledby="topics-title"><h2 id="topics-title">知りたい項目を選ぶ</h2><p class="topics-help">押すと、知りたい情報へ移動します。</p><nav class="nav-grid" aria-label="燧ヶ岳の6項目メニュー">${menu.map(([id, title, label, description, color, surface]) => `<a class="nav-card" href="#${id}" aria-label="${title}" aria-describedby="topic-${id}-description" style="--topic-color:${color};--topic-surface:${surface}"><span class="nav-visual">${svg(id)}</span><span class="nav-card-title"><span>${label}</span></span><span class="nav-description" id="topic-${id}-description">${description}</span><span class="nav-action" aria-hidden="true">内容を見る <span>→</span></span></a>`).join("")}</nav><a class="topics-record-link" href="#records">登頂記録・登山計画へ ↓</a></section>`
+  const nav = `<section id="topics" class="section topics-section" tabindex="-1" aria-label="燧ヶ岳の情報メニュー"><nav class="nav-grid" aria-label="燧ヶ岳の6項目メニュー">${menu.map(([id, title, label, description, color, surface]) => `<a class="nav-card" href="#${id}" aria-label="${title}" aria-describedby="topic-${id}-description" style="--topic-color:${color};--topic-surface:${surface}"><span class="nav-visual">${svg(id)}</span><span class="nav-card-title"><span>${label}</span></span><span class="nav-description" id="topic-${id}-description">${description}</span><span class="nav-action" aria-hidden="true">→</span></a>`).join("")}</nav><a class="topics-record-link" href="#records">登頂記録・登山計画へ ↓</a></section>`
   const oldNav =
     /<section class="section" aria-labelledby="nav-title">[\s\S]*?<\/nav><\/section>/
   if (!oldNav.test(result)) throw new Error("6項目メニューの置換元がありません")
   result = result.replace(oldNav, nav)
+
+  // 冒頭は山の情報に絞る。計画の操作は下部の登頂記録にまとめる。
+  result = result.replace(/<div class="breadcrumbs">[\s\S]*?<\/div>/, "")
+  const heroPlan = result.match(
+    /<div class="hero-copy">[\s\S]*?(<a class="primary"[^>]*>[\s\S]*?<\/a>)/,
+  )
+  if (!heroPlan) throw new Error("冒頭の計画ボタンがありません")
+  result = result.replace(heroPlan[1], "")
+  result = result.replace(
+    /(<div class="planning-card">[\s\S]*?)<a class="primary"[^>]*>[\s\S]*?<\/a>/,
+    `$1${heroPlan[1]}`,
+  )
 
   // 大きな入口へ1回で戻れる、ページ内専用の案内バー。
   const toolbar =
@@ -152,10 +164,6 @@ export function buildHiuchiV3(html) {
     .replace(
       '<a class="record-shortcut" href="#records">登頂チェック・記録へ ↓</a>',
       "",
-    )
-    .replace(
-      "<span>日本百名山 No.28</span>",
-      '<a class="jump-topics" href="#topics">6項目から選ぶ ↓</a>',
     )
     .replace(
       '<p class="eyebrow">南会津・尾瀬 ／ 福島県</p>',

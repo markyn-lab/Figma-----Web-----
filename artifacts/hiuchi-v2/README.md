@@ -3,6 +3,7 @@
 大きなアイコンと明確な6項目メニューを中心に、目的の情報へ直接進めるHTMLラフです。本体・既存データ・他99座・保存処理は変更していません。push・公開は行っていません。
 
 - [操作可能なVer.3ラフ](index.html)
+- [今回の修正内容](ver3/menu-adjustment.md)
 - [改善点・検証結果・残る課題](ver3/README.md)
 - [390pxの全体スクリーンショット](ver3/screenshots/v3-390-full.png)
 - [変更前のVer.2ラフ](ver3/before/index.html)
@@ -12,7 +13,7 @@
 | 冒頭 | [比較PNG](ver3/screenshots/comparison-390-top.png) | [比較PNG](ver3/screenshots/comparison-1440-top.png) |
 | 6項目メニュー | [比較PNG](ver3/screenshots/comparison-390-menu.png) | [比較PNG](ver3/screenshots/comparison-1440-menu.png) |
 
-ブラウザ181項目・情報保持342項目が通過しました。既存本文・出典23件・確認日・ライセンスを保持しています。温泉・料理の写真は参考写真として明示し、実際の施設・提供品とは区別しています。
+ブラウザ193項目・情報保持341項目が通過しました。既存本文・出典23件・確認日・ライセンスを保持しています。温泉・料理の写真は参考写真として明示し、実際の施設・提供品とは区別しています。
 
 ## ローカル表示
 

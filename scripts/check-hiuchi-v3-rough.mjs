@@ -255,9 +255,9 @@ try {
     )
     check(
       await evaluate(
-        "[...document.querySelectorAll('.topics-section .nav-card')].every(a=>a.querySelector('.nav-action').innerText.includes('内容を見る')&&getComputedStyle(a).boxShadow!=='none'&&getComputedStyle(a).borderTopStyle==='solid')",
+        "[...document.querySelectorAll('.topics-section .nav-card')].every(a=>a.querySelector('.nav-action').innerText==='→'&&getComputedStyle(a).boxShadow!=='none'&&getComputedStyle(a).backgroundColor!=='rgb(255, 255, 255)')&&new Set([...document.querySelectorAll('.topics-section .nav-card')].map(a=>getComputedStyle(a).backgroundColor)).size===6",
       ),
-      `${width}px：押せる外観と動作の案内`,
+      `${width}px：6色のカード背景・陰影・移動の矢印`,
     )
     check(
       await evaluate(
@@ -271,10 +271,22 @@ try {
       ),
       `${width}px：補給と未確認の注意を開閉なしで表示`,
     )
-    await click(".jump-topics", width)
+    check(
+      await evaluate("!document.querySelector('.breadcrumbs,.hero .primary')"),
+      `${width}px：冒頭の戻るリンクと計画ボタンを削除`,
+    )
+    check(
+      await evaluate("!document.querySelector('#topics h2,.topics-help')&&document.getElementById('topics').getAttribute('aria-label')==='燧ヶ岳の情報メニュー'"),
+      `${width}px：説明見出しを除き読み上げ用の名前を維持`,
+    )
+    check(
+      await evaluate("document.querySelectorAll('#records .planning-card .primary').length===1&&document.querySelector('#records .primary').innerText.includes('この山で登山計画を作る')"),
+      `${width}px：同じ計画ボタンを下部の記録付近に集約`,
+    )
+    await evaluate("location.hash='topics'")
     await wait(
       "document.activeElement.id==='topics'",
-      "冒頭からメニューへ1回で移動",
+      "メニュー位置とフォーカスを確認",
     )
     await shot(`v3-${width}-menu`)
     const menuMetrics = await evaluate(
@@ -489,7 +501,7 @@ try {
     "ラフ操作で保存データを変更しない",
   )
   const planTarget = await evaluate(
-    "document.querySelector('.hero .primary').href",
+    "document.querySelector('#records .primary').href",
   )
   check(
     new URL(planTarget).origin === "http://localhost:8443" &&

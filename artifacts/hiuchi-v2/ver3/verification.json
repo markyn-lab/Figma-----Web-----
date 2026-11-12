@@ -1,42 +1,42 @@
 {
   "version": 3,
-  "checks": 181,
+  "checks": 193,
   "results": [
     {
       "width": 390,
-      "menuHeight": 823.546875,
-      "lastCardBottom": 781.15625,
+      "menuHeight": 708.90625,
+      "lastCardBottom": 667.125,
       "availableBottom": 831,
       "allVisible": true,
       "columns": 2,
-      "pageHeight": 14228
+      "pageHeight": 14003
     },
     {
       "width": 320,
-      "menuHeight": 799.5625,
-      "lastCardBottom": 757.5625,
+      "menuHeight": 683.125,
+      "lastCardBottom": 640.734375,
       "availableBottom": 831,
       "allVisible": true,
       "columns": 2,
-      "pageHeight": 14933
+      "pageHeight": 14706
     },
     {
       "width": 430,
-      "menuHeight": 823.546875,
-      "lastCardBottom": 781.5625,
+      "menuHeight": 708.90625,
+      "lastCardBottom": 666.53125,
       "availableBottom": 831,
       "allVisible": true,
       "columns": 2,
-      "pageHeight": 13794
+      "pageHeight": 13569
     },
     {
       "width": 1440,
-      "menuHeight": 676.4375,
-      "lastCardBottom": 634.625,
+      "menuHeight": 559.1875,
+      "lastCardBottom": 517.375,
       "availableBottom": 900,
       "allVisible": true,
       "columns": 3,
-      "pageHeight": 10039
+      "pageHeight": 9880
     }
   ],
   "javaScriptErrors": [],
