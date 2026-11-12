@@ -1,4 +1,5 @@
 import { checkDetailBrowser } from "./browser-detail.mjs"
+import { checkHiuchiBrowser } from "./browser-hiuchi.mjs"
 import { checkSmartphoneBrowser } from "./browser-smartphone.mjs"
 import { checkUIRefreshBrowser } from "./browser-ui-refresh.mjs"
 import { checkDiscoveryBrowser } from "./browser-discovery.mjs"
@@ -111,6 +112,11 @@ try {
   for (const [label,origin] of [['dev',devOrigin],['build',staticOrigin]]) {
     if (browserTarget && browserTarget !== label) continue
     console.log(`START ${label}: ブラウザ検証`)
+    if (process.env.TEST_HIUCHI_ONLY) {
+      await checkHiuchiBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+      console.log(`PASS ${label}: 燧ヶ岳リデザインの重点検証`)
+      continue
+    }
     if (process.env.TEST_SMARTPHONE_ONLY) {
       await checkSmartphoneBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
       console.log(`PASS ${label}: スマートフォンUIの重点検証`)
@@ -349,6 +355,8 @@ try {
     console.log(`PASS ${label}: 山旅ガイド5座`)
     await checkDetailBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
     console.log(`PASS ${label}: 詳細6区画・計画への移動`)
+    await checkHiuchiBrowser({navigate,evaluate,wait,check,send,screenshot,origin,base,label})
+    console.log(`PASS ${label}: 燧ヶ岳の4幅・開閉・出典・保存データ保持`)
     console.log(`PASS ${label}: 操作・検索・URL・履歴・直接アクセス・390/768/1440px`)
   }
   await send('Emulation.setScriptExecutionDisabled', {value:true})

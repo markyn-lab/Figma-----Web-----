@@ -247,7 +247,7 @@ function ActivityCard({
   )
 }
 
-function guideSourceIds(guide: MountainTravelGuide) {
+export function guideSourceIds(guide: MountainTravelGuide) {
   const records = recordsForMountain(guide.mountainId)
   const placeRefs = guide.places.map((ref) => getTravelPlace(ref.placeId)!)
   return [
@@ -342,13 +342,19 @@ export function GuidePlaces({
   )
 }
 
-export function GuideActivities({ guide }: { guide: MountainTravelGuide }) {
+export function GuideActivities({
+  guide,
+  nested = false,
+}: {
+  guide: MountainTravelGuide
+  nested?: boolean
+}) {
   const records = recordsForMountain(guide.mountainId)
   const accepted = records.filter((record) => record.status === "read")
   const pending = records.filter((record) => record.status !== "read")
   return (
     <section
-      id="trip-records"
+      id={nested ? "trip-records-content" : "trip-records"}
       className="my-8 scroll-mt-4"
       aria-labelledby="trip-records-title"
     >

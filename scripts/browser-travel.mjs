@@ -122,6 +122,7 @@ export async function checkTravelBrowser({
         await evaluate(
           `document.querySelector('#trip-records').scrollIntoView({behavior:'instant',block:'start'})`,
         )
+        if (id === "hiuchigatake") await tap("#trip-records > summary")
         if (label === "build") await screenshot("travel-records-" + id + "-390")
         await tap('#trip-records article a[href^="#trip-place-"]')
         await wait(

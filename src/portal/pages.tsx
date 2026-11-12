@@ -1,4 +1,6 @@
 import { MountainCard } from "./MountainCard"
+import MountainGuidePage from "./MountainGuidePage"
+import { hiuchiPresentation } from "./hiuchiPresentation"
 import {
   getPeak,
   encyclopediaSources,
@@ -314,6 +316,16 @@ function ExploreDetailContent({
   const peak = getPeak(id)
   const real = !!peak
   const tripGuide = getMountainTravelGuide(id)
+  if (id === "hiuchigatake" && tripGuide && peak)
+    return (
+      <MountainGuidePage
+        mountain={mountain}
+        guide={tripGuide}
+        params={params}
+        presentation={hiuchiPresentation}
+        now={now}
+      />
+    )
   const routes = hikingRoutes.filter((route) => route.mountainIds.includes(id))
   const linkedFacilities = facilities.filter((item) =>
     item.mountainIds.includes(id),

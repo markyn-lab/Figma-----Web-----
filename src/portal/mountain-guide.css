@@ -1,0 +1,67 @@
+/* 燧ヶ岳の試作に限定。他の山・共通ナビ・保存機能には適用しない。 */
+@layer components {
+  .mountain-guide-page { min-height: 100vh; background: #f8f9f6; color: #202e29; font-family: 'Noto_Sans_JP:Regular', sans-serif; }
+  .mountain-guide-page main { max-width: 1040px; margin-inline: auto; padding: 8px 16px 32px; font-size: 1rem; }
+  .mountain-guide-page p, .mountain-guide-page li, .mountain-guide-page dd { font-size: 1rem; line-height: 1.75; }
+  .mountain-guide-page h1 { font-size: 1.75rem; font-weight: 700; line-height: 1.4; }
+  .mountain-guide-page h2 { font-size: 1.25rem; font-weight: 700; line-height: 1.6; }
+  .mountain-guide-page h3 { font-size: 1.125rem; font-weight: 700; line-height: 1.6; }
+  .mountain-guide-page h4 { font-size: 1rem; font-weight: 700; line-height: 1.75; }
+  .mountain-guide-page .guide-back { margin-bottom: 4px; }
+  .guide-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; }
+  .guide-heading > p { margin-top: 4px; }
+  .guide-heading .guide-supplement { margin-top: 2px; }
+  .guide-hero { margin-top: 12px; }
+  .guide-hero-image { margin: 0; }
+  .guide-hero-image > img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain; background: #eaf0e9; border-radius: 6px; }
+  .guide-hero-image figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 8px; font-size: .875rem; line-height: 1.6; }
+  .guide-hero-copy > p { margin-top: 8px; }
+  .mountain-guide-page .guide-plan { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 12px; margin-top: 10px; border-radius: 5px; background: #285344; color: white; font-weight: 700; text-align: center; line-height: 1.75; }
+  .guide-season-notice { margin-top: 12px; padding: 10px 12px; border-left: 3px solid #a97535; background: #fff8e6; }
+  .mountain-guide-page .guide-season-notice p { line-height: 1.6; }
+  .guide-section-nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin-block: 16px 8px; }
+  .guide-nav-label { grid-column: 1 / -1; font-weight: 700; }
+  .mountain-guide-page .guide-section-nav a { display: flex; align-items: center; justify-content: space-between; gap: 4px; min-height: 48px; padding: 8px; border: 1px solid #a7b6ab; border-radius: 5px; background: white; color: #285344; font-size: 1rem; font-weight: 700; line-height: 1.5; }
+  .mountain-guide-page .guide-section-nav a:focus-visible { outline-offset: 2px; }
+  .guide-section { border-top: 2px solid #c6d2c1; padding-top: 16px; margin-top: 24px; scroll-margin-top: 12px; }
+  .guide-section > h2 { margin-bottom: 8px; }
+  .guide-lead { color: #536159; }
+  .guide-note, .guide-place { padding-block: 14px; border-bottom: 1px solid #dce2da; scroll-margin-top: 12px; }
+  .guide-note > p, .guide-place > p, .guide-note-body > p { margin-top: 4px; }
+  .guide-place h3 { color: #285344; }
+  .guide-permission { margin-top: 8px; padding-left: 10px; border-left: 3px solid #a7b6ab; }
+  .guide-warning { margin-block: 8px; padding-left: 10px; border-left: 3px solid #a97535; color: #70421e; }
+  .guide-important-note { margin-top: 8px; }
+  .guide-important-note p { color: #70421e; }
+  .guide-disclosure { margin-block: 6px; scroll-margin-top: 12px; }
+  .mountain-guide-page .guide-disclosure > summary { min-height: 48px; padding: 10px 2px; color: #285344; font-size: 1rem; font-weight: 700; line-height: 1.75; }
+  .guide-disclosure[open] > summary { margin-bottom: 8px; }
+  .guide-disclosure > summary { cursor: pointer; }
+  .mountain-guide-page :is(a, summary, input):focus-visible { outline: 3px solid #285344; outline-offset: 3px; }
+  .mountain-guide-page img { max-width: 100%; height: auto; }
+  .guide-evidence a { overflow-wrap: anywhere; }
+  .guide-disclosure > p + p { margin-top: 8px; }
+  .guide-note-body { padding-block: 8px; }
+  .guide-evidence { border-top: 1px solid #dce2da; margin-top: 8px; padding-top: 8px; }
+  .guide-evidence > li { margin-bottom: 12px; }
+  .mountain-guide-page .guide-evidence p, .mountain-guide-page .guide-supplement, .mountain-guide-page figcaption { color: #536159; font-size: .875rem; line-height: 1.75; }
+  .guide-bullets { list-style: disc; padding-left: 22px; margin-block: 8px; }
+  .guide-bullets li + li { margin-top: 6px; }
+  .guide-source-facts dt { margin-top: 8px; font-weight: 700; }
+  .guide-activities .guide-evidence { margin-bottom: 8px; }
+  .guide-activities #trip-records-content { margin-top: 12px; }
+  .guide-activities article { border: 0; border-bottom: 1px solid #dce2da; border-radius: 0; padding: 12px 0; background: transparent; }
+  .guide-record { margin-top: 24px; padding-top: 16px; border-top: 1px solid #dce2da; }
+  .guide-end-actions { display: grid; gap: 4px; margin-top: 16px; }
+  .guide-section > h3 { margin-top: 16px; scroll-margin-top: 12px; }
+  @media(min-width: 768px) {
+    .mountain-guide-page main { padding: 16px 32px 40px; }
+    .mountain-guide-page h1 { font-size: 2rem; }
+    .guide-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: center; }
+    .guide-hero-image > img { max-height: 380px; }
+    .guide-section-nav { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  }
+  @media print {
+    .mountain-guide-page .guide-section-nav, .mountain-guide-page .guide-end-actions { display: none; }
+  }
+}
